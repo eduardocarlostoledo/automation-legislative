@@ -12,6 +12,9 @@ venv/
 *.zip
 *.7z
 
+# Respaldo local de diarios (~656 MB): NO va al repositorio, que es público
+respaldo/diarios/
+
 # Salidas que genera el revisor
 *_REVISADO.docx
 padron_propuesto.json

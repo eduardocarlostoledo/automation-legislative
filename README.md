@@ -663,7 +663,8 @@ Ordenadas por relación beneficio / esfuerzo.
 | `padron_diputados.json` | Mandatos de diputados con `desde`/`hasta`. **Se edita a mano** |
 | `requirements-revisor.txt` | Dependencias del revisor, con versiones fijas |
 | `respaldo/revisor_2026-12-09/` | Copia autosuficiente del revisor que funcionaba el 2026-12-09 (ver su `LEEME.md`). Se corre con `streamlit run respaldo\revisor_2026-12-09\revisor_diario.py` |
-| `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, salidas generadas, temporales de Word |
+| `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
+| `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
 | `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`; `informes/` = caché de PDFs |
 | `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 53 diarios |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes |
