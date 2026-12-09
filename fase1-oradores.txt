@@ -1,0 +1,226 @@
+Parrafos que matchean el patron de orador: 195
+
+## Formato del parrafo completo (union de runs) en parrafos de orador
+    120  runs=bi
+     75  runs=b
+
+## Formato del PRIMER run (donde esta el nombre) en parrafos de orador
+    195  primer_run=b
+
+## Oradores cuyo primer run NO es bold+italic (riesgo si se usa formato)
+   total: 195
+  [48] primer_run='b' :: Sr. Presidente (Rovira).- Con la presencia de treinta y ocho señores diputados, se declara abierta la cuarta s
+  [51] primer_run='b' :: Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olsson a izar el pabellón nacional, al diputado Hugo M
+  [57] primer_run='b' :: Sr. Presidente (Rovira).- En consideración la versión taquigráfica de la sesión anterior.
+  [60] primer_run='b' :: Sr. Presidente (Rovira).- Aprobada.
+  [64] primer_run='b' :: Sr. Presidente (Rovira).- Tiene la palabra el diputado Cesino.
+  [65] primer_run='b' :: Sr. Cesino.- Señor presidente: en usted saludo al Pleno. Dar la bienvenida al señor vicegobernador de la provi
+  [67] primer_run='b' :: Sr. Presidente (Rovira).- Se va a votar la moción formulada por el diputado Cesino.
+  [69] primer_run='b' :: Sr. Presidente (Rovira).- Aprobada.
+  [73] primer_run='b' :: Sr. Presidente (Rovira).- Tiene la palabra la diputada Fiege Wutzke.
+  [74] primer_run='b' :: Sra. Fiege Wutzke.- Señor presidente: solicito la incorporación al boletín de asuntos entrados del Expediente 
+  [75] primer_run='b' :: Sr. Presidente (Rovira).- Se va a votar la moción formulada por la diputada Fiege Wutzke.
+  [77] primer_run='b' :: Sr. Presidente (Rovira).- Aprobada.
+
+## Parrafos bold+italic que NO son oradores: 0
+
+## Nombres extraidos (tratamiento + nombre + aclaracion)
+     89  Sr. Presidente (Rovira)
+     55  Sr. Vicepresidente Primero (Passalacqua)
+     13  Sr. Secretario (Manitto)
+      6  Sr. Sereno
+      4  Sr. Pianesi
+      3  Sr. Cesino
+      2  Sra. Bezus
+      2  Sr. Mansilla
+      2  Sra. Vaider
+      2  Sr. Lacour
+      2  Sr. Petterson
+      2  Sra. Rojas Decut
+      2  Sr. Romero
+      2  Sra. Duarte
+      1  Sra. Fiege Wutzke
+      1  Sra. Torres
+      1  Sra. Rojas
+      1  Sr. Pereyra Pigerl
+      1  Sr. Passalacqua
+      1  Sra. González Coria
+      1  Sr. Loreiro
+      1  Sra. Ruíz
+      1  Sr. Vialey
+
+## Acotaciones taquigraficas (abren con guion): 192
+
+### Las 25 formas mas frecuentes
+     45  se vota y resulta afirmativa
+      4  aplausos
+      2  en particular, sin observaciones, se votan y aprueban los artículos 1 y 2
+      2  se proyecta video
+      1  en posadas, a los quince días del mes de junio del año dos mil veintitrés, siendo la hora 18, dice e
+      1  así se hace
+      1  se va a votar
+      1  en particular, sin observaciones, se votan y aprueban los capítulos i, ii y iii
+      1  se proyecta un video
+      1  en particular, sin observaciones se votan y aprueban los artículos 1, 2, 3 y 4
+      1  era la hora 20 y 20
+      1  i dictamen de la comisión de legislación general, justicia y comunicaciones, en el proyecto de la di
+      1  ii dictamen de la comisión de legislación general, justicia y comunicaciones, en el proyecto del dip
+      1  iii dictamen de la comisión de legislación general, justicia y comunicaciones, en el proyecto de la 
+      1  iv dictamen de la comisión de legislación general, justicia y comunicaciones, en el proyecto de la d
+      1  v dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, en 
+      1  vi dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, en
+      1  vii dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, e
+      1  viii dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, 
+      1  ix dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, en
+      1  x dictamen de la comisión de comercio, industria, derechos de usuarios y consumidores y turismo, en 
+      1  xi dictamen de la comisión de desarrollo forestal, agropecuario y de cooperativas, en el proyecto de
+      1  xii dictamen de la comisión de desarrollo forestal, agropecuario y de cooperativas, en el proyecto d
+      1  xiii dictamen de la comisión de desarrollo forestal, agropecuario y de cooperativas, en el proyecto 
+      1  xiv dictamen de la comisión de desarrollo forestal, agropecuario y de cooperativas, en el proyecto d
+
+## Formas de resultado de votacion (case-insensitive)
+     45  resulta 'afirmativa'
+  TOTAL votaciones detectadas: 45
+
+## Otras expresiones de votacion / aprobacion
+     44  se va a votar   /se\s+va\s+a\s+votar/
+           [58] -.Se va a votar.
+           [67] Sr. Presidente (Rovira).- Se va a votar la moción formulada por el diputado Cesino.
+           [75] Sr. Presidente (Rovira).- Se va a votar la moción formulada por la diputada Fiege Wutzke.
+     44  aprobada/o   /^\s*(Sr|Sra)\..*\bAprobad[ao]\b/
+           [60] Sr. Presidente (Rovira).- Aprobada.
+           [69] Sr. Presidente (Rovira).- Aprobada.
+           [77] Sr. Presidente (Rovira).- Aprobada.
+      1  por unanimidad   /unanimidad/
+           [1961] Luego de la primera reunión en el día 17 de mayo de 1953 a la 09:30hs se reunieron nuevamente los Sr
+     18  mayoria   /mayor[ií]a/
+           [587] En el ámbito local, es relevante mencionar que cada provincia tiene su propio Código Fiscal Tributar
+           [814] Generalmente, las actividades agropecuarias y forestales están expuestas a riesgos inevitables, de c
+           [902] Los alumnos que conforman la matrícula residen en su gran mayoría en el barrio, pero también hay alu
+      0  abstencion   /abstenci[oó]n|se\s+abstiene/
+      0  voto nominal   /voto\s+nominal|nominalmente/
+
+## Candidatos a fecha de sesion (acotacion de apertura)
+  [44] - En Posadas, a los quince días del mes de junio del año dos mil veintitrés, siendo la hora 18, dice el:
+  [6988] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7008] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7060] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7068] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7079] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7089] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7097] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7105] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7113] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7121] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7129] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7137] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7145] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7153] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7161] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7169] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7177] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7185] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7194] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7202] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7210] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7218] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7226] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7234] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7242] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7250] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7258] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7266] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7274] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7282] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7290] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7298] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7306] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7314] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7322] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7330] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7338] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7346] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7354] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7362] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7370] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7378] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7386] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7394] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7402] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7410] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7418] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7426] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7434] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7442] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7450] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7458] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7466] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7474] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7482] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7490] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7498] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7506] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7514] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7522] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7530] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7538] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7546] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7554] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7562] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7570] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7578] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7586] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7594] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7602] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7610] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7618] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7626] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7634] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7642] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7650] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7658] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7666] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7674] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7682] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7690] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7698] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7706] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7714] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7722] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7730] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7738] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7746] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7754] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7762] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7770] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7778] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7786] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7794] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7802] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7810] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7818] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7826] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7834] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7842] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7850] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7858] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7866] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7874] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7882] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7890] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7898] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7906] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7914] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7922] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7930] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7938] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7945] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+  [7953] Dada en la Sala de Sesiones de la Cámara de Representantes, en Posadas, a los quince días del mes de junio del año dos mil veintitrés.
+
+## Encabezado de tapa (primeros 6 parrafos con texto)
+  [0] Diario de la II Sesión Ordinaria
+  [1] IV Reunión
+  [2] LI Período Legislativo
+  [3] 01 de junio de 2023
+  [5] Cámara de Representantes
+  [6] Provincia de Misiones

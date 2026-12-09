@@ -1,0 +1,50 @@
+# Mapeo de paginas .docx -> PDF
+
+Paginas con numero impreso detectado : 1254 / 1255
+Paginas donde impreso != fisico      : 0 []
+
+Acotacion de apertura: '- En Posadas, a los quince días del mes de junio del año dos mil veintitrés, sie'
+Pagina ancla de la version taquigrafica: 57
+
+Intervenciones a mapear: 195
+
+## Resultado
+  por substring exacto :  124  (63.6%)
+  por tokens           :   11  (5.6%)
+  heredado del anterior:   60  (30.8%)
+  ANCLADOS DIRECTAMENTE:  135  (69.2%)
+
+  Secuencia monotona creciente : True
+  Rango de paginas de la sesion: 57 - 108
+
+## Parrafos con pagina heredada (revisar)
+  [463] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- En consideración el Plan de
+  [471] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- Por Secretaría se dará lect
+  [472] pagina~102 score=0.35  Sr. Secretario (Manitto).- Leyendo: “Expediente D-62428/23, proyecto d
+  [475] pagina~102 score=0.33  Sr. Presidente (Rovira).- Queda aprobado el proyecto de declaración.
+  [481] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- Por Secretaría se dará lect
+  [482] pagina~102 score=0.50  Sr. Secretario (Manitto).- Leyendo: “Expediente D-62492/23, proyecto d
+  [491] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- Por Secretaría se dará lect
+  [492] pagina~102 score=0.39  Sr. Secretario (Manitto).- Leyendo: “Expediente D-62449/23, proyecto d
+  [501] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- Por Secretaría se dará lect
+  [502] pagina~102 score=0.29  Sr. Secretario (Manitto).- Leyendo: “Expediente D-62490/23, proyecto d
+  [511] pagina~102 score=0.55  Sr. Vicepresidente Primero (Passalacqua).- Por Secretaría se dará lect
+  [512] pagina~102 score=0.29  Sr. Secretario (Manitto).- Leyendo: “Expediente D-62498/23, proyecto d
+  [515] pagina~102 score=0.33  Sr. Presidente (Rovira).- Queda aprobado el proyecto de declaración.
+  [521] pagina~102 score=0.40  Sr. Presidente (Rovira).- Por Secretaría se dará lectura para su trata
+  [523] pagina~108 score=0.33  Sr. Presidente (Rovira).- Se va a votar.
+
+## Muestra del mapeo
+  parrafo    48 -> pag   57 [exacto  ] Sr. Presidente (Rovira).- Con la presencia de treinta y oc
+  parrafo    51 -> pag   57 [exacto  ] Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Ol
+  parrafo    57 -> pag   58 [exacto  ] Sr. Presidente (Rovira).- En consideración la versión taqu
+  parrafo    60 -> pag   58 [exacto  ] Sr. Presidente (Rovira).- Aprobada.
+  parrafo    64 -> pag   58 [exacto  ] Sr. Presidente (Rovira).- Tiene la palabra el diputado Ces
+  parrafo    65 -> pag   58 [exacto  ] Sr. Cesino.- Señor presidente: en usted saludo al Pleno. D
+  ...
+  parrafo  1138 -> pag  108 [heredado] Sr. Cesino.- Señor presidente: considerando que desde el P
+  parrafo  1140 -> pag  108 [heredado] Sr. Presidente (Rovira).- Están en consideración en genera
+  parrafo  1144 -> pag  108 [heredado] Sr. Presidente (Rovira).- Aprobados.
+  parrafo  1148 -> pag  108 [heredado] Sr. Presidente (Rovira).- Tiene la palabra la diputada Dua
+  parrafo  1149 -> pag  108 [heredado] Sra. Duarte.- Señor presidente: mi pedido de la palabra, t
+  parrafo  1156 -> pag  108 [heredado] Sr. Presidente (Rovira).- No habiendo más asuntos que trat

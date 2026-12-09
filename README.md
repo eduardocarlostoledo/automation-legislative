@@ -663,6 +663,8 @@ Ordenadas por relación beneficio / esfuerzo.
 | `padron_diputados.json` | Mandatos de diputados con `desde`/`hasta`. **Se edita a mano** |
 | `requirements-revisor.txt` | Dependencias del revisor, con versiones fijas |
 | `respaldo/revisor_2026-12-09/` | Copia autosuficiente del revisor que funcionaba el 2026-12-09 (ver su `LEEME.md`). Se corre con `streamlit run respaldo\revisor_2026-12-09\revisor_diario.py` |
+| `revisor-diario/` | Copia del revisor del 28-09-2026 traída de LEGIS-AI (`docs\revisor-diario`): los tres `.md` y `fuente/` con el código, las corridas y las herramientas. Es igual a la raíz salvo `requirements-revisor.txt`, que ahí no tiene versiones fijas |
+| `fase1-*.txt` | Análisis exploratorio (jul-2026) del diario del 15-06-2023 y su PDF: estilos, macroestructura, segmentos, oradores, mapa de páginas .docx → PDF y fuentes del PDF. Varios están en Windows-1252, no en UTF-8 |
 | `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
 | `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
 | `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`; `informes/` = caché de PDFs |

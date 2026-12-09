@@ -1,0 +1,74 @@
+# 1. Segmentacion macro
+
+  primer orador                 : parrafo 48
+  ultimo orador                 : parrafo 1156
+  cierre '- Era la hora'        : parrafo 1157
+  primer FUNDAMENTO             : parrafo 582
+  primer EXPTE. (BAE)           : parrafo 828
+  BOLETIN DE ASUNTOS ENTRADOS   : parrafo 4953
+  COMUNICACIONES OFICIALES      : parrafo 4954
+  SANCIONES                     : parrafo 6977
+  fin de documento              : parrafo 7955
+
+## Heading 1 antes / despues del cierre de sesion
+  Heading 1 DENTRO de la sesion (con debate): 25
+  Heading 1 DESPUES del cierre (solo texto): 83
+    primero despues del cierre: [1159] 26.-DECLARACIÓN BENEPLÁCITO POR LA PARTICIPACIÓN DE REPRESENTANTES DE LA PROVICN
+    ultimo:                     [6977] SANCIONES
+
+## 'FUNDAMENTO' / 'FUNDAMENTOS' como parrafo (texto libre a vectorizar)
+  total: 224
+  [582] (Normal) FUNDAMENTOS
+  [663] (Normal) FUNDAMENTOS
+  [812] (Normal) FUNDAMENTOS
+  [862] (Normal) FUNDAMENTOS
+  [889] (Normal) FUNDAMENTOS
+  [935] (Normal) FUNDAMENTOS
+  [1018] (Normal) FUNDAMENTOS
+  [1110] (Normal) FUNDAMENTOS
+
+# 3. Forma de los parrafos del indice ('Contenido')
+
+  parrafo 'Contenido': None
+
+# 2. Alineacion de las 195 intervenciones contra paginas del PDF
+
+  Paginas con numero impreso != pagina fisica: 0 []
+
+  Intervenciones totales en .docx : 195
+  Localizadas en el PDF           : 182
+  No localizadas                  : 13
+  Fuera de orden                  : 0
+  Cobertura                       : 93.3%
+
+  ## No localizadas (probable corte entre paginas)
+    [472] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62428/23, proyecto de declarac
+    [482] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62492/23, proyecto de declarac
+    [492] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62449/23, proyecto de declarac
+    [502] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62490/23, proyecto de declarac
+    [512] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62498/23, proyecto de declarac
+    [522] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62478/23, proyecto de declarac
+    [532] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62477/23, proyecto de declarac
+    [542] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62476/23, proyecto de declarac
+    [552] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62482/23, proyecto de declarac
+    [562] Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Presupuesto, Imp
+    [619] Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Educación, Cultu
+    [713] Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Obras, Transport
+    [1086] Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Educación, Cultu
+
+  Rango de paginas de la sesion: 57 a 266
+
+  ## Muestra del mapeo parrafo -> pagina
+    parrafo    48 -> pagina   57  Sr. Presidente (Rovira).- Con la presencia de treinta y ocho
+    parrafo    51 -> pagina   57  Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olss
+    parrafo    57 -> pagina   58  Sr. Presidente (Rovira).- En consideración la versión taquig
+    parrafo    60 -> pagina   58  Sr. Presidente (Rovira).- Aprobada.
+    parrafo    64 -> pagina   58  Sr. Presidente (Rovira).- Tiene la palabra el diputado Cesin
+    parrafo    65 -> pagina   58  Sr. Cesino.- Señor presidente: en usted saludo al Pleno. Dar
+    parrafo    67 -> pagina   59  Sr. Presidente (Rovira).- Se va a votar la moción formulada 
+    parrafo    69 -> pagina   59  Sr. Presidente (Rovira).- Aprobada.
+    ...
+    parrafo  1144 -> pagina  265  Sr. Presidente (Rovira).- Aprobados.
+    parrafo  1148 -> pagina  265  Sr. Presidente (Rovira).- Tiene la palabra la diputada Duart
+    parrafo  1149 -> pagina  265  Sra. Duarte.- Señor presidente: mi pedido de la palabra, tie
+    parrafo  1156 -> pagina  266  Sr. Presidente (Rovira).- No habiendo más asuntos que tratar

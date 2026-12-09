@@ -1,0 +1,64 @@
+# PDF: DIARIO 15-06-2023 COMPLETO.pdf
+Paginas fisicas: 1255
+
+Caracteres extraidos: 1772466
+Promedio por pagina:  1412
+Paginas sin texto:    0 []
+  (si hay muchas paginas sin texto, el PDF es escaneado y requiere OCR)
+
+## Numero impreso en el pie vs pagina fisica
+
+  fisica  ultimas_lineas_de_la_pagina
+       1  ['Cámara de Representantes', 'Provincia de Misiones', 'República Argentina']
+       2  ['2', 'Bandera de la Provincia de Misiones', 'Comandante Andrés Guacurarí y Artigas']
+       3  ['Área Administrativa: Cinthya Gabriela Aranda.', 'Área Centro del Conocimiento Parlamentario: Roberto Sueldo.', 'Área Digesto Jurídico: Juan Matias Paonessa.']
+       4  ['Diputados Ausentes', 'NÚÑEZ, Rita Vanesa; RATIER BERRONDO, Jorge Ubaldo; TORRES,', 'Lilia Noemí.']
+       5  ['6 -MOCIONES DE SOBRE TABLAS ............................................................................ 81', '7 -MOCIÓN DE PREFERENCIA .................................................................................. 93', '8 -MOCIÓN DE SOBRE TABLAS ................................................................................ 99']
+       6  ['declarando', 'su', 'beneplácito por la participación de los representantes de la']
+      57  ['- Así se hace.', '- Aplausos.', '3 -VERSIÓN TAQUIGRÁFICA']
+      58  ['giros a los destinos respectivos; y una vez aprobado', 'ello, los diputados que tengan asuntos que incorporar', 'lo hagan a continuación.']
+      59  ['formulada por la diputada Fiege Wutzke.', '- Se vota y resulta afirmativa.', 'Sr. Presidente (Rovira).- Aprobada.']
+      60  ['es el Decreto 514/21, que compatibiliza  en el caso del', 'Programa Potenciar Trabajo con el empleo registrado y', 'es algo que ha venido reclamando justamente el sector']
+      61  ['DEL EXPEDIENTE D-62485/23', 'Sr. Presidente (Rovira).- Tiene la palabra el', 'diputado Mansilla.']
+      62  ['paso más, señor presidente, ante el conflicto planteado', 'con los productores  rurales y los trabajadores de', 'nuestra provincia. Pero también hay que rescatar la']
+
+## Offset detectado (pie numerico == pagina impresa)
+  offset=+0  en 2 paginas   (pagina_impresa = pagina_fisica +0)
+  offset=-64  en 1 paginas   (pagina_impresa = pagina_fisica -64)
+
+## Oradores por pagina (para el mapeo intervencion -> pagina)
+  Encabezados de orador hallados en el PDF: 195
+  Paginas que contienen al menos uno:       63
+
+## Primera pagina con oradores: volcado de las primeras 30 lineas
+  --- pagina fisica 57 ---
+  |  
+  |  
+  | “2023 - Año de la juventud para liderar el desarrollo sostenible y la economía del conocimiento; de la resiliencia ante el cambio 
+  | climático y de la agricultura familiar como sistema productivo que garantiza la soberanía alimentaria”. 
+  | 57 
+  |  
+  |  
+  | - En Posadas, a los quince 
+  | días del mes de junio del año dos 
+  | mil veintitrés, siendo la hora 18, 
+  | dice el: 
+  |  
+  | 1 -APERTURA DE LA SESIÓN 
+  |  
+  | Sr. Presidente (Rovira).- Con la presencia de 
+  | treinta y ocho señores diputados, se declara abierta la 
+  | cuarta 
+  | sesión 
+  | ordinaria 
+  | del 
+  | quincuagésimo 
+  | primer 
+  | Período Legislativo, año 2023/24. 
+  | 2 -IZAMIENTO DE LOS PABELLONES NACIONAL Y PROVINCIAL 
+  |  
+  | Sr. Presidente (Rovira).- Invito al diputado Ramón 
+  | Omar Olsson a izar el pabellón nacional, al diputado 
+  | Hugo Mario Passalacqua a izar el pabellón provincial, a 
+  | los demás diputados y público a ponerse de pie. 
+  | - Así se hace. 

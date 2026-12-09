@@ -1,0 +1,176 @@
+# Inventario estructural: DIARIO 15-06-2023 COMPLETO.docx
+
+Parrafos totales: 7956
+Tablas totales:   0
+Secciones:        1
+
+## Estilos de parrafo (frecuencia)
+
+    7608  Normal
+     121  Heading 2
+     119  Heading 3
+     108  Heading 1
+
+## Ejemplos por estilo (excluyendo el estilo mas frecuente)
+
+### Heading 1  (108 parrafos con texto)
+  [46] 1 -APERTURA DE LA SESIÓN
+  [49] 2 -IZAMIENTO DE LOS PABELLONES NACIONAL Y PROVINCIAL
+  [55] 3 -VERSIÓN TAQUIGRÁFICA
+  [62] 4 -MOCIÓN OMISIÓN DE LECTURA ORDEN DEL DÍA Y BAE
+  [195] 5 -MOCIONES DE PREFERENCIA
+  [219] 6 -MOCIONES DE SOBRE TABLAS
+
+### Heading 2  (121 parrafos con texto)
+  [71] I -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL EXPEDIENTE D-62465/23
+  [78] II -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LOS EXPEDIENTES D-62460/23, D-62461/23, D-62462/23, D-62463/23 Y D-62498/23
+  [85] III -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL EXPEDIENTE D-62485/23
+  [93] IV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LOS EXPEDIENTES D-62487/23 Y D-62486/23
+  [103] V -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL EXPEDIENTE D-62493/23
+  [111] VI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS
+
+### Heading 3  (119 parrafos con texto)
+  [4955] Del Señor Gobernador, comunicando su ausencia de la Provincia EXPTE. P.E. 10874/23.
+  [4956] Del Señor Gobernador, comunicando su regreso a la Provincia.EXPTE. P.E. 10875/23.
+  [4958] De la diputada Balán, comunicando su ausencia de la Provincia EXPTE. D-62370/23.
+  [4959] De la diputada Torres, comunicando su ausencia a la Sesión del día 8 de junio de 2023. EXPTE. D-62417/23.
+  [4962] -I Dictamen de la Comisión de Legislación General, Justicia y Comunicaciones, en el proyecto de la diputada Sawicz, declarando su beneplácito por el Día de la P
+  [6981] LEY VI - N.° 330
+
+## Formato dentro del estilo dominante ('Normal')
+
+### runs=-  align=None  -> 3322 parrafos
+  [464] Se va a votar.
+  [465] - Se vota y resulta afirmativa.
+  [467] Se pasa a considerar el Punto I, sobre tablas.
+  [477] Se pasa a considerar el Punto II, sobre tablas.
+
+### runs=b  align=CENTER (1)  -> 1696 parrafos
+  [0] Diario de la II Sesión Ordinaria
+  [1] IV Reunión
+  [2] LI Período Legislativo
+  [3] 01 de junio de 2023
+
+### runs=b  align=None  -> 1602 parrafos
+  [25] Área Parlamentaria: Gladys Mabel López.
+  [26] Área Administrativa: Cinthya Gabriela Aranda.
+  [27] Área Centro del Conocimiento Parlamentario: Roberto Sueldo.
+  [34] ÁLVEZ, Blanca Ester; BALÁN, Soledad; BANDERA, María Cristina; BEZUS, Verónica Adriana; CÁCERES, Felicia Mabel; CENTENO, Anazul; CESINO, Jorge Martín; 
+
+### runs=bi  align=None  -> 119 parrafos
+  [48] Sr. Presidente (Rovira).- Con la presencia de treinta y ocho señores diputados, se declara abierta la cuarta sesión ordinaria del quincuagésimo primer
+  [51] Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olsson a izar el pabellón nacional, al diputado Hugo Mario Passalacqua a izar el pabellón prov
+  [57] Sr. Presidente (Rovira).- En consideración la versión taquigráfica de la sesión anterior.
+  [60] Sr. Presidente (Rovira).- Aprobada.
+
+### runs=i  align=None  -> 79 parrafos
+  [44] - En Posadas, a los quince días del mes de junio del año dos mil veintitrés, siendo la hora 18, dice el:
+  [66] Mociono se omita la lectura del boletín de asuntos entrados, atento a que los legisladores cuentan con el mismo, teniéndose por informados las comunic
+  [97] La otra incorporación es el Expediente D-62486/23, proyecto de declaración en el cual se solicita se declare de Interés Provincial el protocolo de act
+  [98] La Unión Cívica Radical con este protocolo promueve la igualdad y formación de cuadros políticos con perspectiva de género, estas acciones buscan gene
+
+### runs=-  align=CENTER (1)  -> 41 parrafos
+  [52] - Así se hace.
+  [53] - Aplausos.
+  [58] -.Se va a votar.
+  [59] - Se vota y resulta afirmativa.
+
+### runs=b  align=LEFT (0)  -> 9 parrafos
+  [14] Presidencia: Carlos Eduardo Rovira
+  [15] Vicepresidente Primero: Hugo Mario Passalacqua
+  [18] Área Parlamentaria: José Gabriel Manitto.
+  [19] Área Administrativa: Jorge Peroni.
+
+### runs=bu  align=CENTER (1)  -> 3 parrafos
+  [775] SISTEMA DE GESTIÓN HOLÍSTICA DE AGUA PLUVIAL
+  [776] CAPÍTULO I
+  [777] CREACIÓN
+
+### runs=bi  align=LEFT (0)  -> 1 parrafos
+  [472] Sr. Secretario (Manitto).- Leyendo: “Expediente D-62428/23, proyecto de declaración de los diputados Yamila Lisette Ruíz, Soledad Balán, Jorge Martín 
+
+### runs=i  align=LEFT (0)  -> 1 parrafos
+  [534] - Se vota y resulta afirmativa.
+
+### runs=bu  align=None  -> 1 parrafos
+  [810] ARTÍCULO 12.- Comuníquese al Poder Ejecutivo.
+
+## Patrones estructurales candidatos
+
+### orador (Sr./Sra. X.-)  -> 195 coincidencias   /^\s*(Sr|Sra)\.\s/
+  [48] Sr. Presidente (Rovira).- Con la presencia de treinta y ocho señores diputados, se declara abierta la cuarta sesión ordinaria del 
+  [51] Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olsson a izar el pabellón nacional, al diputado Hugo Mario Passalacqua a i
+  [57] Sr. Presidente (Rovira).- En consideración la versión taquigráfica de la sesión anterior.
+  [60] Sr. Presidente (Rovira).- Aprobada.
+  [64] Sr. Presidente (Rovira).- Tiene la palabra el diputado Cesino.
+
+### orador con cargo (Sr. Presidente (X).-)  -> 157 coincidencias   /^\s*(Sr|Sra)\.\s+[^.(]*\([^)]+\)\.-/
+  [48] Sr. Presidente (Rovira).- Con la presencia de treinta y ocho señores diputados, se declara abierta la cuarta sesión ordinaria del 
+  [51] Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olsson a izar el pabellón nacional, al diputado Hugo Mario Passalacqua a i
+  [57] Sr. Presidente (Rovira).- En consideración la versión taquigráfica de la sesión anterior.
+  [60] Sr. Presidente (Rovira).- Aprobada.
+  [64] Sr. Presidente (Rovira).- Tiene la palabra el diputado Cesino.
+
+### acotacion taquigrafica (guion inicial)  -> 192 coincidencias   /^\s*[-–—]/
+  [44] - En Posadas, a los quince días del mes de junio del año dos mil veintitrés, siendo la hora 18, dice el:
+  [52] - Así se hace.
+  [53] - Aplausos.
+  [58] -.Se va a votar.
+  [59] - Se vota y resulta afirmativa.
+
+### resultado de votacion  -> 0 coincidencias   /se\s+vota\s+y\s+resulta/
+
+### se va a votar  -> 44 coincidencias   /[Ss]e\s+va\s+a\s+votar/
+  [58] -.Se va a votar.
+  [67] Sr. Presidente (Rovira).- Se va a votar la moción formulada por el diputado Cesino.
+  [75] Sr. Presidente (Rovira).- Se va a votar la moción formulada por la diputada Fiege Wutzke.
+  [81] Sr. Presidente (Rovira).- Se va a votar la moción formulada por la diputada Bezus.
+  [89] Sr. Presidente (Rovira).- Se va a votar la moción formulada por el diputado Mansilla.
+
+### expediente D-nnnnn/nn  -> 518 coincidencias   /\b[A-Z]{1,3}\s?-?\s?\d{4,6}\s?/\s?\d{2}\b/
+  [71] I -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL EXPEDIENTE D-62465/23
+  [74] Sra. Fiege Wutzke.- Señor presidente: solicito la incorporación al boletín de asuntos entrados del Expediente D-62465/23, es un pr
+  [78] II -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LOS EXPEDIENTES D-62460/23, D-62461/23, D-62462/23, D-62463/23 Y D-62498/23
+  [80] Sra. Bezus.- Señor presidente: buenas tardes al Pleno y a todos los que nos acompañan hoy en esta Casa. Solicito la incorporación 
+  [85] III -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL EXPEDIENTE D-62485/23
+
+### titulo de seccion numerado (1 -TEXTO)  -> 28 coincidencias   /^\s*\d{1,3}\s*-\s*[A-ZÁÉÍÓÚÑ]/
+  [46] 1 -APERTURA DE LA SESIÓN
+  [49] 2 -IZAMIENTO DE LOS PABELLONES NACIONAL Y PROVINCIAL
+  [55] 3 -VERSIÓN TAQUIGRÁFICA
+  [62] 4 -MOCIÓN OMISIÓN DE LECTURA ORDEN DEL DÍA Y BAE
+  [195] 5 -MOCIONES DE PREFERENCIA
+
+### subtitulo romano (I - texto)  -> 106 coincidencias   /^\s*[IVXLC]+\s*-\s/
+  [357] I - Dictamen de la Comisión de Presupuesto, Impuestos, Hacienda y Asuntos Económicos, en el proyecto de ley del diputado Lucas Aní
+  [358] II - Dictamen de la Comisión de Educación, Cultura, Innovación Tecnológica y Deporte, en el proyecto de ley del diputado Lucas Aní
+  [359] III - Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, en los proyectos de ley de los diputados Carlos Eduardo R
+  [360] IV - Dictamen de la Comisión de Educación, Cultura, Innovación Tecnológica y Deporte, en el proyecto de ley del diputado Jorge Mar
+  [361] V - Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, resolviendo remitir al Archivo, un expediente. Expediente P
+
+### dictamen de comision  -> 216 coincidencias   /Dictamen\s+de\s+la\s+Comisión/
+  [357] I - Dictamen de la Comisión de Presupuesto, Impuestos, Hacienda y Asuntos Económicos, en el proyecto de ley del diputado Lucas Aní
+  [358] II - Dictamen de la Comisión de Educación, Cultura, Innovación Tecnológica y Deporte, en el proyecto de ley del diputado Lucas Aní
+  [359] III - Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, en los proyectos de ley de los diputados Carlos Eduardo R
+  [360] IV - Dictamen de la Comisión de Educación, Cultura, Innovación Tecnológica y Deporte, en el proyecto de ley del diputado Jorge Mar
+  [361] V - Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, resolviendo remitir al Archivo, un expediente. Expediente P
+
+### APLAUSOS / acotacion en mayusculas  -> 4 coincidencias   /\b(APLAUSOS|Aplausos)\b/
+  [53] - Aplausos.
+  [228] - Aplausos.
+  [235] - Aplausos.
+  [1155] - Aplausos.
+
+### asistencia (APELLIDO, Nombre;)  -> 3 coincidencias   /[A-ZÁÉÍÓÚÑ]{3,},\s+[A-Z][a-z]+.*;/
+  [34] ÁLVEZ, Blanca Ester; BALÁN, Soledad; BANDERA, María Cristina; BEZUS, Verónica Adriana; CÁCERES, Felicia Mabel; CENTENO, Anazul; CE
+  [37] NÚÑEZ, Rita Vanesa; RATIER BERRONDO, Jorge Ubaldo; TORRES, Lilia Noemí.
+  [619] Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Educación, Cultura, Innovación Tecnológica y Deporte, en el proyec
+
+## Encabezados / pies de pagina por seccion
+
+  seccion 0: header='“2023 - Año de la juventud para liderar el desarrollo sostenible y la economía del conocimiento; de la resiliencia ante el cambio climático y de la agricultura familiar como sistema productivo que garantiza la soberanía alimentaria”.'
+              footer=''
+              -> footer contiene un campo PAGE (numeracion automatica)
+
+## Saltos de pagina explicitos en el cuerpo: 3
+   (si es 0, la paginacion es solo por flujo -> el .docx no permite citar pagina)

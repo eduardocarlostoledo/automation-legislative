@@ -12,6 +12,9 @@ venv/
 *.zip
 *.7z
 
+# Documentos internos: no van a un repositorio público
+seguridad-observaciones.md
+
 # Respaldo local de diarios (~656 MB): NO va al repositorio, que es público
 respaldo/diarios/
 

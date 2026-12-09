@@ -1,0 +1,49 @@
+# A. Fuentes del PDF
+
+  basefont / tipo / encoding  -> paginas donde aparece
+    400  Arial,Italic                             Type0        enc='Identity-H'
+    400  Arial,Italic                             TrueType     enc='WinAnsiEncoding'
+    400  Times New Roman,Italic                   TrueType     enc='WinAnsiEncoding'
+    399  Arial                                    TrueType     enc='WinAnsiEncoding'
+    388  ABCDEE+Source Code Pro                   TrueType     enc='WinAnsiEncoding'
+    281  ABCDEE+Source Code Pro,Bold              TrueType     enc='WinAnsiEncoding'
+    139  ABCDEE+Source Code Pro                   Type0        enc='Identity-H'
+     51  ABCDEE+Calibri                           TrueType     enc='WinAnsiEncoding'
+     12  ABCDEE+Source Code Pro,Bold              Type0        enc='Identity-H'
+     11  ABCDEE+Century                           TrueType     enc='WinAnsiEncoding'
+      3  Arial,Bold                               TrueType     enc='WinAnsiEncoding'
+      2  Arial                                    Type0        enc='Identity-H'
+      1  Times New Roman                          TrueType     enc='WinAnsiEncoding'
+
+  Nota: un encoding vacio o 'Identity-H' sin ToUnicode produce
+  extraccion de glifos incorrecta (el texto sale como basura).
+
+## Spans de la pagina 142 y su fuente (donde aparece la corrupcion)
+
+  font=Source Code Pro,Bold               size=14.0  'Sr. Secretario (Manitto).-'
+  font=Source Code Pro                    size=14.0  'Leyendo: ‚Erj_^cente D-'   <-- CORRUPTO
+  font=Source Code Pro                    size=14.0  's Scfpc[ Al[]_fc Rid[m‛.'   <-- CORRUPTO
+
+# B. Alineacion: substring exacto vs superposicion de tokens
+
+  Intervenciones                      : 195
+  Localizadas por substring exacto    : 0  (0.0%)
+  Localizadas por tokens (>=0.6)      : 5  (2.6%)
+
+  ## Fallos remanentes de la alineacion por tokens
+    [48] mejor_pagina=1 score=0.35  Sr. Presidente (Rovira).- Con la presencia de treinta y ocho señores d
+    [51] mejor_pagina=8 score=0.43  Sr. Presidente (Rovira).- Invito al diputado Ramón Omar Olsson a izar 
+    [57] mejor_pagina=5 score=0.43  Sr. Presidente (Rovira).- En consideración la versión taquigráfica de 
+    [60] mejor_pagina=3 score=0.33  Sr. Presidente (Rovira).- Aprobada.
+    [64] mejor_pagina=6 score=0.50  Sr. Presidente (Rovira).- Tiene la palabra el diputado Cesino.
+    [65] mejor_pagina=6 score=0.36  Sr. Cesino.- Señor presidente: en usted saludo al Pleno. Dar la bienve
+    [67] mejor_pagina=6 score=0.50  Sr. Presidente (Rovira).- Se va a votar la moción formulada por el dip
+    [69] mejor_pagina=3 score=0.33  Sr. Presidente (Rovira).- Aprobada.
+    [73] mejor_pagina=4 score=0.43  Sr. Presidente (Rovira).- Tiene la palabra la diputada Fiege Wutzke.
+    [74] mejor_pagina=7 score=0.48  Sra. Fiege Wutzke.- Señor presidente: solicito la incorporación al bol
+    [75] mejor_pagina=7 score=0.44  Sr. Presidente (Rovira).- Se va a votar la moción formulada por la dip
+    [77] mejor_pagina=3 score=0.33  Sr. Presidente (Rovira).- Aprobada.
+
+  Secuencia de paginas monotona creciente: True
+  Rango de paginas: 5 a 14
+  Score medio: 0.617   minimo: 0.60
