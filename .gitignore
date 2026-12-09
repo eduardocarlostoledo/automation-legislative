@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit: credenciales locales, nunca al repositorio
+.streamlit/secrets.toml
+
+# Comprimidos (copias completas del proyecto: pesan mucho y Git no los compara)
+*.rar
+*.zip
+*.7z
+
+# Salidas que genera el revisor
+*_REVISADO.docx
+padron_propuesto.json
+
+# Archivos temporales de Word y del sistema
+~$*
+*.tmp
+Thumbs.db
+desktop.ini

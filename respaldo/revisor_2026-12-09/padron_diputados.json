@@ -1,0 +1,513 @@
+{
+ "_leeme": [
+  "Padrón de diputados en funciones de la Cámara de Representantes de Misiones (40 bancas).",
+  "Cada fila es un mandato: 'desde' y 'hasta' inclusive; 'hasta': null = sigue en funciones.",
+  "El control ASISTENCIA_* compara la portada del Diario contra quienes estaban en funciones el día de la sesión.",
+  "Armado el 28-09-2026 a partir de las portadas de 50 diarios (mayo 2023 - septiembre 2026).",
+  "Las fechas de los reemplazos a mitad de período (Rojas/Tartaglino, Kiczka, Fiege Wutzke/Mela, Umfurer,",
+  "Puerta/Ahumada) están INFERIDAS entre dos sesiones: corregirlas con la fecha de la resolución de incorporación.",
+  "Del 26-09-2024 al 07-05-2025 hay 39 en funciones: la banca de Kiczka quedó vacante.",
+  "Cuando cambie la composición: poner 'hasta' al que sale y agregar una fila al que entra."
+ ],
+ "bancas": 40,
+ "diputados": [
+  {
+   "apellido": "AHUMADA",
+   "nombres": "Juan Alberto",
+   "desde": "2025-09-04",
+   "hasta": null
+  },
+  {
+   "apellido": "ÁLVEZ",
+   "nombres": "Blanca Ester",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "AMARILLA",
+   "nombres": "Ramón Oscar",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "ARJOL",
+   "nombres": "Martín Alfredo",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "ARNHOLD",
+   "nombres": "Alejandro Fabián",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BAETKE",
+   "nombres": "Astrid Anna Carolina",
+   "desde": "2023-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "BÁEZ",
+   "nombres": "Walter Fabio",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BAHR",
+   "nombres": "Aryhatne Nicold",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BALÁN",
+   "nombres": "Soledad",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "BANDERA",
+   "nombres": "María Cristina",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "BÁRBARO",
+   "nombres": "Héctor Orlando",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BENÍTEZ",
+   "nombres": "Roberto Hugo",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BEZUS",
+   "nombres": "Verónica Adriana",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "BUNDZIAK",
+   "nombres": "Rudi Samuel",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "BUTVILOFSKY",
+   "nombres": "Sara Carolina",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "CÁCERES",
+   "nombres": "Felicia Mabel",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "CASTRO",
+   "nombres": "Cristian Gabriel",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "CENTENO",
+   "nombres": "Anazul",
+   "desde": "2021-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "CESINO",
+   "nombres": "Jorge Martín",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "CORNELIUS",
+   "nombres": "Gladys Haydee",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "DUARTE",
+   "nombres": "Isidro Javier",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "DUARTE",
+   "nombres": "Laura Grisel",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "FIEGE WUTZKE",
+   "nombres": "Karen Victoria",
+   "desde": "2021-12-10",
+   "hasta": "2025-05-07"
+  },
+  {
+   "apellido": "FLORES",
+   "nombres": "Rita Marina",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "FONSECA",
+   "nombres": "Francisco",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "FRANCO",
+   "nombres": "Jorge Daniel",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "FRANCO",
+   "nombres": "Paula Virginia",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "GONZÁLEZ CORIA",
+   "nombres": "Selva Mikaela Daniela",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "GÖRING",
+   "nombres": "Elvani Elisa",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "GUERRERO",
+   "nombres": "Nelli Beatriz",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "HERRERA AHUAD",
+   "nombres": "Oscar Alberto",
+   "desde": "2023-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "KICZKA",
+   "nombres": "Germán",
+   "desde": "2021-12-10",
+   "hasta": "2024-09-25"
+  },
+  {
+   "apellido": "KOCH",
+   "nombres": "Santiago Nicolás",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "KURTZ",
+   "nombres": "Rosa Margarita",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "LABANDOCZKA",
+   "nombres": "Analía Bibiana",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "LACOUR",
+   "nombres": "Jorge Eduardo",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "LEMES",
+   "nombres": "Waldovino Enio",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "LEZCANO",
+   "nombres": "Jorge Alberto",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "LLERA",
+   "nombres": "Héctor Ricardo",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "LOREIRO",
+   "nombres": "Horacio Guido",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "MACÍAS",
+   "nombres": "Sebastián Horacio",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "MANGONE",
+   "nombres": "Débora Solange",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "MANSILLA",
+   "nombres": "Santiago Javier",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "MANZONI",
+   "nombres": "Osvaldo Héctor",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "MARTÍNEZ",
+   "nombres": "Carlos Horacio",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "MELA",
+   "nombres": "Paulino Javier",
+   "desde": "2025-05-08",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "MÉNDEZ ASÓN",
+   "nombres": "María del Carmen",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "NUÑEZ",
+   "nombres": "Blanca Raquel",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "NUÑEZ",
+   "nombres": "Carlos Adrián",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "NUÑEZ",
+   "nombres": "Miguel Orlando",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "NÚÑEZ",
+   "nombres": "Rita Vanesa",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "OLSSON",
+   "nombres": "Ramón Omar",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "PASSALACQUA",
+   "nombres": "Hugo Mario",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "PASTORI",
+   "nombres": "José Luis",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "PEREYRA PIGERL",
+   "nombres": "Héctor Rafael",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "PETTERSON",
+   "nombres": "Julio Alfredo",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "PIANESI",
+   "nombres": "Ariel Fernando",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "PUERTA",
+   "nombres": "Pedro Ramón",
+   "desde": "2023-12-10",
+   "hasta": "2025-09-03"
+  },
+  {
+   "apellido": "RATIER BERRONDO",
+   "nombres": "Jorge Ubaldo",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "RÍOS",
+   "nombres": "Walter Roque",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "ROA",
+   "nombres": "Rolando Ariel",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "RODRÍGUEZ",
+   "nombres": "Elvio Ceferino",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "RODRÍGUEZ",
+   "nombres": "Juan Manuel",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "ROJAS",
+   "nombres": "Silvia Araceli",
+   "desde": "2021-12-10",
+   "hasta": "2024-08-28"
+  },
+  {
+   "apellido": "ROJAS DECUT",
+   "nombres": "Sonia Elizabeth",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "ROMERO",
+   "nombres": "Lucas Aníbal",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "ROVIRA",
+   "nombres": "Carlos Eduardo",
+   "desde": "2021-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "RUÍZ",
+   "nombres": "Yamila Lisette",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "SANCHO",
+   "nombres": "Martín Braulio",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "SAWICZ",
+   "nombres": "Norma Raquel",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "SCHIERSE",
+   "nombres": "María Heidy",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "SERENO",
+   "nombres": "Martín Aníbal",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "SOBOCZINSKI",
+   "nombres": "Roque",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "SOLER",
+   "nombres": "Arabela Azul María",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "STEKLER",
+   "nombres": "Bárbara Samantha",
+   "desde": "2025-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "SZYCHOWSKI",
+   "nombres": "Juan José",
+   "desde": "2023-12-10",
+   "hasta": null
+  },
+  {
+   "apellido": "TARTAGLINO",
+   "nombres": "Lilian Catalina",
+   "desde": "2024-08-29",
+   "hasta": null
+  },
+  {
+   "apellido": "TORRES",
+   "nombres": "Lilia Noemí",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "UMFURER",
+   "nombres": "Nancy Karina",
+   "desde": "2025-05-08",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "VAIDER",
+   "nombres": "Suzel Antonia",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "VELÁZQUEZ LARRABURU",
+   "nombres": "Roxana Paola",
+   "desde": "2021-12-10",
+   "hasta": "2023-12-09"
+  },
+  {
+   "apellido": "VIALEY",
+   "nombres": "Mario Ramón",
+   "desde": "2021-12-10",
+   "hasta": "2025-12-09"
+  },
+  {
+   "apellido": "ZALESAK",
+   "nombres": "Alicia Beatriz",
+   "desde": "2023-12-10",
+   "hasta": null
+  }
+ ]
+}

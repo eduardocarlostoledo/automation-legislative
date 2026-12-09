@@ -1,0 +1,813 @@
+﻿archivo;gravedad;codigo;parrafo;mensaje
+07 MAY 2026 ORDINARIA.docx;REVISAR;EXPTE_NIVEL;20952;D-69343/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+07 MAY 2026 ORDINARIA.docx;AVISO;EXPTE_NIVEL;926;719 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-69532/25): entran al índice, pero sin el formato de Título 3
+07 MAY 2026 ORDINARIA.docx;REVISAR;VER_ILEGIBLE;175;Remisión sin número reconocible: '*Ver Resolución C.R./03 -2026/27, en Apéndice.'
+07 MAY 2026 ORDINARIA.docx;REVISAR;SANCION_HUERFANA;22581;C.R./R. 1-2026/27 está en el Apéndice y nada remite a ella
+07 MAY 2026 ORDINARIA.docx;REVISAR;SANCION_HUERFANA;22591;C.R./R. 3-2026/27 está en el Apéndice y nada remite a ella
+D 250918 COMPLETO TERMINADO.docx;REVISAR;QUORUM;27;Quórum de apertura 38, la portada lista 40 (¿llegaron 2 después?)
+D 250918 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4336;D-69003/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+D 250918 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4475;D-68995/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+D 250918 COMPLETO TERMINADO.docx;REVISAR;VER_DUPLICADO;2193;C.R./D. 1007-2025/26 citada 2 veces (párrafos 2167, 2193)
+D 250918 COMPLETO TERMINADO.docx;REVISAR;SANCION_HUERFANA;4697;Ley VI - N.° 359 está en el Apéndice y nada remite a ella
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;4904;C.R./D. 974-2025/26 difiere del texto aprobado en el punto 33 (similitud 88%): aprobado «…no pudieron callar realizadas en la ciudad…» / sancionado «…no pudieron callar realizado en la ciudad…»
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;4916;C.R./D. 976-2025/26 difiere del texto aprobado en el punto 35 (similitud 65%): aprobado «…posse municipalidad de colonia aurora municipalidad de el soberbio municipalidad de san vicente municipalidad de fracran…» / sancionado «…posse municipalidad de aristobulo del valle…»
+D 250918 COMPLETO TERMINADO.docx;ERROR;TEXTO_SANCION;5043;C.R./D. 997-2025/26 difiere del texto aprobado en el punto 55 (similitud 47%): aprobado «…beneplacito por el 12 encuentro nacional de renault 12…» / sancionado «…beneplacito por el 68 aniversario del superior tribunal de justicia de…»
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5091;C.R./D. 1005-2025/26 difiere del texto aprobado en el punto 63 (similitud 89%): aprobado «…de la provincia en el marco del…» / sancionado «…de la provincia durante el campeonato mundial…»
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5175;C.R./D. 1019-2025/26 difiere del texto aprobado en el punto 78 (similitud 88%): aprobado «…ciudad de posadas los dias 11 12 y…» / sancionado «…ciudad de posadas del 11 al 13…»
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5229;C.R./D. 1028-2025/26 difiere del texto aprobado en el punto 87 (similitud 86%): aprobado «…centro medico schmidt entro unico coordinador de ablaciones e implantes de misiones coordinador de ablacion e…» / sancionado «…centro medico schmidt…»
+D 250918 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5247;C.R./D. 1031-2025/26 difiere del texto aprobado en el punto 90 (similitud 88%): aprobado «…ciencia y tecnologia de la provincia municipalidad de apostoles consejo general de…» / sancionado «…ciencia y tecnologia consejo general de…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4716;D-69052/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+D 250925 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;5092;D-69067/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+D 250925 COMPLETO TERMINADO.docx;AVISO;EXPTE_NIVEL;4158;30 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-69097/25): entran al índice, pero sin el formato de Título 3
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5720;C.R./D. 1061-2025/26 difiere del texto aprobado en el punto 57 (similitud 88%): aprobado «…primero de interes provincial el congreso de…» / sancionado «…primero su beneplacito por el congreso de…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5726;C.R./D. 1062-2025/26 difiere del texto aprobado en el punto 58 (similitud 88%): aprobado «…primero de interes provincial las xxxvii jornadas…» / sancionado «…primero su beneplacito por las xxxvii jornadas…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5738;C.R./D. 1064-2025/26 difiere del texto aprobado en el punto 60 (similitud 82%): aprobado «…argentino en el masters hockey panam…» / sancionado «…argentino en el panamericano masters que se…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5756;C.R./D. 1067-2025/26 difiere del texto aprobado en el punto 63 (similitud 89%): aprobado «…vl3 en el pan american south american canoe sprint championship realizado en la…» / sancionado «…vl3 en el campeonato sudamericano y panamericano de paracanotaje realizado en la…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5768;C.R./D. 1069-2025/26 difiere del texto aprobado en el punto 65 (similitud 87%): aprobado «…primero de interes provincial el encuentro de…» / sancionado «…primero su beneplacito por el encuentro de…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5786;C.R./D. 1072-2025/26 difiere del texto aprobado en el punto 68 (similitud 86%): aprobado «…por el dia de los derechos…» / sancionado «…por el dia nacional de los derechos…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5870;C.R./D. 1086-2025/26 difiere del texto aprobado en el punto 82 (similitud 87%): aprobado «…reciclar realizado por el municipio de eldorado segundo…» / sancionado «…reciclar realizado por la ciudad de eldorado segundo…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5900;C.R./D. 1091-2025/26 difiere del texto aprobado en el punto 87 (similitud 89%): aprobado «…ramon madariaga y alcolegio de profesionales de…» / sancionado «…ramon madariaga y al colegio de profesionales de…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5906;C.R./D. 1092-2025/26 difiere del texto aprobado en el punto 88 (similitud 89%): aprobado «…instituto medico de especialista rehabilitacion fundacion nona…» / sancionado «…instituto medico de especialistas rehabilitacion fundacion nona…»
+D 250925 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5912;C.R./D. 1093-2025/26 difiere del texto aprobado en el punto 89 (similitud 90%): aprobado «…de salud publica parque de la…» / sancionado «…de salud publica de la provincia parque de la…»
+Diario  21-05-26 TERMINADO.docx;ERROR;FECHA;28;Fechas que no coinciden: portada=2026-06-21, apertura=2026-05-21, sanciones=2026-05-21
+Diario  21-05-26 TERMINADO.docx;ERROR;PUNTO_SALTO;2673;Del punto 77 se pasa al 79
+Diario  21-05-26 TERMINADO.docx;ERROR;PUNTO_SALTO;4472;Del punto 138 se pasa al 140
+Diario  21-05-26 TERMINADO.docx;REVISAR;SUBPUNTO_CONTINUA;250;'XVIII' quedó bajo el punto 8 (MOCIÓN DE SOBRE TABLAS DEL EXPEDIENTE D-) continuando la numeración del anterior
+Diario  21-05-26 TERMINADO.docx;REVISAR;EXPTE_NIVEL;6149;D-70120/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario  21-05-26 TERMINADO.docx;AVISO;EXPTE_NIVEL;6220;30 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70186/26): entran al índice, pero sin el formato de Título 3
+Diario  21-05-26 TERMINADO.docx;ERROR;VER_PERIODO;1083;132 remisiones dicen período 2025/26 y el Apéndice es 2026/27 (párrafos 1083, 1110, 1142, 1168, 1215, 1538…)
+Diario  21-05-26 TERMINADO.docx;REVISAR;VER_DUPLICADO;249;C.R./D. S/T 9-2026/27 citada 2 veces (párrafos 225, 249)
+Diario  21-05-26 TERMINADO.docx;REVISAR;SANCION_HUERFANA;7262;C.R./D. S/T 10-2026/27 está en el Apéndice y nada remite a ella
+Diario  251002 COMPLETO TERMINADO.docx;REVISAR;PALABRA_GENERO;508;'la diputada Vaider' pero el turno dice 'Sr.'
+Diario  251002 COMPLETO TERMINADO.docx;ERROR;PUNTO_REPETIDO;2568;El punto 74 está dos veces
+Diario  251002 COMPLETO TERMINADO.docx;AVISO;EXPTE_NIVEL;3273;104 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-69126/25): entran al índice, pero sin el formato de Título 3
+Diario  251002 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;6340;C.R./D. 1127-2025/26 difiere del texto aprobado en el punto 45 (similitud 77%): aprobado «…oberena que se realizara en el parque…» / sancionado «…oberena que se realiza en el parque…»
+Diario  251002 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;6460;C.R./D. 1147-2025/26 difiere del texto aprobado en el punto 65 (similitud 87%): aprobado «…200 anos de inmigracion alemana en…» / sancionado «…200 anos de la inmigracion alemana en…»
+DIARIO 02-07-2026.docx;REVISAR;QUORUM;27;Quórum de apertura 37, la portada lista 38 (¿llegaron 1 después?)
+DIARIO 02-07-2026.docx;REVISAR;SUBPUNTO_CONTINUA;192;'XIX' quedó bajo el punto 5 (MOCIÓN DE INCORPORACIÓN DE DICTÁMENES) continuando la numeración del anterior
+DIARIO 02-07-2026.docx;AVISO;EXPTE_NIVEL;2280;58 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70488/26): entran al índice, pero sin el formato de Título 3
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;220;Período con año completo: '*Ver Declaración C.R./D. S/T. 37-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;221;Período con año completo: '*Ver Declaración C.R./D. S/T. 38-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;222;Período con año completo: '*Ver Declaración C.R./D. S/T. 39-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;251;Período con año completo: '*Ver Declaración C.R./D. S/T. 40-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;258;Período con año completo: '*Ver Declaración C.R./D. S/T. 41-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;299;Período con año completo: '*Ver Declaración C.R./D. S/T. 42-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;312;Período con año completo: '*Ver Declaración C.R./D. S/T. 43-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;341;Período con año completo: '*Ver Declaración C.R./D. S/T. 44-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;393;Período con año completo: '*Ver Declaración C.R./D. S/T. 45-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;AVISO;VER_FORMATO;394;Período con año completo: '*Ver Declaración C.R./D. S/T. 46-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 02-07-2026.docx;REVISAR;TEXTO_SANCION;4019;C.R./D. 422-2026/27 difiere del texto aprobado en el punto 69 (similitud 82%): aprobado «…beneplacito por el ceremonia de juramento de…» / sancionado «…beneplacito por el acto de jura a…»
+Diario 04-06-2026 TERMINADO.docx;REVISAR;PRESIDENTE;977;'Sr. Presidente (Herrera Ahuad)' ×1: no figura entre las autoridades de la portada
+Diario 04-06-2026 TERMINADO.docx;AVISO;ESTILO;297;'9 -MOCIÓN DE PREFERENCIA DEL EXPEDIENTE D-69981/26' sin estilo Título 1: no sale en el índice
+Diario 04-06-2026 TERMINADO.docx;AVISO;ESTILO;134;'VII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOSDEL EX' sin estilo Título 2: no sale en el índice
+Diario 04-06-2026 TERMINADO.docx;AVISO;ESTILO;214;'XVII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario 04-06-2026 TERMINADO.docx;AVISO;ESTILO;230;'XVIII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario 04-06-2026 TERMINADO.docx;AVISO;EXPTE_NIVEL;2119;62 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70263/26): entran al índice, pero sin el formato de Título 3
+Diario 04-06-2026 TERMINADO.docx;REVISAR;TEXTO_SANCION;4182;C.R./D. 270-2026/27 difiere del texto aprobado en el punto 40 (similitud 89%): aprobado «…nacional de misiones departamento de educacion…» / sancionado «…nacional de misiones universidad nacional del alto uruguay consejo provincial de discapacidad departamento de educacion…»
+Diario 04-06-2026 TERMINADO.docx;REVISAR;TEXTO_SANCION;4188;C.R./D. 271-2026/27 difiere del texto aprobado en el punto 41 (similitud 74%): aprobado «…y tecnologia forense realizado en el colegio de abogados de la provincia de misiones el 15…» / sancionado «…y tecnologia forense segundo remitir copia…»
+Diario 04-06-2026 TERMINADO.docx;REVISAR;TEXTO_SANCION;4242;C.R./D. 280-2026/27 difiere del texto aprobado en el punto 50 (similitud 84%): aprobado «…finales de newcom en las categorias juvenil femenino 50 y master 60 realizadas en el…» / sancionado «…finales de newcom realizadas en el…»
+DIARIO 05-10-2023.docx;REVISAR;PALABRA_OTRO;155;Se da la palabra a 'Rojas Decut' y habla 'Olsson'
+DIARIO 05-10-2023.docx;AVISO;ESTILO;48;'I -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;56;'II -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;65;'III -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;73;'IV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;82;'V -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;90;'VI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;96;'VII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;103;'VIII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;118;'IX -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;130;'X -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;142;'XI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;152;'XII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;163;'XIII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;170;'XIV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;176;'XV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;187;'XVI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;193;'XVII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;427;'LXXXVIII -Dictamen de la Comisión del Mercado Común del Sur,' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;AVISO;ESTILO;485;'CXLVI -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+DIARIO 05-10-2023.docx;REVISAR;EXPTE_NIVEL;6395;D-63622/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO 05-10-2023.docx;AVISO;EXPTE_NIVEL;6360;14 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-63584/23): entran al índice, pero sin el formato de Título 3
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4832;Remite a C.R./D. 891-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4858;Remite a C.R./D. 892-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4903;Remite a C.R./D. 893-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4927;Remite a C.R./D. 894-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4953;Remite a C.R./D. 895-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;4977;Remite a C.R./D. 896-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;5004;Remite a C.R./D. 897-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;5112;Remite a C.R./D. 898-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;5137;Remite a C.R./D. 899-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;ERROR;VER_SIN_SANCION;5191;Remite a C.R./D. 900-2023/24, que no está en el Apéndice
+DIARIO 05-10-2023.docx;REVISAR;VER_DUPLICADO;2698;C.R./D. 818-2023/24 citada 2 veces (párrafos 2629, 2698)
+DIARIO 05-10-2023.docx;REVISAR;SANCION_HUERFANA;11753;C.R./R. 34-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 05-10-2023.docx;REVISAR;SANCION_HUERFANA;12028;C.R./D. 819-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 05-10-2023.docx;ERROR;TEXTO_SANCION;12021;C.R./D. 818-2023/24 difiere del texto aprobado en el punto 48 (similitud 51%): aprobado «…beneplacito por el 66 aniversario de la…» / sancionado «…beneplacito por el 134 aniversario de la…»
+DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12245;C.R./D. 850-2023/24 difiere del texto aprobado en el punto 79 (similitud 68%): aprobado «…la region nea en la iii…» / sancionado «…la region nea que obtuvo el equipo agua es vida de la escuela de la familia…»
+DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12534;C.R./D. 890-2023/24 difiere del texto aprobado en el punto 119 (similitud 76%): aprobado «…al poder ejecutivo provincial ministerio de gobierno ministerio de hacienda finanzas obras y servicios publicos secretaria…» / sancionado «…al poder ejecutivo secretaria de infraestructura…»
+DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12597;C.R./D. 909-2023/24 difiere del texto aprobado en el punto 138 (similitud 88%): aprobado «…y al hospital garrahan…» / sancionado «…y al hospital de pediatria samic prof dr juan p garrahan de la…»
+DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12730;C.R./D. 928-2023/24 difiere del texto aprobado en el punto 157 (similitud 83%): aprobado «…al poder ejecutivo provincial…» / sancionado «…al poder ejecutivo y al colegio de corredores publicos inmobiliarios de la provincia…»
+DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12744;C.R./D. 930-2023/24 difiere del texto aprobado en el punto 159 (similitud 86%): aprobado «…al poder ejecutivo provincial…» / sancionado «…al poder ejecutivo y al tribunal electoral de la provincia…»
+DIARIO 05-10-2023.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 890 a 901-2023/24
+Diario 110626 TERMINADO EDUARDO.docx;ERROR;PUNTO_SALTO;1822;Del punto 53 se pasa al 55
+Diario 110626 TERMINADO EDUARDO.docx;ERROR;PUNTO_REPETIDO;1850;El punto 55 está dos veces
+Diario 110626 TERMINADO EDUARDO.docx;REVISAR;TEXTO_SANCION;3988;C.R./D. 292-2026/27 difiere del texto aprobado en el punto 29 (similitud 89%): aprobado «…primero de interes provincial la gala de…» / sancionado «…primero su beneplacito por la gala de…»
+Diario 110626 TERMINADO EDUARDO.docx;REVISAR;TEXTO_SANCION;4000;C.R./D. 294-2026/27 difiere del texto aprobado en el punto 31 (similitud 90%): aprobado «…realizo en la localidad de san ignacio…» / sancionado «…realizo en la ciudad de san ignacio…»
+Diario 110626 TERMINADO EDUARDO.docx;REVISAR;TEXTO_SANCION;4072;C.R./D. 306-2026/27 difiere del texto aprobado en el punto 43 (similitud 90%): aprobado «…primero de interes provincial el iv congreso…» / sancionado «…primero su beneplacito por el iv congreso…»
+DIARIO 13 08 26 VT.docx;AVISO;EXPTE_NIVEL;1987;112 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70611/26): entran al índice, pero sin el formato de Título 3
+DIARIO 13 08 26 VT.docx;ERROR;VER_SIN_SANCION;1099;Remite a C.R./R. 23-2026/27, que no está en el Apéndice
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6416;C.R./D. 436-2026/27 difiere del texto aprobado en el punto 30 (similitud 89%): aprobado «…primero de interes provincial la xv edicion…» / sancionado «…primero su beneplacito por la xv edicion…»
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6441;C.R./D. 440-2026/27 difiere del texto aprobado en el punto 34 (similitud 88%): aprobado «…primero de interes provincial la 11 a…» / sancionado «…primero su beneplacito por la 11 a…»
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6466;C.R./D. 444-2026/27 difiere del texto aprobado en el punto 38 (similitud 88%): aprobado «…primero de interes provincial la 4 a…» / sancionado «…primero su beneplacito por la 4 a…»
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6491;C.R./D. 448-2026/27 difiere del texto aprobado en el punto 42 (similitud 86%): aprobado «…primero de interes provincial la 4 a…» / sancionado «…primero su beneplacito por la 4 a…»
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6497;C.R./D. 449-2026/27 difiere del texto aprobado en el punto 43 (similitud 89%): aprobado «…primero de interes provincial el encuentro internacional…» / sancionado «…primero su beneplacito por el encuentro internacional…»
+DIARIO 13 08 26 VT.docx;REVISAR;TEXTO_SANCION;6557;C.R./D. 459-2026/27 difiere del texto aprobado en el punto 53 (similitud 79%): aprobado «…primero de interes provincial los actos conmemorativos…» / sancionado «…primero su beneplacito por los actos conmemorativos…»
+DIARIO 14-09-2023 - COMPLETO.docx;ERROR;PUNTO_SALTO;2196;Del punto 36 se pasa al 38
+DIARIO 14-09-2023 - COMPLETO.docx;AVISO;SEPARADOR;1115;'15 LEY - UNIDAD DE PATOLOGÍAS DE CABEZA Y CUELLO': falta el guion después del número
+DIARIO 14-09-2023 - COMPLETO.docx;AVISO;SEPARADOR;1252;'16 LEY - DECLARACIÓN ÁREA NATURAL PROTEGIDA CON CATEG': falta el guion después del número
+DIARIO 14-09-2023 - COMPLETO.docx;AVISO;SEPARADOR;1318;'17 LEY - DECLARACIÓN PATRIMONIO HISTÓRICO Y CULTURAL ': falta el guion después del número
+DIARIO 14-09-2023 - COMPLETO.docx;AVISO;SEPARADOR;1375;'18 LEY - DECLARACIÓN PATRIMONIO CULTURAL Y ESPIRITUAL': falta el guion después del número
+DIARIO 14-09-2023 - COMPLETO.docx;AVISO;EXPTE_NIVEL;4235;102 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-63292/23): entran al índice, pero sin el formato de Título 3
+DIARIO 14-09-2023 - COMPLETO.docx;ERROR;VER_SIN_SANCION;2362;Remite a C.R./D. 626-2023/24, que no está en el Apéndice
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;7391;C.R./D. S/T 81-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8010;C.R./D. 686-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8018;C.R./D. 687-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8026;C.R./D. 688-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8034;C.R./D. 689-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8042;C.R./D. 690-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8050;C.R./D. 691-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8058;C.R./D. 692-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8066;C.R./D. 693-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8074;C.R./D. 694-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8082;C.R./D. 695-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8090;C.R./D. 696-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8099;C.R./D. 697-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8107;C.R./D. 698-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8115;C.R./D. 699-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8123;C.R./D. 700-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8131;C.R./D. 701-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8139;C.R./D. 702-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8147;C.R./D. 703-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8155;C.R./D. 704-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8163;C.R./D. 705-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8171;C.R./D. 706-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8179;C.R./D. 707-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8187;C.R./D. 708-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8195;C.R./D. 709-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8203;C.R./D. 710-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8211;C.R./D. 711-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8219;C.R./D. 712-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8227;C.R./D. 713-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8235;C.R./D. 714-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8243;C.R./D. 715-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8251;C.R./D. 716-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8259;C.R./D. 717-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_HUERFANA;8267;C.R./D. 718-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 14-09-2023 - COMPLETO.docx;ERROR;TEXTO_SANCION;7483;C.R./D. 616-2023/24 difiere del texto aprobado en el punto 33 (similitud 57%): aprobado «…beneplacito por el evento comercial black friday realizado en la ciudad de…» / sancionado «…beneplacito por el 7 aniversario de la camara de…»
+DIARIO 14-09-2023 - COMPLETO.docx;ERROR;TEXTO_SANCION;7511;C.R./D. 620-2023/24 difiere del texto aprobado en el punto 36 (similitud 36%): aprobado «…su beneplacito por el dia provincial de las ferias…» / sancionado «…su beneplacito por la premiacion a ejemplares ovinos de cabana la…»
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;TEXTO_SANCION;7539;C.R./D. 624-2023/24 difiere del texto aprobado en el punto 41 (similitud 89%): aprobado «…primero su beneplacito por el 70…» / sancionado «…primero de interes provincial por el 70…»
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;TEXTO_SANCION;7705;C.R./D. 648-2023/24 difiere del texto aprobado en el punto 65 (similitud 86%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO 14-09-2023 - COMPLETO.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 625 a 627-2023/24
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;FECHA;27;Fechas que no coinciden: portada=2023-06-01, apertura=2023-06-15, sanciones=2023-06-15
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;NUMERO_SESION;27;"Portada: sesión 2; el presidente declara abierta la sesión 4"
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;QUORUM;27;"El presidente declara 38 presentes; la portada lista sólo 37"
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;ORADOR_AUSENTE;66;'Sra. Torres' habla, pero la portada lo/la lista como ausente
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;302;'XVI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;303;'XVII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;304;'XVIII -Dictamen de la Comisión de Comercio, Industria, De' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;305;'XIX -Dictamen de la Comisión de Comercio, Industria, De' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;328;'XLII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;ESTILO;329;'XLIII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;EXPTE_NIVEL;6145;D-62504/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO 15-06-2023 COMPLETO.docx;AVISO;EXPTE_NIVEL;4689;82 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62398/23): entran al índice, pero sin el formato de Título 3
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2546;C.R./D. 233-2023/24 citada 2 veces (párrafos 2250, 2546)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2573;C.R./D. 234-2023/24 citada 2 veces (párrafos 2277, 2573)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2598;C.R./D. 235-2023/24 citada 2 veces (párrafos 2302, 2598)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2632;C.R./D. 236-2023/24 citada 2 veces (párrafos 2336, 2632)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2662;C.R./D. 237-2023/24 citada 2 veces (párrafos 2366, 2662)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2687;C.R./D. 238-2023/24 citada 2 veces (párrafos 2391, 2687)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2736;C.R./D. 239-2023/24 citada 2 veces (párrafos 2440, 2736)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2761;C.R./D. 240-2023/24 citada 2 veces (párrafos 2465, 2761)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2784;C.R./D. 241-2023/24 citada 2 veces (párrafos 2488, 2784)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;2817;C.R./D. 242-2023/24 citada 2 veces (párrafos 2521, 2817)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;VER_DUPLICADO;3599;C.R./D. 261-2023/24 citada 2 veces (párrafos 3382, 3599)
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;7012;C.R./D. 267-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6606;C.R./D. 209-2023/24 difiere del texto aprobado en el punto 38 (similitud 85%): aprobado «…primero de interes provincial el 9 congreso…» / sancionado «…primero su beneplacito por el 9 congreso…»
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;6669;C.R./D. 218-2023/24 difiere del texto aprobado en el punto 47 (similitud 60%): aprobado «…provincial el proyecto arte hombre y…» / sancionado «…provincial el proyecto para fortalecer la profesion de la lutheria arte hombre y…»
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6823;C.R./D. 240-2023/24 difiere del texto aprobado en el punto 69 (similitud 85%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;6970;C.R./D. 261-2023/24 difiere del texto aprobado en el punto 96 (similitud 54%): aprobado «…su beneplacito por la inauguracion del…» / sancionado «…su beneplacito por el evento misiones corre por el autismo que en el marco del dia…»
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;7068;C.R./D. 275-2023/24 difiere del texto aprobado en el punto 104 (similitud 51%): aprobado «…primero su beneplacito por el dia…» / sancionado «…primero su homenaje por el 55…»
+DIARIO 15-06-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;7075;C.R./D. 276-2023/24 difiere del texto aprobado en el punto 105 (similitud 45%): aprobado «…primero su homenaje por el 55…» / sancionado «…primero su beneplacito por el dia…»
+DIARIO 15-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;7159;C.R./D. 288-2023/24 difiere del texto aprobado en el punto 117 (similitud 90%): aprobado «…del colegio de profesionales de enfermeria…» / sancionado «…del colegio de los profesionales de enfermeria…»
+DIARIO 20 08 26 VT.docx;REVISAR;HORA_CIERRE;1055;La sesión cierra a las 08:54 y abrió a las 18:00 (¿'20 y 54'? la convención es de 24 h)
+DIARIO 20 08 26 VT.docx;REVISAR;SUBPUNTO_CONTINUA;358;'II' quedó bajo el punto 5 (INFORME DE PRESIDENCIA) continuando la numeración del anterior
+DIARIO 20 08 26 VT.docx;AVISO;ESTILO;576;'XXVI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+DIARIO 20 08 26 VT.docx;REVISAR;EXPTE_NIVEL;1975;D-70649/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO 20 08 26 VT.docx;REVISAR;EXPTE_NIVEL;2030;D-70646/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO 20 08 26 VT.docx;AVISO;EXPTE_NIVEL;1923;29 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70683/26): entran al índice, pero sin el formato de Título 3
+DIARIO 230622 COMPLETO.docx;REVISAR;CIERRE_MULTIPLE;279;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+DIARIO 230622 COMPLETO.docx;ERROR;FECHA;26;Fechas que no coinciden: portada=2022-06-09, apertura=2023-06-22, sanciones=2023-06-22
+DIARIO 230622 COMPLETO.docx;ERROR;NUMERO_SESION;26;"Portada: sesión 6; el presidente declara abierta la sesión 5"
+DIARIO 230622 COMPLETO.docx;ERROR;PERIODO;26;"Portada: período 50; apertura: período 51"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;140;'XIV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1296;"'I -Complejo Penitenciario Loreto;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1297;"'II -Unidad Penal  de Oberá;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1298;"'III -Complejo Penitenciario Eldorado;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1299;"'IV -Instituto Correccional de Menores Varones;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1300;"'V -Instituto Correccional de Mujeres;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1301;"'VI -Instituto  de Encausados y Procesados de Posadas;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1302;"'VII -Unidad Penal de Puerto Rico;' sin estilo Título 2: no sale en el índice"
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1303;'VIII -Cerro Azul y' sin estilo Título 2: no sale en el índice
+DIARIO 230622 COMPLETO.docx;AVISO;ESTILO;1304;'IX -Unidad de Salud para Inimputables -USI- única en A' sin estilo Título 2: no sale en el índice
+DIARIO 230622 COMPLETO.docx;AVISO;EXPTE_NIVEL;2637;53 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62497/23): entran al índice, pero sin el formato de Título 3
+DIARIO 230622 COMPLETO.docx;ERROR;VER_SIN_SANCION;896;Remite a Ley XVI - N.° 184, que no está en el Apéndice
+DIARIO 230622 COMPLETO.docx;REVISAR;VER_ILEGIBLE;965;Remisión sin número reconocible: '*Ver Resolución,'
+DIARIO 230622 COMPLETO.docx;REVISAR;SANCION_HUERFANA;3901;Ley XVII - N.° 184 está en el Apéndice y nada remite a ella
+DIARIO 230622 COMPLETO.docx;REVISAR;SANCION_HUERFANA;3920;C.R./R. 13-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 230622 COMPLETO.docx;REVISAR;TEXTO_SANCION;4005;C.R./D. 300-2023/24 difiere del texto aprobado en el punto 32 (similitud 88%): aprobado «…de posadas el dia 4 de junio…» / sancionado «…de posadas el 4 de junio…»
+DIARIO 230622 COMPLETO.docx;ERROR;TEXTO_SANCION;4048;C.R./D. 306-2023/24 difiere del texto aprobado en el punto 38 (similitud 33%): aprobado «…su beneplacito por la exportacion de…» / sancionado «…su beneplacito por el aniversario del servicio penitenciario provincial que se celebra el 17 de abril…»
+DIARIO 230622 COMPLETO.docx;REVISAR;TEXTO_SANCION;4055;C.R./D. 307-2023/24 difiere del texto aprobado en el punto 39 (similitud 88%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO 230622 COMPLETO.docx;REVISAR;TEXTO_SANCION;4062;C.R./D. 308-2023/24 difiere del texto aprobado en el punto 40 (similitud 85%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+diario 24-05-2023.docx;REVISAR;CIERRE_MULTIPLE;99;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+diario 24-05-2023.docx;REVISAR;QUORUM;26;Quórum de apertura 36, la portada lista 37 (¿llegaron 1 después?)
+diario 24-05-2023.docx;ERROR;PUNTO_SALTO;590;Del punto 14 se pasa al 10
+diario 24-05-2023.docx;AVISO;ESTILO;388;'10 -NECROPSIA:' sin estilo Título 1: no sale en el índice
+diario 24-05-2023.docx;AVISO;ESTILO;391;'11 -SUSPENSIÓN DE LA LACTANCIA:' sin estilo Título 1: no sale en el índice
+diario 24-05-2023.docx;AVISO;ESTILO;393;'12 -TRÁMITES ADMINISTRATIVOS:' sin estilo Título 1: no sale en el índice
+diario 24-05-2023.docx;AVISO;ESTILO;395;'13 -SEGUIMIENTO AMBULATORIO:' sin estilo Título 1: no sale en el índice
+diario 24-05-2023.docx;AVISO;ESTILO;397;'14 -CUIDADOS PARA EL EQUIPO DE SALUD:' sin estilo Título 1: no sale en el índice
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;15017;D-61566/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;15359;D-61962/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;15377;D-61963/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;15440;D-62010/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;15462;D-62019/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;16298;D-62074/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;16309;D-61294/22 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;REVISAR;EXPTE_NIVEL;16606;D-61961/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+diario 24-05-2023.docx;AVISO;EXPTE_NIVEL;1226;860 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-61476/23): entran al índice, pero sin el formato de Título 3
+diario 24-05-2023.docx;REVISAR;VER_DUPLICADO;110;C.R./R. 5-2023/24 citada 2 veces (párrafos 103, 110)
+diario 24-05-2023.docx;REVISAR;SANCION_HUERFANA;17415;C.R./R. 1-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;AVISO;EXPTE_NIVEL;1639;52 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70436/26): entran al índice, pero sin el formato de Título 3
+DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;AVISO;VER_FORMATO;271;Período con año completo: '*Ver Declaración C.R./D. S/T. 30-2026/2027, en Apéndice' (la forma es 2026/27)
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;QUORUM;26;Quórum de apertura 39, la portada lista 40 (¿llegaron 1 después?)
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;SUBPUNTO_CONTINUA;61;'II' quedó bajo el punto 6 (MOCIÓN DE DISPOSICIÓN DE INSTALACIONES P) continuando la numeración del anterior
+DIARIO 251009 COMPLETO TERMINADO.docx;AVISO;ESTILO;1799;'52 -DECLARACIÓN LA XXV EDICIÓN DE LA FIESTA PROVINCIAL' sin estilo Título 1: no sale en el índice
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;5173;D-69143/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO 251009 COMPLETO TERMINADO.docx;AVISO;EXPTE_NIVEL;5194;103 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-69180/25): entran al índice, pero sin el formato de Título 3
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;VER_DUPLICADO;679;C.R./R. 33-2025/26 citada 2 veces (párrafos 615, 679)
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;SANCION_HUERFANA;7462;C.R./R. 31-2025/26 está en el Apéndice y nada remite a ella
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;SANCION_HUERFANA;7570;C.R./D. S/T 93-2025/26 está en el Apéndice y nada remite a ella
+DIARIO 251009 COMPLETO TERMINADO.docx;ERROR;TEXTO_SANCION;7702;C.R./D. 1200-2025/26 difiere del texto aprobado en el punto 52 (similitud 16%): aprobado «…primero de interes provincial la xxv edicion de la fiesta provincial de la mandioca y la…» / sancionado «…primero su beneplacito por la 11…»
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;8028;C.R./D. 1254-2025/26 difiere del texto aprobado en el punto 106 (similitud 86%): aprobado «…primero de interes provincial el acto inaugural…» / sancionado «…primero su beneplacito por el acto inaugural…»
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;8120;C.R./D. 1269-2025/26 difiere del texto aprobado en el punto 121 (similitud 89%): aprobado «…la empresa pindo sociedad anonima de la localidad…» / sancionado «…la empresa pindo sa de la ciudad…»
+DIARIO 251009 COMPLETO TERMINADO.docx;ERROR;TEXTO_SANCION;8206;C.R./D. 1283-2025/26 difiere del texto aprobado en el punto 135 (similitud 48%): aprobado «…su beneplacito por la jornada de…» / sancionado «…su beneplacito por el lanzamiento del mes rosa para la prevencion y…»
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;8218;C.R./D. 1285-2025/26 difiere del texto aprobado en el punto 137 (similitud 89%): aprobado «…por los misioneros dr juan ignacio veller…» / sancionado «…por los misioneros doctor juan ignacio veller…»
+DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;8242;C.R./D. 1289-2025/26 difiere del texto aprobado en el punto 141 (similitud 67%): aprobado «…primero interes provincial el…» / sancionado «…primero de interes provincial el…»
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;CIERRE_MULTIPLE;706;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;SUBPUNTO_CONTINUA;558;'II' quedó bajo el punto 6 (CUESTIÓN DE PRIVILEGIO) continuando la numeración del anterior
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;SUBPUNTO_CONTINUA;709;'XV' quedó bajo el punto 7 (MOCIÓN) continuando la numeración del anterior
+DIARIO 27 08 26 VT BAE LISTO.docx;ERROR;ORADOR_FORMATO;1024;'Sr. Presidente Macias': el apellido va entre paréntesis — 'Presidente (Macias)'
+DIARIO 27 08 26 VT BAE LISTO.docx;AVISO;EXPTE_NIVEL;3106;8 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70822/26): entran al índice, pero sin el formato de Título 3
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;VER_ILEGIBLE;1489;Remisión sin número reconocible: '*Ver Resolución C.R./R. 26-2026, en Apéndice.'
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;SANCION_HUERFANA;5706;C.R./R. 26-2026/27 está en el Apéndice y nada remite a ella
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;TEXTO_SANCION;5873;C.R./D. 501-2026/27 difiere del texto aprobado en el punto 49 (similitud 88%): aprobado «…primero de interes provincial el workshop activa…» / sancionado «…primero su beneplacito por el workshop activa…»
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;TEXTO_SANCION;6025;C.R./D. 526-2026/27 difiere del texto aprobado en el punto 74 (similitud 89%): aprobado «…provincial el 4 festival internacional de…» / sancionado «…provincial el 4 o festival internacional de…»
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;TEXTO_SANCION;6043;C.R./D. 529-2026/27 difiere del texto aprobado en el punto 77 (similitud 89%): aprobado «…el salon auditorium instituto montoya de…» / sancionado «…el salon auditorium del instituto superior antonio…»
+DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;TEXTO_SANCION;6097;C.R./D. 538-2026/27 difiere del texto aprobado en el punto 86 (similitud 79%): aprobado «…primero de interes provincial las jornadas solidarias…» / sancionado «…primero su beneplacito por las jornadas solidarias…»
+DIARIO 28-05-2026 FALTA INCORP.docx;AVISO;EXPTE_NIVEL;2096;28 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70166/26): entran al índice, pero sin el formato de Título 3
+DIARIO 28-05-2026 FALTA INCORP.docx;ERROR;VER_SIN_SANCION;1485;Remite a C.R./D. 236-2025/26, que no está en el Apéndice
+DIARIO 28-05-2026 FALTA INCORP.docx;ERROR;VER_SIN_SANCION;1513;Remite a C.R./D. 237-2025/26, que no está en el Apéndice
+DIARIO 28-05-2026 FALTA INCORP.docx;ERROR;VER_SIN_SANCION;1544;Remite a C.R./D. 238-2025/26, que no está en el Apéndice
+DIARIO 28-05-2026 FALTA INCORP.docx;ERROR;VER_SIN_SANCION;1575;Remite a C.R./D. 239-2025/26, que no está en el Apéndice
+DIARIO 28-05-2026 FALTA INCORP.docx;ERROR;VER_PERIODO;1153;27 remisiones dicen período 2025/26 y el Apéndice es 2026/27 (párrafos 1153, 1185, 1262, 1289, 1321, 1346…)
+DIARIO 28-05-2026 FALTA INCORP.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 235 a 240-2026/27
+Diario 28-05-2026 TERMINADO.docx;REVISAR;EXPTE_NIVEL;3027;D-70216/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario 28-05-2026 TERMINADO.docx;AVISO;EXPTE_NIVEL;2096;56 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70166/26): entran al índice, pero sin el formato de Título 3
+Diario 28-05-2026 TERMINADO.docx;ERROR;VER_PERIODO;1152;31 remisiones dicen período 2025/26 y el Apéndice es 2026/27 (párrafos 1152, 1184, 1261, 1288, 1320, 1345…)
+Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;619;D-66738/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;840;D-66840/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;910;D-66756/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario 29-01-2025 completo con resolución.docx;REVISAR;VER_ILEGIBLE;42;Remisión sin número reconocible: '*Ver Resolución C.R./C.L.P.R. 01-2024/25, en Apéndice'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;CIERRE_MULTIPLE;986;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;PERIODO;26;"Portada: período 50; apertura: período 51"
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;QUORUM;26;Quórum de apertura 37, la portada lista 39 (¿llegaron 2 después?)
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;PUNTO_SALTO;1026;Del punto 36 se pasa al 38
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;PUNTO_SALTO;1127;Del punto 40 se pasa al 43
+DIARIO 31-08-2023 COMPLETO.docx;AVISO;ESTILO;198;'9 -MOCIÓN DE SOBRE TABLAS' sin estilo Título 1: no sale en el índice
+DIARIO 31-08-2023 COMPLETO.docx;AVISO;EXPTE_NIVEL;2145;391 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-63024/23): entran al índice, pero sin el formato de Título 3
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;380;Remite a C.R./D. S/T 57-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;403;Remite a C.R./D. S/T 60-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;559;Remisión sin número reconocible: '*Ver Resolución C.R./.22-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;560;Remisión sin número reconocible: '*Ver Resolución C.R./.23-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;561;Remisión sin número reconocible: '*Ver Resolución C.R./.24-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;562;Remisión sin número reconocible: '*Ver Resolución C.R./.25-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;563;Remisión sin número reconocible: '*Ver Resolución C.R./.26-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;564;Remisión sin número reconocible: '*Ver Resolución C.R./.27-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;VER_ILEGIBLE;565;Remisión sin número reconocible: '*Ver Resolución C.R./.28-2023/24, en Apéndice.'
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;1025;Remite a C.R./D. 501-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;1058;Remite a C.R./D. 502-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;1100;Remite a C.R./D. 503-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;1126;Remite a C.R./D. 504-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;ERROR;VER_SIN_SANCION;1175;Remite a C.R./D. 505-2023/24, que no está en el Apéndice
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10284;C.R./R. 21-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10290;C.R./R. 22-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10297;C.R./R. 23-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10304;C.R./R. 24-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10311;C.R./R. 25-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10318;C.R./R. 26-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10325;C.R./R. 27-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;10332;C.R./R. 28-2023/24 está en el Apéndice y nada remite a ella
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_SALTO;;C.R./D. S/T salta de 56 a 58-2023/24
+DIARIO 31-08-2023 COMPLETO.docx;REVISAR;SANCION_SALTO;;C.R./D. S/T salta de 59 a 61-2023/24
+Diario completo  06-07-2023.docx;REVISAR;QUORUM;27;Quórum de apertura 38, la portada lista 39 (¿llegaron 1 después?)
+Diario completo  06-07-2023.docx;ERROR;PUNTO_SALTO;2266;Del punto 66 se pasa al 68
+Diario completo  06-07-2023.docx;REVISAR;EXPTE_NIVEL;4841;D-62683/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario completo  06-07-2023.docx;REVISAR;EXPTE_NIVEL;5127;D-62670/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario completo  06-07-2023.docx;REVISAR;EXPTE_NIVEL;5292;D-62641/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario completo  06-07-2023.docx;AVISO;EXPTE_NIVEL;4191;88 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62622/23): entran al índice, pero sin el formato de Título 3
+Diario completo  06-07-2023.docx;REVISAR;VER_ILEGIBLE;673;Remisión sin número reconocible: '*Ver Ley, IX- Nº 12, en Apéndice'
+Diario completo  06-07-2023.docx;REVISAR;VER_ILEGIBLE;1037;Remisión sin número reconocible: '*Ver Declaración C.R./D. 405-2023/2, en Apéndice.'
+Diario completo  06-07-2023.docx;ERROR;VER_SIN_SANCION;1825;Remite a C.R./D. 429-2023/24, que no está en el Apéndice
+Diario completo  06-07-2023.docx;ERROR;VER_SIN_SANCION;3670;Remite a C.R./D. 48-2023/24, que no está en el Apéndice
+Diario completo  06-07-2023.docx;REVISAR;SANCION_HUERFANA;6748;Ley IX - N.° 13 está en el Apéndice y nada remite a ella
+Diario completo  06-07-2023.docx;REVISAR;SANCION_HUERFANA;6768;Ley XVII - N.° 187 está en el Apéndice y nada remite a ella
+Diario completo  06-07-2023.docx;REVISAR;SANCION_HUERFANA;6877;C.R./D. 405-2023/24 está en el Apéndice y nada remite a ella
+Diario completo  06-07-2023.docx;REVISAR;SANCION_HUERFANA;7444;C.R./D. 487-2023/24 está en el Apéndice y nada remite a ella
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7024;C.R./D. 426-2023/24 difiere del texto aprobado en el punto 49 (similitud 87%): aprobado «…de la provincia instituto nacional de tecnologia agropecuaria…» / sancionado «…de la provincia municipalidad de el soberbio…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7073;C.R./D. 434-2023/24 difiere del texto aprobado en el punto 57 (similitud 82%): aprobado «…el acto departamental del dia internacional de…» / sancionado «…el acto departamental por el dia internacional de…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7087;C.R./D. 436-2023/24 difiere del texto aprobado en el punto 59 (similitud 86%): aprobado «…meses de junio a agosto de 2023…» / sancionado «…meses de junio y agosto de 2023…»
+Diario completo  06-07-2023.docx;ERROR;TEXTO_SANCION;7143;C.R./D. 444-2023/24 difiere del texto aprobado en el punto 66 (similitud 32%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7157;C.R./D. 446-2023/24 difiere del texto aprobado en el punto 69 (similitud 89%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7164;C.R./D. 447-2023/24 difiere del texto aprobado en el punto 70 (similitud 86%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7178;C.R./D. 449-2023/24 difiere del texto aprobado en el punto 72 (similitud 83%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+Diario completo  06-07-2023.docx;REVISAR;TEXTO_SANCION;7185;C.R./D. 450-2023/24 difiere del texto aprobado en el punto 73 (similitud 83%): aprobado «…poder ejecutivo provincial consejo profesional de…» / sancionado «…poder ejecutivo provincial municipalidad de obera federacion veterinaria argentina y al consejo profesional de…»
+Diario completo  06-07-2023.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 428 a 430-2023/24
+Diario completo 01-06-2023.docx;REVISAR;QUORUM;25;Quórum de apertura 35, la portada lista 40 (¿llegaron 5 después?)
+Diario completo 01-06-2023.docx;AVISO;ESTILO;44;'I -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;52;'II -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;59;'III -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;66;'IV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS EXPED' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;73;'V -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;81;'VI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;88;'VII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;95;'VIII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;102;'IX -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;109;'X -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;116;'XI -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;123;'XII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;130;'XIII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;287;'I -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;288;'II -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;289;'III -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;290;'IV -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;291;'V -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;292;'VI -Dictamen de la Comisión de Salud y Seguridad Socia' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;293;'VII -Dictamen de la Comisión de Niñez, Género, Familia,' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;294;'VIII -Dictamen de la Comisión de Recursos Naturales, Con' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;295;'IX -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;296;'X -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;297;'XI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;298;'XII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;299;'XIII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;300;'XIV -Dictamen de la Comisión de Presupuesto, Impuestos,' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;301;'XV -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;302;'XVI -Dictamen de la Comisión de Legislación General, Ju' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;303;'XVII -Dictamen de la Comisión de Comercio, Industria, De' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;304;'XVIII -Dictamen de la Comisión de Desarrollo Forestal, Ag' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;305;'XIX -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;306;'XX -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;307;'XXI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;308;'XXII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;309;'XXIII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;310;'XXIV -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;311;'XXV -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;312;'XXVI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;313;'XXVII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;314;'XXVIII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;315;'XXIX -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;316;'XXX -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;317;'XXXI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;318;'XXXII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;319;'XXXIII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;320;'XXXIV -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;321;'XXXV -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;322;'XXXVI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;323;'XXXVII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;324;'XXXVIII -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;325;'XXXIX -Dictamen de la Comisión de Desarrollo Forestal, Ag' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;326;'XL -Dictamen de la Comisión de Desarrollo Forestal, Ag' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;327;'XLI -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;328;'XLII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;329;'XLIII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;330;'XLIV -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;331;'XLV -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;332;'XLVI -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;333;'XLVII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;334;'XLVIII -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;335;'XLIX -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;336;'L -Dictamen de la Comisión de Educación, Cultura, Inn' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;337;'LI -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;338;'LII -Dictamen de la Comisión de Poderes, Peticiones, Re' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;339;'LIII -Dictamen de la Comisión de Presupuesto, Impuestos,' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;340;'LIV -Dictamen de la Comisión de Presupuesto, Impuestos,' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;341;'LV -Dictamen de la Comisión de Presupuesto, Impuestos,' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;342;'LVI -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;343;'LVII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;344;'LVIII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;345;'LIX -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;346;'LX -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;347;'LXI -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;348;'LXII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;349;'LXIII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;350;'LXIV -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;351;'LXV -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;352;'LXVI -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;353;'LXVII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;354;'LXVIII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;355;'LXIX -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;356;'LXX -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;357;'LXXI -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;358;'LXXII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;359;'LXXIII -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;360;'LXXIV -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;ESTILO;361;'LXXV -Dictamen de la Comisión de Trabajo y Régimen del E' sin estilo Título 2: no sale en el índice
+Diario completo 01-06-2023.docx;AVISO;EXPTE_NIVEL;3828;112 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62152/23): entran al índice, pero sin el formato de Título 3
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;373;C.R./D. S/T 2-2023/24 citada 2 veces (párrafos 148, 373)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;381;C.R./D. S/T 3-2023/24 citada 2 veces (párrafos 155, 381)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;389;C.R./D. S/T 4-2023/24 citada 2 veces (párrafos 161, 389)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;397;C.R./D. S/T 5-2023/24 citada 2 veces (párrafos 167, 397)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;405;C.R./D. S/T 6-2023/24 citada 2 veces (párrafos 186, 405)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;413;C.R./D. S/T 7-2023/24 citada 2 veces (párrafos 201, 413)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;421;C.R./D. S/T 8-2023/24 citada 2 veces (párrafos 221, 421)
+Diario completo 01-06-2023.docx;REVISAR;VER_DUPLICADO;429;C.R./D. S/T 9-2023/24 citada 2 veces (párrafos 262, 429)
+Diario completo 01-06-2023.docx;REVISAR;SANCION_HUERFANA;6551;C.R./R. 7-2023/24 está en el Apéndice y nada remite a ella
+Diario completo 01-06-2023.docx;REVISAR;SANCION_HUERFANA;6558;C.R./R. 8-2023/24 está en el Apéndice y nada remite a ella
+Diario completo 01-06-2023.docx;REVISAR;SANCION_HUERFANA;6565;C.R./R. 9-2023/24 está en el Apéndice y nada remite a ella
+Diario completo 01-06-2023.docx;REVISAR;TEXTO_SANCION;6778;C.R./D. 26-2023/24 difiere del texto aprobado en el punto 56 (similitud 84%): aprobado «…poder ejecutivo provincial escuela n 660…» / sancionado «…poder ejecutivo provincial supervision zona 2 de obera y a la escuela n 660…»
+Diario completo 01-06-2023.docx;REVISAR;TEXTO_SANCION;6820;C.R./D. 33-2023/24 difiere del texto aprobado en el punto 63 (similitud 90%): aprobado «…del fallecimiento del ex presidente nestor carlos kirchner…» / sancionado «…del fallecimiento del expresidente de la nacion doctor nestor carlos kirchner…»
+Diario completo 01-06-2023.docx;REVISAR;TEXTO_SANCION;6838;C.R./D. 36-2023/24 difiere del texto aprobado en el punto 66 (similitud 84%): aprobado «…que se realizo el dias 13…» / sancionado «…que se realizo en la ciudad de posadas el 13 de…»
+Diario D 250626 final.docx;ERROR;ZONA_CIERRE;;No se encontró el cierre: ni '- Era la hora ...' ni 'se levanta la sesión'
+Diario D 250626 final.docx;ERROR;PUNTO_REPETIDO;5247;El punto 155 está dos veces
+Diario D 250626 final.docx;ERROR;PUNTO_SALTO;5478;Del punto 161 se pasa al 170
+Diario D 250626 final.docx;ERROR;PUNTO_SALTO;5794;Del punto 176 se pasa al 178
+Diario D 250626 final.docx;AVISO;ESTILO;56;'III -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario D 250626 final.docx;AVISO;ESTILO;173;'XIV -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DE LO' sin estilo Título 2: no sale en el índice
+Diario D 250626 final.docx;REVISAR;EXPTE_NIVEL;9987;D-67848/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario D 250626 final.docx;REVISAR;EXPTE_NIVEL;12559;D-67711/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario D 250626 final.docx;ERROR;VER_SIN_SANCION;228;Remite a C.R./D. S/T 15-2025/26, que no está en el Apéndice
+Diario D 250626 final.docx;ERROR;VER_SIN_SANCION;236;Remite a C.R./D. S/T 16-2025/26, que no está en el Apéndice
+Diario D 250626 final.docx;ERROR;VER_SIN_SANCION;243;Remite a C.R./D. S/T 17-2025/26, que no está en el Apéndice
+Diario D 250626 final.docx;ERROR;VER_SIN_SANCION;257;Remite a C.R./D. S/T 18-2025/26, que no está en el Apéndice
+Diario D 250626 final.docx;ERROR;VER_SIN_SANCION;280;Remite a C.R./D. S/T 19-2025/26, que no está en el Apéndice
+Diario D 250626 final.docx;ERROR;VER_TIPO;1970;Dice 'resoluci…' pero el número es de C.R./D. 216-2025/26
+Diario D 250626 final.docx;REVISAR;VER_DUPLICADO;7675;C.R./D. 396-2025/26 citada 2 veces (párrafos 7649, 7675)
+Diario D 250911 COMPLETO TERMINADO.docx;AVISO;ESTILO;124;'XII -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+Diario D 250911 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4553;D-68784/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario D 250911 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5712;C.R./D. 894-2025/26 difiere del texto aprobado en el punto 31 (similitud 86%): aprobado «…poder ejecutivo provincial a la municipalidad…» / sancionado «…poder ejecutivo provincial y a la municipalidad…»
+Diario D 250911 COMPLETO TERMINADO.docx;ERROR;TEXTO_SANCION;5797;C.R./D. 908-2025/26 difiere del texto aprobado en el punto 45 (similitud 47%): aprobado «…interes provincial la 8 a edicion de…» / sancionado «…interes provincial la 5 a edicion de…»
+Diario D 250911 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5947;C.R./D. 933-2025/26 difiere del texto aprobado en el punto 70 (similitud 82%): aprobado «…primero de interes provincial la participacion de…» / sancionado «…primero su beneplacito por la destacada participacion…»
+Diario D 250911 COMPLETO TERMINADO.docx;REVISAR;TEXTO_SANCION;5983;C.R./D. 939-2025/26 difiere del texto aprobado en el punto 76 (similitud 90%): aprobado «…de interes provincial al hito de demarcacion…» / sancionado «…de interes provincial el hito de demarcacion…»
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;ORADOR_AUSENTE;48;'Sra. Núñez' habla, pero la portada lo/la lista como ausente
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;PUNTO_SALTO;2033;Del punto 47 se pasa al 49
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;PUNTO_SALTO;3165;Del punto 80 se pasa al 82
+DIARIO VT 07-09-2023 COMPLETO.docx;AVISO;EXPTE_NIVEL;3562;94 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-63142/23): entran al índice, pero sin el formato de Título 3
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6267;C.R./D. S/T 63-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6275;C.R./D. S/T 64-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6283;C.R./D. S/T 65-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6291;C.R./D. S/T 66-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6299;C.R./D. S/T 67-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6307;C.R./D. S/T 68-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6315;C.R./D. S/T 69-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6323;C.R./D. S/T 70-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;6331;C.R./D. S/T 71-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;6387;C.R./D. 538-2023/24 difiere del texto aprobado en el punto 25 (similitud 53%): aprobado «…beneplacito por el 90 aniversario de la…» / sancionado «…beneplacito por el 5 aniversario de la…»
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;6571;C.R./D. 561-2023/24 difiere del texto aprobado en el punto 47 (similitud 38%): aprobado «…de interes provincial la 8 a edicion de…» / sancionado «…de interes provincial el 60 aniversario del instituto madre teresa michel a celebrarse el…»
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6694;C.R./D. 577-2023/24 difiere del texto aprobado en el punto 64 (similitud 89%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO VT 07-09-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6778;C.R./D. 589-2023/24 difiere del texto aprobado en el punto 76 (similitud 90%): aprobado «…de gestion publica en la escuela de…» / sancionado «…de gestion publica de la escuela de…»
+DIARIO VT 07-09-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;6813;C.R./D. 594-2023/24 difiere del texto aprobado en el punto 80 (similitud 32%): aprobado «…de interes provincial la campana yagua…» / sancionado «…de interes provincial el xxi congreso nacional de la federacion argentina…»
+DIARIO VT 18-06-2026.docx;REVISAR;CIERRE_MULTIPLE;301;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+DIARIO VT 18-06-2026.docx;ERROR;QUORUM;27;"El presidente declara 40 presentes; la portada lista sólo 38"
+DIARIO VT 18-06-2026.docx;AVISO;EXPTE_NIVEL;1795;63 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70382/26): entran al índice, pero sin el formato de Título 3
+DIARIO VT 18-06-2026.docx;REVISAR;TEXTO_SANCION;3936;C.R./D. 337-2026/27 difiere del texto aprobado en el punto 37 (similitud 89%): aprobado «…la ciudad de la ciudad de posadas los dias…» / sancionado «…la ciudad de posadas del 4…»
+DIARIO VT 18-06-2026.docx;REVISAR;TEXTO_SANCION;3942;C.R./D. 338-2026/27 difiere del texto aprobado en el punto 38 (similitud 84%): aprobado «…en el centro acuatico kristel kobrich del…» / sancionado «…en el centro de entrenamiento y competencias de deportes acuaticos kristel kobrich schimpl…»
+DIARIO VT 18-06-2026.docx;ERROR;TEXTO_SANCION;3980;C.R./D. 344-2026/27 difiere del texto aprobado en el punto 44 (similitud 39%): aprobado «…primero su beneplacito por el torneo…» / sancionado «…primero su energico repudio por los femicidios…»
+DIARIO VT 18-06-2026.docx;ERROR;TEXTO_SANCION;3986;C.R./D. 345-2026/27 difiere del texto aprobado en el punto 45 (similitud 47%): aprobado «…beneplacito por el lanzamiento de los juegos…» / sancionado «…beneplacito por el mes de la prevencion…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;ORADOR_DESCONOCIDO;1299;'Sra. Fiege Wuztke' no está en la lista de asistencia (¿errata o invitado?)
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;EXPTE_NIVEL;3917;D-63382/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT 21-09-2023  COMPLETO.docx;AVISO;EXPTE_NIVEL;3700;97 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-63350/23): entran al índice, pero sin el formato de Título 3
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;VER_ILEGIBLE;3596;Remisión sin número reconocible: '*Ver Declaración'
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;SANCION_HUERFANA;6653;C.R./D. 796-2023/24 está en el Apéndice y nada remite a ella
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6186;C.R./D. 733-2023/24 difiere del texto aprobado en el punto 40 (similitud 89%): aprobado «…de la provincia que se celebrara el 23 de…» / sancionado «…de la provincia a celebrarse el 23 de…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6315;C.R./D. 752-2023/24 difiere del texto aprobado en el punto 59 (similitud 86%): aprobado «…beneplacito por el evento reconstruirse generacion go que…» / sancionado «…beneplacito por el encuentro generacion go que…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6331;C.R./D. 754-2023/24 difiere del texto aprobado en el punto 61 (similitud 81%): aprobado «…primero su beneplacito por el 11…» / sancionado «…primero de interes provincial el evento por el 11…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6355;C.R./D. 757-2023/24 difiere del texto aprobado en el punto 64 (similitud 89%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6467;C.R./D. 771-2023/24 difiere del texto aprobado en el punto 78 (similitud 83%): aprobado «…realizo en la localidad de obera el…» / sancionado «…realizo en la ciudad de obera el…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6483;C.R./D. 773-2023/24 difiere del texto aprobado en el punto 80 (similitud 83%): aprobado «…del predio nautico profesor leon sero…» / sancionado «…del predio nautico del liceo naval militar almirante storni profesor leon sero…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6499;C.R./D. 775-2023/24 difiere del texto aprobado en el punto 82 (similitud 86%): aprobado «…homenaje a la dra alicia scialabba por…» / sancionado «…homenaje a la doctora alicia scialabba por…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6515;C.R./D. 777-2023/24 difiere del texto aprobado en el punto 84 (similitud 84%): aprobado «…al poder ejecutivo a la biblioteca publica thay…» / sancionado «…al poder ejecutivo provincial biblioteca publica thay…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6548;C.R./D. 781-2023/24 difiere del texto aprobado en el punto 88 (similitud 88%): aprobado «…poder ejecutivo ministerio del agro y…» / sancionado «…poder ejecutivo ministerio de educacion ciencia y tecnologia ministerio del agro y…»
+Diario VT 21-09-2023  COMPLETO.docx;REVISAR;TEXTO_SANCION;6576;C.R./D. 785-2023/24 difiere del texto aprobado en el punto 92 (similitud 88%): aprobado «…ejecutivo ministerio de salud publica y al ministerio de desarrollo social la…» / sancionado «…ejecutivo ministerio de desarrollo social la…»
+DIARIO VT 29-06-2023 COMPLETO.docx;ERROR;PUNTO_SALTO;463;Del punto 19 se pasa al 21
+DIARIO VT 29-06-2023 COMPLETO.docx;AVISO;ESTILO;28;'1 -APERTURA DE LA SESIÓN' sin estilo Título 1: no sale en el índice
+DIARIO VT 29-06-2023 COMPLETO.docx;AVISO;ESTILO;368;'XXXIII -Dictamen de la Comisión de Legislación General, Ju' sin estilo Título 2: no sale en el índice
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;EXPTE_NIVEL;3733;D-62561/23 está en 'Heading 2' (nivel 2), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+DIARIO VT 29-06-2023 COMPLETO.docx;AVISO;EXPTE_NIVEL;3747;93 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62519/23): entran al índice, pero sin el formato de Título 3
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;5829;C.R./R. 14-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;SANCION_HUERFANA;5835;C.R./R. 15-2023/24 está en el Apéndice y nada remite a ella
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6031;C.R./D. 361-2023/24 difiere del texto aprobado en el punto 45 (similitud 87%): aprobado «…la academia genesis segundo remitir copia…» / sancionado «…la academia genesis instituto de arte de la ciudad de jardin america segundo remitir copia…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6073;C.R./D. 367-2023/24 difiere del texto aprobado en el punto 51 (similitud 83%): aprobado «…martin de moussy a celebrarse el 29 de…» / sancionado «…martin de moussy y por las actividades conmemorativas que se realizan el 29 de…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6094;C.R./D. 370-2023/24 difiere del texto aprobado en el punto 54 (similitud 83%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6101;C.R./D. 371-2023/24 difiere del texto aprobado en el punto 55 (similitud 85%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6115;C.R./D. 373-2023/24 difiere del texto aprobado en el punto 57 (similitud 90%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6122;C.R./D. 374-2023/24 difiere del texto aprobado en el punto 58 (similitud 89%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+DIARIO VT 29-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;6242;C.R./D. 391-2023/24 difiere del texto aprobado en el punto 75 (similitud 82%): aprobado «…la bandera nacional del liceo naval militar…» / sancionado «…la bandera nacional y las actividades conmemorativas realizadas en el liceo naval militar…»
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;ASISTENCIA_FALTA;23;UMFURER, Nancy Karina: en funciones el 2025-08-21 y no figura ni en Presentes ni en Ausentes
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;QUORUM;25;Quórum de apertura 38, la portada lista 39 (¿llegaron 1 después?)
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;ORADOR_DESCONOCIDO;82;'Sra. Umfurer' no está en la lista de asistencia (¿errata o invitado?)
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SUBPUNTO_CONTINUA;52;'II' quedó bajo el punto 5 (APROBACIÓN LICENCIA DIPUTADO) continuando la numeración del anterior
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;7006;D-68317/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8245;D-68602/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8353;D-68604/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8368;D-68548/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8382;D-68549/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8393;D-68606/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;EXPTE_NIVEL;8407;D-68575/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+Diario VT- 21-08-2025  COMPLETO.docx;AVISO;EXPTE_NIVEL;1691;344 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-68230/25): entran al índice, pero sin el formato de Título 3
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;VER_SIN_SANCION;201;Remite a C.R./D. 35-2025/26, que no está en el Apéndice
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;VER_SIN_SANCION;237;Remite a C.R./D. 36-2025/26, que no está en el Apéndice
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;VER_SIN_SANCION;245;Remite a C.R./D. 37-2025/26, que no está en el Apéndice
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;VER_SIN_SANCION;254;Remite a C.R./D. 39-2025/26, que no está en el Apéndice
+Diario VT- 21-08-2025  COMPLETO.docx;ERROR;VER_SIN_SANCION;268;Remite a C.R./D. 39-2025/26, que no está en el Apéndice
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;VER_DUPLICADO;268;C.R./D. 39-2025/26 citada 2 veces (párrafos 254, 268)
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SANCION_HUERFANA;8622;C.R./D. S/T 35-2025/26 está en el Apéndice y nada remite a ella
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SANCION_HUERFANA;8629;C.R./D. S/T 36-2025/26 está en el Apéndice y nada remite a ella
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SANCION_HUERFANA;8636;C.R./D. S/T 37-2025/26 está en el Apéndice y nada remite a ella
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SANCION_HUERFANA;8643;C.R./D. S/T 38-2025/26 está en el Apéndice y nada remite a ella
+Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;SANCION_HUERFANA;8650;C.R./D. S/T 39-2025/26 está en el Apéndice y nada remite a ella
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;3990;D-66963/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;8824;D-67526/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;11627;D-66885/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;11873;D-66881/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;12524;D-67299/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;12558;D-67316/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;12574;D-67329/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;12907;D-67045/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;13387;D-67325/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;EXPTE_NIVEL;13636;D-66951/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+I ORDINARIA 08-05-2025 FINAL.docx;AVISO;EXPTE_NIVEL;4213;581 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-66898/25): entran al índice, pero sin el formato de Título 3
+I ORDINARIA 08-05-2025 FINAL.docx;ERROR;VER_SIN_SANCION;1204;Remite a C.R./D. 15-2025/26, que no está en el Apéndice
+I ORDINARIA 08-05-2025 FINAL.docx;ERROR;VER_PERIODO;187;1 remisiones dicen período 2025/26 y el Apéndice es 2024/25 (párrafos 187)
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;VER_DUPLICADO;310;C.R./D. S/T 3-2025/26 citada 2 veces (párrafos 251, 310)
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;TEXTO_SANCION;14725;C.R./D. 17-2025/26 difiere del texto aprobado en el punto 46 (similitud 83%): aprobado «…provincia municipalidad de posadas municipalidad de…» / sancionado «…provincia municipalidad de apostoles municipalidad de concepcion de la sierra municipalidad de posadas municipalidad de…»
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;SANCION_SALTO;;C.R./R.  salta de 5 a 7-2025/26
+I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 14 a 16-2025/26
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;CIERRE_MULTIPLE;1088;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+II ORDINARIA 15 MAYO 2025.docx;AVISO;ESTILO;227;'5 -ASUNTOS A CONSIDERARSE DENTRO DE LOS TREINTA MINUT' sin estilo Título 1: no sale en el índice
+II ORDINARIA 15 MAYO 2025.docx;AVISO;ESTILO;411;'XXI -Dictamen de la Comisión de Asuntos Constitucionale' sin estilo Título 2: no sale en el índice
+II ORDINARIA 15 MAYO 2025.docx;AVISO;EXPTE_NIVEL;6867;40 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-67610/25): entran al índice, pero sin el formato de Título 3
+II ORDINARIA 15 MAYO 2025.docx;ERROR;VER_TIPO;6678;Dice 'declaraci…' pero el número es de C.R./R. 11-2025/26
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9077;C.R./D. 45-2025/26 difiere del texto aprobado en el punto 49 (similitud 86%): aprobado «…y desarrollo local realizado desde marzo hasta mayo…» / sancionado «…y desarrollo local que se realiza entre los meses de marzo y mayo…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9276;C.R./D. 74-2025/26 difiere del texto aprobado en el punto 78 (similitud 75%): aprobado «…primero su beneplacito al equipo de basquet adaptado del club luz…» / sancionado «…primero su beneplacito por el ascenso del club luz…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9359;C.R./D. 86-2025/26 difiere del texto aprobado en el punto 90 (similitud 85%): aprobado «…poder ejecutivo provincial escuela de taekwondo kyorugui de la localidad de jardin america academia internacional pakua…» / sancionado «…poder ejecutivo provincial academia internacional pakua…»
+II ORDINARIA 15 MAYO 2025.docx;ERROR;TEXTO_SANCION;9387;C.R./D. 90-2025/26 difiere del texto aprobado en el punto 94 (similitud 45%): aprobado «…primero su beneplacito por el 83 aniversario…» / sancionado «…primero de interes provincial el 57 aniversario…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9525;C.R./D. 110-2025/26 difiere del texto aprobado en el punto 114 (similitud 88%): aprobado «…la participacion de la camara de representantes de la…» / sancionado «…la participacion de representantes de esta…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9560;C.R./D. 115-2025/26 difiere del texto aprobado en el punto 119 (similitud 90%): aprobado «…ejecutivo provincial y bripaem…» / sancionado «…ejecutivo provincial y al bloque regional de intendentes prefectos alcaldes y empresarios del mercosur…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9567;C.R./D. 116-2025/26 difiere del texto aprobado en el punto 120 (similitud 89%): aprobado «…su beneplacito por la obtencion de las medallas de…» / sancionado «…su beneplacito por las medallas de…»
+II ORDINARIA 15 MAYO 2025.docx;REVISAR;TEXTO_SANCION;9679;C.R./D. 132-2025/26 difiere del texto aprobado en el punto 136 (similitud 80%): aprobado «…por la jornada por el dia…» / sancionado «…por la jornada acceso a derechos de las personas con discapacidad desafios y estrategias que por…»
+II ORDINARIA 15 MAYO 2025.docx;ERROR;TEXTO_SANCION;9757;C.R./D. 143-2025/26 difiere del texto aprobado en el punto 147 (similitud 35%): aprobado «…primero su beneplacito por el reconocimiento a los…» / sancionado «…primero su reconocimiento al plantel…»
+II ORDINARIA 15 MAYO 2025.docx;ERROR;TEXTO_SANCION;10030;C.R./D. 182-2025/26 difiere del texto aprobado en el punto 186 (similitud 30%): aprobado «…primero de interes provincial…» / sancionado «…primero su beneplacito por el dia del trabajador de prensa que…»
+IV ORDINARIA 14 MAY 2026.docx;AVISO;EXPTE_NIVEL;3100;43 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-70062/26): entran al índice, pero sin el formato de Título 3
+IV ORDINARIA 14 MAY 2026.docx;ERROR;VER_PERIODO;1185;40 remisiones dicen período 2025/26 y el Apéndice es 2026/27 (párrafos 1185, 1209, 1255, 1280, 1323, 1365…)
+IV ORDINARIA 14 MAY 2026.docx;REVISAR;SANCION_HUERFANA;4223;C.R./C. 1-2026/27 está en el Apéndice y nada remite a ella
+IX ORDINARIA 4 DE JULIO DE 2024.docx;REVISAR;EXPTE_NIVEL;4303;D-65253/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+IX ORDINARIA 4 DE JULIO DE 2024.docx;REVISAR;EXPTE_NIVEL;4323;D-65265/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+IX ORDINARIA 4 DE JULIO DE 2024.docx;AVISO;EXPTE_NIVEL;2537;95 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-65133/24): entran al índice, pero sin el formato de Título 3
+IX ORDINARIA 4 DE JULIO DE 2024.docx;REVISAR;TEXTO_SANCION;4697;C.R./D. 467-2024/25 difiere del texto aprobado en el punto 37 (similitud 88%): aprobado «…ejecutivo provincial confederacion economica de misiones y…» / sancionado «…ejecutivo provincial confederacion argentina de mediana empresa…»
+IX ORDINARIA 4 DE JULIO DE 2024.docx;REVISAR;TEXTO_SANCION;4732;C.R./D. 472-2024/25 difiere del texto aprobado en el punto 42 (similitud 90%): aprobado «…a 12 anos dictado por el licenciado victor carlos duran en la sede…» / sancionado «…a 12 anos que se realizara en la sede…»
+IX ORDINARIA 4 DE JULIO DE 2024.docx;REVISAR;TEXTO_SANCION;4760;C.R./D. 476-2024/25 difiere del texto aprobado en el punto 46 (similitud 88%): aprobado «…provincial n 375 a celebrarse el…» / sancionado «…provincial n 375 del paraje granadero chepoya de la localidad de alba posse a celebrarse el…»
+Sesion 07-01-26(1).docx;REVISAR;ZONA_SANCIONES;;El diario no incluye el apéndice 'SANCIONES'
+Sesion 07-01-26(1).docx;AVISO;ASISTENCIA_NOMBRE;24;'RÍOS, Walter': el padrón dice 'RÍOS, Walter Roque'
+Sesion 07-01-26(1).docx;REVISAR;QUORUM;25;Quórum de apertura 7, la portada lista 8 (¿llegaron 1 después?)
+Sesion 07-01-26(1).docx;REVISAR;VER_ILEGIBLE;41;Remisión sin número reconocible: 'Ver Resolución C.L.P./R. 1-2025/26, en Apéndice.'
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;CIERRE_SIN_HORA;1168;Se levanta la sesión pero falta la acotación '- Era la hora HH y MM.'
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;ASISTENCIA_NOMBRE;23;'ZALEZAK, Alicia Beatriz' está mal escrito: el padrón dice 'ZALESAK, Alicia Beatriz'
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;ORADOR_DESCONOCIDO;69;'Sra. Zalesak' no está en la lista de asistencia (¿errata o invitado?)
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;PUNTO_REPETIDO;2080;El punto 71 está dos veces
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;PUNTO_SALTO;2107;Del punto 71 se pasa al 73
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;PUNTO_SALTO;3829;Del punto 128 se pasa al 121
+ULTIMA ORDINARIA 31-10-2024.docx;ERROR;PUNTO_SALTO;3855;Del punto 121 se pasa al 130
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;SUBPUNTO_CONTINUA;60;'II' quedó bajo el punto 6 (MOCIÓN DE INCORPORACIÓN DE DICTÁMENES) continuando la numeración del anterior
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;EXPTE_NIVEL;6278;D-66631/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+ULTIMA ORDINARIA 31-10-2024.docx;AVISO;EXPTE_NIVEL;5262;84 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-66567/24): entran al índice, pero sin el formato de Título 3
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;VER_DUPLICADO;432;C.R./D. S/T 145-2024/25 citada 2 veces (párrafos 384, 432)
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;SANCION_HUERFANA;7046;C.R./R. 53-2024/25 está en el Apéndice y nada remite a ella
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7357;C.R./D. 1158-2024/25 difiere del texto aprobado en el punto 66 (similitud 87%): aprobado «…de semana largo del feriado del dia…» / sancionado «…de semana largo por el feriado con fines…»
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7574;C.R./D. 1189-2024/25 difiere del texto aprobado en el punto 97 (similitud 90%): aprobado «…de interes provincial las presentaciones del libro la…» / sancionado «…de interes provincial la presentacion del libro la…»
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7672;C.R./D. 1203-2024/25 difiere del texto aprobado en el punto 111 (similitud 90%): aprobado «…primero de interes provincial la 4 a…» / sancionado «…primero se beneplacito por la 4 a…»
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7827;C.R./D. 1225-2024/25 difiere del texto aprobado en el punto 133 (similitud 86%): aprobado «…y reconocimiento a los misioneros dra liliana emilse zapponi…» / sancionado «…y reconocimiento a la doctora liliana emilse zapponi…»
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7855;C.R./D. 1229-2024/25 difiere del texto aprobado en el punto 137 (similitud 87%): aprobado «…de misiones directora cecilia fernandez diaz…» / sancionado «…de misiones directora y coordinadores de areas del programa de investigacion entomologica de misiones cecilia fernandez…»
+ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;TEXTO_SANCION;7981;C.R./D. 1247-2024/25 difiere del texto aprobado en el punto 155 (similitud 90%): aprobado «…de la osteoporosis celebrado el 20 de…» / sancionado «…de la osteoporosis que se conmemora el 20 de…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;QUORUM;26;Quórum de apertura 31, la portada lista 34 (¿llegaron 3 después?)
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;PUNTO_SALTO;3470;Del punto 111 se pasa al 113
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;PUNTO_SALTO;3578;Del punto 116 se pasa al 118
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;PUNTO_SALTO;4469;Del punto 147 se pasa al 150
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;PUNTO_SALTO;4594;Del punto 152 se pasa al 154
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;PUNTO_REPETIDO;4974;El punto 167 está dos veces
+V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;ESTILO;4950;'167 -DECLARACIÓN DÍA INTERNACIONAL DE LA LUCHA CONTRA E' sin estilo Título 1: no sale en el índice
+V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;EXPTE_NIVEL;5467;38 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-68122/25): entran al índice, pero sin el formato de Título 3
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;VER_TIPO;975;Dice 'declaraci…' pero el número es de C.R./R. 17-2025/26
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;SANCION_HUERFANA;7046;C.R./D. 619-2025/26 está en el Apéndice y nada remite a ella
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;SANCION_HUERFANA;7052;C.R./D. 620-2025/26 está en el Apéndice y nada remite a ella
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;6400;C.R./D. 512-2025/26 difiere del texto aprobado en el punto 40 (similitud 90%): aprobado «…poder ejecutivo provincial municipalidad de bonpland…» / sancionado «…poder ejecutivo provincial y a la municipalidad de bonpland…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;6635;C.R./D. 551-2025/26 difiere del texto aprobado en el punto 79 (similitud 88%): aprobado «…ejecutivo provincial y al honorable consejo deliberante de la ciudad de…» / sancionado «…ejecutivo provincial y a la municipalidad de…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;6689;C.R./D. 560-2025/26 difiere del texto aprobado en el punto 88 (similitud 87%): aprobado «…provincia municipalidad de eldorado municipalidad de…» / sancionado «…provincia municipalidad de colonia wanda municipalidad de eldorado municipalidad de…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;6731;C.R./D. 567-2025/26 difiere del texto aprobado en el punto 95 (similitud 90%): aprobado «…al poder ejecutivo ministerio de trabajo y empleo de la provincia ministerio de trabajo…» / sancionado «…al poder ejecutivo provincial ministerio de trabajo…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;TEXTO_SANCION;6834;C.R./D. 584-2025/26 difiere del texto aprobado en el punto 111 (similitud 43%): aprobado «…su beneplacito por la charla involucrate abordaje de las violencias realizada en la casa de la…» / sancionado «…su beneplacito por el 29 aniversario de la liga…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;ERROR;TEXTO_SANCION;6876;C.R./D. 591-2025/26 difiere del texto aprobado en el punto 120 (similitud 32%): aprobado «…primero su beneplacito por las 19 jornadas…» / sancionado «…primero de interes provincial las jornadas de…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;7010;C.R./D. 613-2025/26 difiere del texto aprobado en el punto 142 (similitud 87%): aprobado «…presentacion del primer revelamiento de animales de…» / sancionado «…presentacion del primer relevamiento de animales de…»
+V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;TEXTO_SANCION;7173;C.R./D. 640-2025/26 difiere del texto aprobado en el punto 169 (similitud 79%): aprobado «…convenciones y eventos los dias 27 28 y…» / sancionado «…convenciones y eventos del 27 al 29…»
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;QUORUM;26;Quórum de apertura 36, la portada lista 37 (¿llegaron 1 después?)
+VI ORDINARIA VI REUNION 03 07 2025.docx;ERROR;PUNTO_SALTO;2112;Del punto 64 se pasa al 66
+VI ORDINARIA VI REUNION 03 07 2025.docx;ERROR;PUNTO_REPETIDO;2153;El punto 66 está dos veces
+VI ORDINARIA VI REUNION 03 07 2025.docx;ERROR;PUNTO_SALTO;2970;Del punto 93 se pasa al 95
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;EXPTE_NIVEL;4482;D-68047/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;EXPTE_NIVEL;5630;D-68105/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;EXPTE_NIVEL;5875;D-68117/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;EXPTE_NIVEL;6098;D-68098/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VI ORDINARIA VI REUNION 03 07 2025.docx;AVISO;EXPTE_NIVEL;3963;106 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-68067/25): entran al índice, pero sin el formato de Título 3
+VI ORDINARIA VI REUNION 03 07 2025.docx;ERROR;VER_SIN_SANCION;735;Remite a Ley VI - N.° 352, que no está en el Apéndice
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;SANCION_HUERFANA;6353;Ley VII - N.° 352 está en el Apéndice y nada remite a ella
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;TEXTO_SANCION;6832;C.R./D. 450-2025/26 difiere del texto aprobado en el punto 69 (similitud 88%): aprobado «…realizara en las localidades de leandro n…» / sancionado «…realizara en las ciudades de leandro n…»
+VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;TEXTO_SANCION;7014;C.R./D. 476-2025/26 difiere del texto aprobado en el punto 96 (similitud 89%): aprobado «…entre aerolineas argentinas s a e iberia lineas…» / sancionado «…entre aerolineas argentinas sa e iberia lineas…»
+VII ORDINARIA 28 08 25.docx;REVISAR;QUORUM;27;Quórum de apertura 36, la portada lista 37 (¿llegaron 1 después?)
+VII ORDINARIA 28 08 25.docx;REVISAR;PALABRA_OTRO;579;Se da la palabra a 'Zawicz' y habla 'Sawicz'
+VII ORDINARIA 28 08 25.docx;AVISO;SEPARADOR;3215;'98 DECLARACIÓN DÍA DEL OLERO MISIONERO': falta el guion después del número
+VII ORDINARIA 28 08 25.docx;AVISO;EXPTE_NIVEL;3562;69 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-68553/25): entran al índice, pero sin el formato de Título 3
+VII ORDINARIA 28 08 25.docx;ERROR;TEXTO_SANCION;5658;C.R./D. 680-2025/26 difiere del texto aprobado en el punto 32 (similitud 41%): aprobado «…beneplacito por el primer jubileo provincial de catequistas que bajo el lema jubileo 2025 peregrinos de…» / sancionado «…beneplacito por el dia mundial de la asistencia…»
+VII ORDINARIA 28 08 25.docx;REVISAR;TEXTO_SANCION;5706;C.R./D. 688-2025/26 difiere del texto aprobado en el punto 40 (similitud 81%): aprobado «…el encuentro nacional en homenaje al papa francisco que bajo el lema la senda franciscana…» / sancionado «…el encuentro nacional la senda franciscana…»
+VII ORDINARIA 28 08 25.docx;REVISAR;TEXTO_SANCION;5851;C.R./D. 712-2025/26 difiere del texto aprobado en el punto 64 (similitud 87%): aprobado «…poder ejecutivo provincial instituto justo cruz itks y al instructor marcelo rodriguez…» / sancionado «…poder ejecutivo provincial instructor marcelo rodriguez…»
+VII ORDINARIA 28 08 25.docx;REVISAR;TEXTO_SANCION;5935;C.R./D. 726-2025/26 difiere del texto aprobado en el punto 78 (similitud 84%): aprobado «…por la jornada sobre ciberdelitos evidencia…» / sancionado «…por la jornada de actualizacion y capacitacion sobre las recientes…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;QUORUM;27;Quórum de apertura 37, la portada lista 38 (¿llegaron 1 después?)
+VIII ORDINARIA 04 09 25.docx;AVISO;ESTILO;378;'XXXI -Dictamen de la Comisión de Desarrollo Forestal, Ag' sin estilo Título 2: no sale en el índice
+VIII ORDINARIA 04 09 25.docx;AVISO;ESTILO;379;'XXXII -Dictamen de la Comisión de Desarrollo Forestal, Ag' sin estilo Título 2: no sale en el índice
+VIII ORDINARIA 04 09 25.docx;REVISAR;EXPTE_NIVEL;5387;D-68725/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VIII ORDINARIA 04 09 25.docx;AVISO;EXPTE_NIVEL;5289;84 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-68728/25): entran al índice, pero sin el formato de Título 3
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;211;Remite a C.R./D. S/T 47-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;218;Remite a C.R./D. S/T 48-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;280;Remite a C.R./D. S/T 49-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;287;Remite a C.R./D. S/T 50-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;294;Remite a C.R./D. S/T 51-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;319;Remite a C.R./D. S/T 52-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;326;Remite a C.R./D. S/T 53-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;337;Remite a C.R./D. S/T 54-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;ERROR;VER_SIN_SANCION;344;Remite a C.R./D. S/T 55-2025/26, que no está en el Apéndice
+VIII ORDINARIA 04 09 25.docx;REVISAR;VER_DUPLICADO;1648;C.R./D. 773-2025/26 citada 2 veces (párrafos 1619, 1648)
+VIII ORDINARIA 04 09 25.docx;REVISAR;VER_DUPLICADO;3163;C.R./D. 822-2025/26 citada 2 veces (párrafos 3133, 3163)
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7034;C.R./D. 767-2025/26 difiere del texto aprobado en el punto 47 (similitud 87%): aprobado «…provincial la exportacion de la primera…» / sancionado «…provincial la exportacion a estados unidos de la primera…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7120;C.R./D. 781-2025/26 difiere del texto aprobado en el punto 61 (similitud 67%): aprobado «…interes provincial la fabricacion del misionero cristian emanuel steffen de una innovadora podadora hidraulica de…» / sancionado «…interes provincial la podadora hidraulica de…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7252;C.R./D. 803-2025/26 difiere del texto aprobado en el punto 83 (similitud 90%): aprobado «…localidad de tobuna que se realizo el 2 de…» / sancionado «…localidad de tobuna celebrado el 8 de…»
+VIII ORDINARIA 04 09 25.docx;ERROR;TEXTO_SANCION;7258;C.R./D. 804-2025/26 difiere del texto aprobado en el punto 84 (similitud 56%): aprobado «…primero su reconocimiento por consagrarse subcampeona del 1 campeonato argentino olimpiada escolar de ajedrez categoria sub…» / sancionado «…primero su reconocimiento a la ajedrecista…»
+VIII ORDINARIA 04 09 25.docx;ERROR;TEXTO_SANCION;7385;C.R./D. 825-2025/26 difiere del texto aprobado en el punto 106 (similitud 44%): aprobado «…beneplacito por la participacion del equipo de…» / sancionado «…beneplacito por la visita de representantes del consejo de…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7403;C.R./D. 828-2025/26 difiere del texto aprobado en el punto 109 (similitud 90%): aprobado «…participacion del ministro de educacion de…» / sancionado «…participacion del ministro secretario de educacion ciencia…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7631;C.R./D. 866-2025/26 difiere del texto aprobado en el punto 147 (similitud 75%): aprobado «…provincial el trabajo investigacion y capacitacion…» / sancionado «…provincial el trabajo de investigacion de la…»
+VIII ORDINARIA 04 09 25.docx;REVISAR;TEXTO_SANCION;7643;C.R./D. 868-2025/26 difiere del texto aprobado en el punto 149 (similitud 84%): aprobado «…su beneplacito por el dia mundial…» / sancionado «…su beneplacito por la semana de lucha contra el cancer de…»
+VT 08-06-2023 COMPLETO.docx;ERROR;SUBPUNTO_SALTO;320;Punto 13: de L se pasa a LII
+VT 08-06-2023 COMPLETO.docx;REVISAR;EXPTE_NIVEL;8222;D-62315/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VT 08-06-2023 COMPLETO.docx;REVISAR;EXPTE_NIVEL;8253;D-62347/23 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+VT 08-06-2023 COMPLETO.docx;AVISO;EXPTE_NIVEL;6402;114 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-62309/23): entran al índice, pero sin el formato de Título 3
+VT 08-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;9515;C.R./D. 79-2023/24 difiere del texto aprobado en el punto 49 (similitud 79%): aprobado «…beneplacito por el 84 aniversario de la…» / sancionado «…beneplacito por el 81 er aniversario de la…»
+VT 08-06-2023 COMPLETO.docx;ERROR;TEXTO_SANCION;9620;C.R./D. 94-2023/24 difiere del texto aprobado en el punto 64 (similitud 52%): aprobado «…por el remate de ganaderia menor…» / sancionado «…por el remate aniversario de la asociacion…»
+VT 08-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;9641;C.R./D. 97-2023/24 difiere del texto aprobado en el punto 67 (similitud 88%): aprobado «…provincial del anana realizado en la localidad…» / sancionado «…provincial del anana realizada en la localidad…»
+VT 08-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;9690;C.R./D. 104-2023/24 difiere del texto aprobado en el punto 74 (similitud 88%): aprobado «…se dictara en parque rural de…» / sancionado «…se dictara en el parque rural de…»
+VT 08-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;9858;C.R./D. 128-2023/24 difiere del texto aprobado en el punto 98 (similitud 89%): aprobado «…articulo 1 su beneplacito por…» / sancionado «…primero su beneplacito por…»
+VT 08-06-2023 COMPLETO.docx;REVISAR;TEXTO_SANCION;9977;C.R./D. 145-2023/24 difiere del texto aprobado en el punto 115 (similitud 88%): aprobado «…por la 1 era edicion de los…» / sancionado «…por la 1 a edicion de los…»
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;QUORUM;26;Quórum de apertura 32, la portada lista 33 (¿llegaron 1 después?)
+X ORDINARIA 11 DE JULIO DE 2024.docx;ERROR;PUNTO_SALTO;1118;Del punto 44 se pasa al 46
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;EXPTE_NIVEL;2641;D-65304/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+X ORDINARIA 11 DE JULIO DE 2024.docx;AVISO;EXPTE_NIVEL;1724;73 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-65250/24): entran al índice, pero sin el formato de Título 3
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;VER_DUPLICADO;637;C.R./R. 20-2024/25 citada 2 veces (párrafos 568, 637)
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;VER_DUPLICADO;1680;C.R./R. 21-2024/25 citada 2 veces (párrafos 578, 1680)
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;SANCION_HUERFANA;3410;C.R./D. S/T 64-2024/25 está en el Apéndice y nada remite a ella
+X ORDINARIA 11 DE JULIO DE 2024.docx;ERROR;TEXTO_SANCION;3523;C.R./D. 530-2024/25 difiere del texto aprobado en el punto 44 (similitud 34%): aprobado «…primero de interes provincial…» / sancionado «…primero su beneplacito por el conversatorio toma de conciencia sobre…»
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;TEXTO_SANCION;3544;C.R./D. 533-2024/25 difiere del texto aprobado en el punto 48 (similitud 88%): aprobado «…de desarrollo habitacional de la provincia de misiones que se celebro…» / sancionado «…de desarrollo habitacional que se celebro…»
+X ORDINARIA 11 DE JULIO DE 2024.docx;REVISAR;TEXTO_SANCION;3600;C.R./D. 541-2024/25 difiere del texto aprobado en el punto 56 (similitud 86%): aprobado «…al poder ejecutivo ministerio de gobierno subsecretaria de culto…» / sancionado «…al poder ejecutivo subsecretaria de culto…»
+X ORDINARIA 11 DE JULIO DE 2024.docx;ERROR;SANCION_NUMERO;3356;La sanción se titula C.R./D. S/T 56-2024/25 y más abajo se renumera C.R./D. S/T 55-2024/25: ¿cuál es?
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;CIERRE_MULTIPLE;69;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;EXPTE_NIVEL;6096;D-65456/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;EXPTE_NIVEL;7431;D-65410/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;EXPTE_NIVEL;8982;D-65673/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XI ORDINARIA 22 DE AGOSTO 2024.docx;AVISO;EXPTE_NIVEL;2526;306 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-65455/24): entran al índice, pero sin el formato de Título 3
+XI ORDINARIA 22 DE AGOSTO 2024.docx;ERROR;VER_SIN_SANCION;1155;Remite a C.R./D. 65-2024/25, que no está en el Apéndice
+XI ORDINARIA 22 DE AGOSTO 2024.docx;ERROR;VER_SIN_SANCION;1697;Remite a C.R./D. 82-2024/25, que no está en el Apéndice
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;SANCION_HUERFANA;9534;C.R./D. 565-2024/25 está en el Apéndice y nada remite a ella
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;SANCION_HUERFANA;9654;C.R./D. 582-2024/25 está en el Apéndice y nada remite a ella
+XI ORDINARIA 22 DE AGOSTO 2024.docx;REVISAR;TEXTO_SANCION;9457;C.R./D. 554-2024/25 difiere del texto aprobado en el punto 28 (similitud 72%): aprobado «…por la reapertura de la garganta del diablo…» / sancionado «…por la reapertura del circuito garganta del diablo…»
+XII ORDINARIA 29 DE AGOSTO 2024.docx;REVISAR;ZONA_BOLETIN;;El diario no incluye 'BOLETÍN DE ASUNTOS ENTRADOS'
+XII ORDINARIA 29 DE AGOSTO 2024.docx;REVISAR;ZONA_SANCIONES;;El diario no incluye el apéndice 'SANCIONES'
+XII ORDINARIA 29 DE AGOSTO 2024.docx;ERROR;SUBPUNTO_SALTO;4204;Punto 110: de XV se pasa a XVII
+XII ORDINARIA 29 DE AGOSTO 2024.docx;ERROR;SUBPUNTO_SALTO;4231;Punto 110: de XLII se pasa a XLIV
+XII ORDINARIA 29 DE AGOSTO 2024.docx;ERROR;SUBPUNTO_SALTO;4245;Punto 110: de LVI se pasa a LVIII
+XII ORDINARIA 29 DE AGOSTO 2024.docx;ERROR;SUBPUNTO_SALTO;4247;Punto 110: de LVIII se pasa a LX
+XII ORDINARIA 29 DE AGOSTO 2024.docx;REVISAR;VER_DUPLICADO;352;C.R./D. S/T 73-2024/25 citada 2 veces (párrafos 329, 352)
+XII ORDINARIA 29 DE AGOSTO 2024.docx;REVISAR;VER_DUPLICADO;393;C.R./D. S/T 74-2024/25 citada 2 veces (párrafos 340, 393)
+XIII ORDINARIA 03 09 2026.docx;REVISAR;SUBPUNTO_CONTINUA;544;'XX' quedó bajo el punto 7 (MOCIÓN DE PREFERENCIA DEL EXPEDIENTE D-7) continuando la numeración del anterior
+XIII ORDINARIA 03 09 2026.docx;AVISO;ESTILO;544;'XX -INCORPORACIÓN AL BOLETÍN DE ASUNTOS ENTRADOS DEL E' sin estilo Título 2: no sale en el índice
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2344;D-70949/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2494;D-70882/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2583;D-70891/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2598;D-70896/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2614;D-70947/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2645;D-70899/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;EXPTE_NIVEL;2699;D-70950/26 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 03 09 2026.docx;REVISAR;SANCION_HUERFANA;4552;C.R./R. 27-2026/27 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 03 09 2026.docx;REVISAR;TEXTO_SANCION;4599;C.R./D. 545-2026/27 difiere del texto aprobado en el punto 23 (similitud 86%): aprobado «…rio uruguay en el municipio de san…» / sancionado «…rio uruguay en la zona de las correderas del cumandai del municipio san javier…»
+XIII ORDINARIA 03 09 2026.docx;REVISAR;TEXTO_SANCION;4605;C.R./D. 546-2026/27 difiere del texto aprobado en el punto 24 (similitud 63%): aprobado «…su beneplacito por las decisiones del poder ejecutivo provincial de acompanar la economia de las familias…» / sancionado «…su beneplacito por la continuidad de…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;EXPTE_NIVEL;4676;D-65809/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;EXPTE_NIVEL;4822;D-65780/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;EXPTE_NIVEL;5545;D-65831/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;VER_ILEGIBLE;2427;Remisión sin número reconocible: '*Ver Declaración C.R./D. 741 2024/25, en Apéndice.'
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5724;C.R./R. 32-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5730;C.R./R. 33-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5736;C.R./R. 34-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5742;C.R./R. 35-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5748;C.R./R. 36-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5754;C.R./R. 37-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5760;C.R./R. 38-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;5766;C.R./R. 39-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;6256;C.R./D. 741-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;SANCION_HUERFANA;6340;C.R./D. 753-2024/25 está en el Apéndice y nada remite a ella
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;5885;C.R./D. 688-2024/25 difiere del texto aprobado en el punto 33 (similitud 89%): aprobado «…te visito implementado por el municipio de montecarlo segundo…» / sancionado «…te visito implementado en la ciudad de montecarlo segundo…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;5906;C.R./D. 691-2024/25 difiere del texto aprobado en el punto 36 (similitud 80%): aprobado «…beneplacito por el 95 de ocupacion los…» / sancionado «…beneplacito por el ochenta y seis por ciento 86 de ocupacion hotelera…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;5948;C.R./D. 697-2024/25 difiere del texto aprobado en el punto 42 (similitud 82%): aprobado «…su beneplacito por la implementacion en la provincia…» / sancionado «…su beneplacito por el programa ahora nino implementado en la provincia…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6025;C.R./D. 708-2024/25 difiere del texto aprobado en el punto 53 (similitud 88%): aprobado «…de educacion fisica a realizarse durante el ciclo…» / sancionado «…de educacion fisica que se realiza durante el ciclo…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6067;C.R./D. 714-2024/25 difiere del texto aprobado en el punto 59 (similitud 90%): aprobado «…anos de fieps que se realizara en…» / sancionado «…anos de fieps se realizara en…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6144;C.R./D. 725-2024/25 difiere del texto aprobado en el punto 70 (similitud 83%): aprobado «…de voley playa llevado a cabo en la ciudad…» / sancionado «…de voley playa realizado en el balneario…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6151;C.R./D. 726-2024/25 difiere del texto aprobado en el punto 71 (similitud 90%): aprobado «…al poder ejecutivo provincial ministerio de ecologia…» / sancionado «…al poder ejecutivo ministerio de ecologia…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6158;C.R./D. 727-2024/25 difiere del texto aprobado en el punto 72 (similitud 80%): aprobado «…beneplacito por la 4 a edicion del modelo…» / sancionado «…beneplacito por la cuarta edicion del modelo…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;6270;C.R./D. 743-2024/25 difiere del texto aprobado en el punto 88 (similitud 89%): aprobado «…transformadora del municipio de comandante andresito el…» / sancionado «…transformadora del municipio comandante andresito realizada…»
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;ERROR;TEXTO_SANCION;6361;C.R./D. 756-2024/25 difiere del texto aprobado en el punto 101 (similitud 34%): aprobado «…interes provincial el primer informe de economia circular…» / sancionado «…interes provincial el valor paisajistico del binomio insular conocido como isla pindo i ubicado en la…»
+XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;4766;C.R./D. 783-2024/25 difiere del texto aprobado en el punto 32 (similitud 89%): aprobado «…primero de interes provincial el primer torneo…» / sancionado «…primero su beneplacito por el primer torneo…»
+XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;4780;C.R./D. 785-2024/25 difiere del texto aprobado en el punto 34 (similitud 88%): aprobado «…primero de interes provincial la oda al…» / sancionado «…primero su beneplacito por la oda al…»
+XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;4815;C.R./D. 790-2024/25 difiere del texto aprobado en el punto 39 (similitud 86%): aprobado «…primero de interes provincial la 30 fiesta…» / sancionado «…primero su beneplacito por la 30 a…»
+XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx;REVISAR;TEXTO_SANCION;4864;C.R./D. 797-2024/25 difiere del texto aprobado en el punto 46 (similitud 87%): aprobado «…por la certificacion que otorgo el instituto argentino de…» / sancionado «…por la certificacion del instituto argentino de…»
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;ERROR;CIERRE_SIN_HORA;1161;Se levanta la sesión pero falta la acotación '- Era la hora HH y MM.'
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;AVISO;ASISTENCIA_TOTAL;23;El 2024-10-24 hay 39 diputados en funciones según el padrón (1 banca(s) vacante(s))
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;PALABRA_GENERO;141;'la diputada Arnhold' pero el turno dice 'Sr.'
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;EXPTE_NIVEL;3744;D-66461/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;TEXTO_SANCION;6059;C.R./D. 1080-2024/25 difiere del texto aprobado en el punto 43 (similitud 88%): aprobado «…primero de interes provincial la constitucion del…» / sancionado «…primero su beneplacito por la constitucion del…»
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;TEXTO_SANCION;6256;C.R./D. 1108-2024/25 difiere del texto aprobado en el punto 71 (similitud 89%): aprobado «…la comisaria seccional 6a unidad regional 1…» / sancionado «…la comisaria seccional 6 a unidad regional i…»
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;TEXTO_SANCION;6376;C.R./D. 1125-2024/25 difiere del texto aprobado en el punto 88 (similitud 71%): aprobado «…se conmemora en el mes de octubre de cada…» / sancionado «…se conmemora en octubre de cada…»
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;REVISAR;TEXTO_SANCION;6383;C.R./D. 1126-2024/25 difiere del texto aprobado en el punto 89 (similitud 76%): aprobado «…por la exposicion en el 2 simposio de fisiologia del plug del…» / sancionado «…por la exposicion del licenciado en…»
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;ASISTENCIA_TOTAL;23;El 2024-09-26 hay 39 diputados en funciones según el padrón (1 banca(s) vacante(s))
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;PUNTO_SALTO;1611;Del punto 34 se pasa al 36
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;PUNTO_SALTO;2824;Del punto 72 se pasa al 74
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;SUBPUNTO_CONTINUA;59;'II' quedó bajo el punto 6 (INTEGRACIÓN COMISIÓN PROVINCIAL DE PREVE) continuando la numeración del anterior
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;SUBPUNTO_CONTINUA;209;'XVIII' quedó bajo el punto 7 (PEDIDO DE RECONSIDERACIÓN) continuando la numeración del anterior
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;SEPARADOR;1515;'34 CIÓN DÍA INTERNACIONAL ACCESO UNIVERSAL A LA INFOR': falta el guion después del número
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;SEPARADOR;2485;'62 CIÓN 4° ENCUENTRO DE PARAPENTE PARAMOTOR Y PARATRI': falta el guion después del número
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;SEPARADOR;2510;'63 CIÓN GUITARRAS DEL MUNDO': falta el guion después del número
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;3907;D-66056/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;4026;D-66063/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;4177;D-66055/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;4413;D-66038/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;EXPTE_NIVEL;3421;173 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-65912/24): entran al índice, pero sin el formato de Título 3
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;SANCION_HUERFANA;7097;C.R./R. 45-2024/25 está en el Apéndice y nada remite a ella
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;TEXTO_SANCION;7158;C.R./D. 816-2024/25 difiere del texto aprobado en el punto 34 (similitud 37%): aprobado «…beneplacito por el dia internacional del acceso universal a la informacion…» / sancionado «…beneplacito por el 105 aniversario de la ciudad de eldorado a celebrarse el…»
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;TEXTO_SANCION;7209;C.R./D. 826-2024/25 difiere del texto aprobado en el punto 45 (similitud 87%): aprobado «…iguazu triple frontera a realizarse el 11 12 y…» / sancionado «…iguazu triple frontera se realizara del 11 al 13…»
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;TEXTO_SANCION;7264;C.R./D. 837-2024/25 difiere del texto aprobado en el punto 56 (similitud 31%): aprobado «…primero su beneplacito por la realizacion del…» / sancionado «…primero de interes provincial la 3 a…»
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;TEXTO_SANCION;7269;C.R./D. 838-2024/25 difiere del texto aprobado en el punto 57 (similitud 90%): aprobado «…primero de interes provincial el concierto de…» / sancionado «…primero su beneplacito por el concierto de…»
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;TEXTO_SANCION;7349;C.R./D. 854-2024/25 difiere del texto aprobado en el punto 72 (similitud 37%): aprobado «…su beneplacito por la visita a la provincia de la senora…» / sancionado «…su beneplacito por el dia nacional de los derechos politicos de la mujer…»
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;AVISO;ASISTENCIA_TOTAL;23;El 2024-10-03 hay 39 diputados en funciones según el padrón (1 banca(s) vacante(s))
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;QUORUM;26;"El presidente declara 35 presentes; la portada lista sólo 34"
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;ORADOR_AUSENTE;197;'Sra. Álvez' habla, pero la portada lo/la lista como ausente
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;ORADOR_AUSENTE;208;'Sra. González Coria' habla, pero la portada lo/la lista como ausente
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;3755;D-66155/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;REVISAR;EXPTE_NIVEL;4475;D-66104/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;AVISO;EXPTE_NIVEL;3248;87 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-66160/24): entran al índice, pero sin el formato de Título 3
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;VER_SIN_SANCION;794;Remite a Ley XVII - N.° 344, que no está en el Apéndice
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;REVISAR;VER_DUPLICADO;384;C.R./D. S/T 101-2024/25 citada 2 veces (párrafos 313, 384)
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;REVISAR;SANCION_HUERFANA;5216;Ley XVII - N.° 206 está en el Apéndice y nada remite a ella
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;TEXTO_SANCION;5527;C.R./D. 893-2024/25 difiere del texto aprobado en el punto 54 (similitud 40%): aprobado «…por la presentacion del libro en el camino reflexiones…» / sancionado «…por la presentacion de la obra de teatro este juan moreira una coproduccion de la secretaria…»
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;ERROR;TEXTO_SANCION;5604;C.R./D. 904-2024/25 difiere del texto aprobado en el punto 65 (similitud 40%): aprobado «…primero de interes provincial el torneo nacional…» / sancionado «…primero su beneplacito por el dia nacional…»
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;ASISTENCIA_TOTAL;23;El 2024-10-10 hay 39 diputados en funciones según el padrón (1 banca(s) vacante(s))
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;EXPTE_NIVEL;4793;37 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-66335/24): entran al índice, pero sin el formato de Título 3
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;VER_ILEGIBLE;281;Remisión sin número reconocible: '*Ver C.R.Declaración /D S/T.113-2024/25, en Apéndice.'
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;VER_DUPLICADO;1514;C.R./D. 970-2024/25 citada 2 veces (párrafos 258, 1514)
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;SANCION_HUERFANA;5804;C.R./D. S/T 112-2024/25 está en el Apéndice y nada remite a ella
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;SANCION_HUERFANA;5811;C.R./D. S/T 113-2024/25 está en el Apéndice y nada remite a ella
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;5847;C.R./D. 946-2024/25 difiere del texto aprobado en el punto 31 (similitud 85%): aprobado «…al poder ejecutivo y al ministerio de derechos humanos de la provincia…» / sancionado «…al poder ejecutivo provincial…»
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;5945;C.R./D. 960-2024/25 difiere del texto aprobado en el punto 45 (similitud 89%): aprobado «…primero de interes provincial la 10 a…» / sancionado «…primero su beneplacito por la 10 a…»
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;ERROR;TEXTO_SANCION;6114;C.R./D. 984-2024/25 difiere del texto aprobado en el punto 69 (similitud 45%): aprobado «…su beneplacito por el lanzamiento de la revista…» / sancionado «…su beneplacito por la realizacion de la 3…»
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;6257;C.R./D. 1004-2024/25 difiere del texto aprobado en el punto 89 (similitud 87%): aprobado «…primero de interes provincial la pre cop29…» / sancionado «…primero su beneplacito por la pre cop29…»
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;6299;C.R./D. 1010-2024/25 difiere del texto aprobado en el punto 95 (similitud 89%): aprobado «…provincial la jornada por el dia…» / sancionado «…provincial la jornada que por el dia…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;AVISO;ASISTENCIA_TOTAL;23;El 2024-10-17 hay 39 diputados en funciones según el padrón (1 banca(s) vacante(s))
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;QUORUM;26;Quórum de apertura 36, la portada lista 37 (¿llegaron 1 después?)
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;AVISO;EXPTE_NIVEL;2163;78 expedientes tienen el nivel 3 aplicado a mano sobre 'Normal' (el primero: D-66368/24): entran al índice, pero sin el formato de Título 3
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;VER_DUPLICADO;1591;C.R./D. 1050-2024/25 citada 2 veces (párrafos 1551, 1591)
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;SANCION_HUERFANA;4345;C.R./D. 1052-2024/25 está en el Apéndice y nada remite a ella
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;4162;C.R./D. 1026-2024/25 difiere del texto aprobado en el punto 32 (similitud 88%): aprobado «…estudios superiores manuel giudici de la…» / sancionado «…estudios superiores manuel roberto giudici de la…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;4190;C.R./D. 1030-2024/25 difiere del texto aprobado en el punto 36 (similitud 90%): aprobado «…empresa don basilio s r l en la north…» / sancionado «…empresa don basilio srl en la north…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;4282;C.R./D. 1043-2024/25 difiere del texto aprobado en el punto 49 (similitud 85%): aprobado «…ejecutivo provincial y al director de la comision…» / sancionado «…ejecutivo provincial y a la comision del festival de la primavera…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;ERROR;TEXTO_SANCION;4331;C.R./D. 1050-2024/25 difiere del texto aprobado en el punto 58 (similitud 33%): aprobado «…su beneplacito por la destacada trayectoria de la profesora…» / sancionado «…su beneplacito por el 9 aniversario de la sancion…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;TEXTO_SANCION;4367;C.R./D. 1055-2024/25 difiere del texto aprobado en el punto 61 (similitud 81%): aprobado «…los municipios de eldorado wanda montecarlo puerto rico obera campo grande aristobulo del valle…» / sancionado «…los municipios de apostoles aristobulo del valle…»
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;ERROR;SANCION_NUMERO;4353;La sanción se titula C.R./D. 1053-2024/25 y más abajo se renumera C.R./D. 1054-2024/25: ¿cuál es?
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;ERROR;SANCION_NUMERO;4402;La sanción se titula C.R./D. 1060-2024/25 y más abajo se renumera C.R./D. 1061-2024/25: ¿cuál es?

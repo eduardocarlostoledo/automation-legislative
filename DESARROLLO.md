@@ -1,0 +1,216 @@
+# Revisor del Diario de Sesión — guía para quien lo retome
+
+Para revisar, mantener o ampliar el revisor. **Qué** controla y **con qué reglas** está en
+[ESTRUCTURA_DIARIO.md](ESTRUCTURA_DIARIO.md); acá está **cómo está hecho, por qué así, cómo
+se prueba y qué falta**. Los cambios, fechados, en [CAMBIOS.md](CAMBIOS.md).
+
+---
+
+## 1. Dónde vive
+
+| Copia | Ruta | Para qué |
+|---|---|---|
+| **De trabajo** | `C:\Users\PC\Desktop\automatizacion diario de sesion\automatizacion python\` | Acá se edita y se corre. **No es un repositorio git.** |
+| Respaldo en LEGIS-AI | `LEGIS-AI\docs\revisor-diario\` | Documentación y una foto del código fuente. Ver su `LEEME.md`. |
+
+Sin git, la única protección contra un cambio que rompe algo es `herramientas/probar.py` más la
+comparación de corridas (sección 6). Antes de un cambio grande, copiar los `.py` aparte.
+
+El corpus con que se calibró:
+
+| Qué | Dónde |
+|---|---|
+| 53 diarios (.docx), may-2023 a sep-2026 | `C:\Users\PC\Documents\LEGIS-AI\diarios\` |
+| 38 informes de sesión (PDF, n.° 365 a 402) | `herramientas\informes\` (caché; se rebajan de la intranet) |
+
+---
+
+## 2. Mapa de archivos
+
+| Archivo | Qué es | Depende de |
+|---|---|---|
+| `estructura_diario.py` | Lectura del .docx, parser de zonas, padrón, todos los controles del diario, comentarios de Word, CLI | python-docx |
+| `informe_sesion.py` | Lectura del Informe de Sesión (PDF) y cruce con el diario | estructura_diario, pdfplumber (sólo al leer un PDF) |
+| `revisor_diario.py` | La web (Streamlit) | los dos anteriores, pandas |
+| `padron_diputados.json` | Mandatos de los diputados (desde/hasta). **Fuente curada a mano** | — |
+| `requirements-revisor.txt` | streamlit, python-docx, pandas, pdfplumber | — |
+| `ESTRUCTURA_DIARIO.md` | Reglas: zonas, patrones, controles, cifras medidas, errores reales | — |
+| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 53 diarios (el nombre quedó de cuando eran 50) | — |
+| `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes | — |
+| `herramientas/probar.py` | Pruebas de humo (asistencia fabricada, lectura del informe 402, web completa) | corpus + intranet o caché |
+| `herramientas/calibrar_informes.py` | Baja informes, los cruza con sus diarios por fecha, escribe la corrida | corpus |
+| `herramientas/comparar_corridas.py` | Diferencias entre dos corridas CSV, hallazgo por hallazgo | — |
+| `herramientas/proponer_padron.py` | Propone el padrón desde las portadas y lo compara con el actual (no lo sobrescribe) | corpus |
+| `app.py`, `appV2.py`, `vt.py`, `vtV2.py` | Scripts anteriores (copete vs proyecto, título vs dictamen). No se tocaron. Ver ESTRUCTURA_DIARIO.md §7 | — |
+
+---
+
+## 3. Cómo fluye
+
+```
+.docx ──leer_parrafos──▶ [Parrafo(i, estilo, texto, esquema)]      sólo párrafos NO vacíos
+          │
+          └──parsear──▶ Diario
+                         ├─ indice            (toc 1/2/3; se EXCLUYE del resto del parseo)
+                         ├─ apertura          ("- En Posadas, a los … días …")
+                         ├─ portada           (hasta la apertura; lista de asistencia)
+                         ├─ inicio_boletin / inicio_sanciones / fin_debate
+                         ├─ puntos → subpuntos, intervenciones   (apertura → Boletín)
+                         ├─ referencias "*Ver"                    (apertura → Sanciones)
+                         ├─ sanciones                             (Sanciones → fin)
+                         └─ expedientes_bae                       (Boletín → Sanciones)
+
+Diario ──controlar(d, padron)──▶ [Hallazgo(codigo, gravedad, parrafo, mensaje)]
+          ├─ asistencia(d, padron) ──▶ Asistencia(filas por banca, ajenos, erratas)
+          ├─ _controlar_expedientes_bae(d)
+          └─ _controlar_textos(d)        (Z4 aconsejado vs Z6 sancionado)
+
+PDF/número/URL ──obtener_pdf──▶ bytes ──leer_informe──▶ Informe(filas)
+Diario + Informe ──cruzar──▶ ([Hallazgo INF_*], [Cruce por fila])
+
+revisor_diario.py: analizar() = parsear + controlar + cruzar (cacheado por bytes del diario y del PDF)
+anotar_docx(origen, hallazgos) ──▶ .docx con un comentario de Word por párrafo con hallazgo
+```
+
+### Invariantes que conviene no romper
+
+- **`Parrafo.i` es el índice entre los párrafos no vacíos**, y es el que se reporta y el que
+  usa `anotar_docx` para ubicar el comentario (recorre igual: `p.text.strip()` no vacío).
+- **`Parrafo.i` no es la posición en la lista cuando se filtra.** `parsear` trabaja sin el índice
+  automático (`ps`), pero `d.parrafos` es la lista completa (`todos`), donde `d.parrafos[i].i == i`.
+  Cortar `ps[:fin]` con un `fin` que es un `Parrafo.i` fue el bug de los 42 presentes: siempre
+  filtrar por `p.i < fin`.
+- **Clave de una sanción**: `("D"|"R"|"C", "S/T"|"", número, "2026/27")` o `("LEY", "VIII", 121)`.
+  Remisiones, Apéndice e informe se comparan por esta clave (`_clave()`), nunca por texto.
+- **Expediente canónico**: `"D-70923/26"` (`expte()`), sin ceros a la izquierda en el número.
+- **`d.fecha_sesion()`** decide qué padrón aplica y con qué informe se empareja: moda de "Dada en
+  la Sala", si no la apertura, si no la portada.
+- **Gravedades**: ERROR = hay que corregir; REVISAR = casi siempre error, con excepciones
+  legítimas; AVISO = formato, o error de **otro** documento (el informe). El veredicto de la web
+  depende sólo de ERROR y REVISAR.
+
+---
+
+## 4. Decisiones y por qué
+
+Cada una salió de medir el corpus. Antes de cambiarlas, volver a medir.
+
+| Decisión | Por qué (evidencia) |
+|---|---|
+| La estructura se reconoce por la **forma del texto**, no por el estilo | 34 de 50 diarios tienen encabezados escritos sin estilo; uno no tiene ningún Título 1 |
+| Lo que decide si algo "sale en el índice" es el **nivel de esquema** (`w:outlineLvl` directo → estilo → estilos base), no el nombre del estilo | 15-06-2023: 82 de 83 expedientes del Boletín en "Normal" con nivel 3 a mano. El aviso `ESTILO` bajó de 1.406 a 146 al medirlo así |
+| El índice automático se **excluye** antes de buscar zonas | Repite "SANCIONES", "BOLETÍN…" y todos los puntos |
+| La lista de asistencia termina en el **primer párrafo que no es lista de personas** (≥60% cubierto por "APELLIDO, Nombres") | Leer hasta la apertura metía "ELA, Esclerosis Lateral Amiotrófica" del debate |
+| El padrón es **por mandato con fechas**, no una lista de 40 | Hubo reemplazos a mitad de período y una vacante (39 bancas, sep-2024 a may-2025). Un diario viejo se controla con el padrón de su día |
+| Una persona de la portada se identifica por **apellido + al menos un nombre**; si no, por similitud ≥ 0,85 (errata) | Tres Núñez en funciones a la vez; "RÍOS, Walter" por "Walter Roque"; "ZALEZAK" |
+| **Comisión Legislativa Permanente**: no se exigen las 40 bancas | Sesiona en receso con 7-10 miembros (29-01-2025, 07-01-2026) |
+| `EXPTE_NIVEL`: una alerta **por expediente** si el diario sigue la convención (mayoría en nivel 3 o con índice); **una sola** si no | Sin eso, un diario de 2023 da 800 alertas iguales |
+| Número repetido **distinto** dentro de la misma sanción (≤5 párrafos, antes del "PRIMERO:" y del "Dada") = error, no sanción nueva | 17-10-2024: leerlo como sanción nueva corría todo el Apéndice un lugar y generaba falsos `TEXTO_SANCION` |
+| Título del Boletín hasta **160** caracteres | Desde ago-2026 trae la sesión (≈95); con 80 no se detectaba |
+| El informe se empareja con el diario **por fecha**; si la fecha no coincide, no se cruza nada | Con el informe equivocado todo sería ruido |
+| **Fila nueva del informe = empieza con su expediente** y trae sanción; lo demás continúa la anterior | Filas partidas por página que empiezan con un autor, o con más expedientes y sin tema |
+| `INF_EXPTE_CRUZADO` es ERROR **sólo con prueba**: el expediente del punto pertenece a **otra** fila del informe. Si no, `INF_EXPTE_DISTINTO` (REVISAR) | "D-64186/24" frente a "D-67186/25": errata de un dígito, no remisión cruzada |
+| Mismo número de expediente y otro año → `INF_EXPTE_ANIO` | Casi siempre errata del informe o del diario |
+| La falta de "SOBRE TABLAS" en el informe sólo se marca si el informe usa la etiqueta en otras filas | Los informes de may-jun 2026 no la ponen nunca |
+| Naturaleza de la declaración = **conjunto** tomado del encabezado de la frase; alerta sólo si no comparten ninguna | "beneplácito y reconocimiento" frente a "reconocimiento" está bien |
+| Umbral de tema `INF_TEMA` = 45% de palabras del informe presentes en la sanción | En las sanciones correctas el mínimo medido es 82% |
+| Autores del informe: un segmento que se puede cortar en nombres del padrón está bien | Los saltos de línea se pierden ("MÉNDEZ ASÓN VAIDER"); "FIEGE / WUTZKE" es un apellido |
+
+---
+
+## 5. Cómo agregar un control
+
+1. **Medir primero.** Escribir el chequeo como script suelto sobre el corpus y mirar cuántos
+   dispara y en qué diarios. Si da cientos, casi seguro es la regla la que está mal.
+2. **Código.** En `controlar()` (o en una función `_controlar_x(d)` que devuelva hallazgos y se
+   sume con `H += …`, como `_controlar_expedientes_bae`). Para el informe, en `cruzar()`.
+   El mensaje nombra **qué** y **dónde**: "FONSECA, Francisco: en funciones el … y no figura…",
+   no "faltan 2". Si hay una corrección posible, el mensaje la trae (ver `remision()`).
+3. **Párrafo.** Pasar el `Parrafo.i` donde se corrige: con él se ubica el comentario de Word.
+4. **Catálogo.** Agregar el código a `CATALOGO` (en `estructura_diario.py` o `informe_sesion.py`):
+   la web lo muestra en la barra lateral y en el detalle.
+5. **Documentar.** Fila en la tabla de ESTRUCTURA_DIARIO.md §5 (o §6), con la cifra medida.
+6. **Calibrar y probar** (sección 6). Revisar a mano **todos** los ERROR nuevos en el documento.
+7. **Anotar** en CAMBIOS.md.
+
+Si el control depende de un dato nuevo del documento, agregarlo al modelo (`Diario`, `Sancion`…)
+con un campo con valor por defecto, para no romper a quien construye esos objetos.
+
+---
+
+## 6. Cómo verificar un cambio
+
+```
+set PYTHONIOENCODING=utf-8                                    (la consola de Windows no es UTF-8)
+python herramientas\probar.py                                 pruebas de humo: tiene que decir TODO OK
+
+python estructura_diario.py C:\Users\PC\Documents\LEGIS-AI\diarios --csv %TEMP%\nueva.csv
+python herramientas\comparar_corridas.py hallazgos_50_diarios.csv %TEMP%\nueva.csv
+
+python herramientas\calibrar_informes.py --csv %TEMP%\inf.csv
+python herramientas\comparar_corridas.py hallazgos_informes_sesion.csv %TEMP%\inf.csv
+```
+
+Cada hallazgo que **desaparece** es un falso positivo corregido o un control roto: hay que saber
+cuál. Si el cambio es bueno, reemplazar las corridas de referencia por las nuevas y actualizar las
+cifras de ESTRUCTURA_DIARIO.md.
+
+Referencia al 28-09-2026: 53 diarios, 812 hallazgos, 40 diarios con al menos un ERROR · 31 sesiones
+cruzadas, 2.672 sanciones informadas, 2.591 (97%) sin observaciones.
+
+### Trampas del entorno
+
+- **Consola de Windows**: sin `PYTHONIOENCODING=utf-8`, los acentos salen como `�` o el `print`
+  falla. Los archivos están bien; es la consola.
+- **Streamlit AppTest no simula `file_uploader`**: `probar.py` reemplaza
+  `DeltaGenerator.file_uploader` (no `st.file_uploader`: la web sube desde columnas).
+- **`st.cache_data`**: `analizar` se cachea por los bytes del diario y del PDF. Si se cambia el
+  código de los controles con la web abierta, recargar con "Clear cache" o reiniciar.
+- **La intranet** (`parlamentario.crm`) sólo resuelve dentro de la red de la Cámara. Fuera,
+  usar el PDF subido o el caché de `herramientas/informes/`.
+
+---
+
+## 7. Mantenimiento periódico
+
+| Cuándo | Qué hacer |
+|---|---|
+| Cambia la composición (renuncia, licencia larga, reemplazo, 10-dic de años impares) | Poner `hasta` al que sale y agregar la fila del que entra en `padron_diputados.json`. `proponer_padron.py` ayuda a detectarlo, pero **el padrón se edita a mano** |
+| Se confirma la fecha real de un reemplazo | Corregirla en el padrón (hoy están inferidas entre dos sesiones: ESTRUCTURA_DIARIO.md §10) |
+| Cambia el formato del diario (nuevo estilo, nuevo encabezado) | Correr la corrida completa sobre el diario nuevo y mirar `ZONA_*`, `ESTILO`, `EXPTE_NIVEL`, `PUNTO_SALTO`: son los primeros en delatar un cambio de formato |
+| Cambia el formato del informe de sesión | `python informe_sesion.py <N>` lista las filas leídas: comparar con el PDF |
+| Cada tanto | Sumar los diarios nuevos al corpus y regenerar las corridas de referencia |
+
+---
+
+## 8. Pendientes e ideas
+
+Ordenado por lo que más rinde.
+
+1. **Confirmar las fechas de los reemplazos** del padrón con las resoluciones de incorporación.
+2. **Resoluciones "PUNTOS IV AL VIII DEL PLAN DE LABOR"** (remitir al archivo): el informe las
+   registra y el diario casi nunca trae su "*Ver". Definir con Asuntos Parlamentarios si debe
+   llevarlo y dónde; hoy dan `INF_SIN_REMISION` y `SANCION_HUERFANA` en casi todas las sesiones.
+3. **Proponer las correcciones, no sólo marcarlas.** Los mensajes ya traen el `*Ver` correcto;
+   el paso siguiente es un .docx con las remisiones sugeridas como control de cambios de Word.
+4. **Destino de cada expediente del Boletín** ("-A la Comisión de …"): no se controla que exista.
+5. **Cruzar el Boletín del diario con el PDF del Boletín de Asuntos Entrados** y con el Plan de
+   Labor (hay muestras en la carpeta de arriba: `boletin de asuntos entrados 18 9 2025.pdf`,
+   `plan de labor 18 9 2025.pdf`). Mismo esquema que el informe: fuente externa, fila por fila.
+6. **Texto de leyes y sobre tablas en el debate (Z2)** contra su sanción (hoy sólo Z4).
+7. **Expedientes que el diario escribe distinto** (`PE-11199/25` en jul-2025 sigue saliendo
+   `INF_EXPTE_AUSENTE`): mirar cómo lo escribe ese diario.
+8. **Pruebas unitarias con fixtures chicos** (párrafos armados a mano) en vez de depender del
+   corpus: hoy `probar.py` necesita los diarios reales.
+9. **Integración con LEGIS-AI**: `padron_diputados.json` resuelve lo que `tools/extraer_padron.py`
+   y `app/legisladores.py` intentan inferir (quién es quién, con períodos reales). El parser de
+   zonas y la clave de sanción podrían reemplazar lógica duplicada en `loaders.py` /
+   `indexar_diarios.py`.
+10. Renombrar `hallazgos_50_diarios.csv` (hoy son 53) cuando no haya referencias al nombre viejo.
+
+---
+
+## 9. Errores reales encontrados
+
+La lista verificada contra los documentos está en ESTRUCTURA_DIARIO.md, §5 ("Errores reales
+encontrados"). Sirve de caso de prueba: un cambio que deje de detectar alguno de esos, rompió algo.

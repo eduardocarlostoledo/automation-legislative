@@ -1,0 +1,1116 @@
+
+22 – LEY-MISIONES CONECTADA
+
+Sr. Presidente (Macías).- Por Secretaría se dará lectura para su tratamiento en general.
+Sr. Secretario (Manitto).- Leyendo: “Dictamen de la Comisión de Legislación General, Justicia y Comunicaciones, en los proyectos de ley de los diputados Rovira, MC Sereno, MC Balán, MC Pianesi y MC Lacour, quienes junto a otros diputados proponen establecer el marco legal para la promoción, planificación e implementación del acceso a servicios de conectividad satelital en el territorio de la Provincia, a fin de garantizar el acceso a Internet en zonas sin cobertura adecuada o insuficiente, Expedientes D-70308/26, D-49673/18, D-54260/20, D-54834/20 y D-63472/23; suscripto por los diputados Bahr, Bárbaro, Centeno, Franco, Koch, Mangone, Martínez, Méndez Asón, Blanca Nuñez, Ríos, Rodríguez, Szychowski y Tartaglino”. 
+DICTAMEN DE COMISIÓN
+
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de LEGISLACIÓN GENERAL, JUSTICIA Y COMUNICACIONES, ha considerado los Expedientes D-70308/26, proyecto de ley presentado por los señores diputados Carlos Eduardo Rovira, Alejandro Fabian Arnhold, Aryhatne Nicold Bahr, Roberto Hugo Benítez, Rudi Samuel Bundziak, Sara Carolina Butvilofsky, Anazul Centeno, Paula Virginia Franco, Waldovino Enio Lemes, Sebastian Horacio Macias, Carlos Horacio Martínez, María del Carmen Méndez Asón, Blanca Raquel Nuñez, José Luis Pastori, Juan Manuel Rodríguez, María Heidy Schierse, Roque Soboczinski, Arabela Azul María Soler, Juan José Szychowski, Lilian Catalina Tartaglino y Alicia Beatriz Zalesak, proponiendo establecer el marco legal para el aprovechamiento integral de servicios de conectividad satelital provistos por empresas y operadores debidamente habilitados por los organismos nacionales competentes; D-49673/18, proyecto de ley presentado por los señores diputados Martín Aníbal Sereno(MC), Carlos Goring(MC), Pablo Isaac Lenguaza(MC) y Giuliana Perini(MC), proponiendo instituir el "Programa de Internet Libre y Gratuitos para Todos"; el D-54260/20, proyecto de ley presentado por las señoras diputadas Soledad Balán (MC), Anazul Centeno, Laura Grisel Duarte(MC) y Natalia Raquel Rodríguez(MC), proponiendo crear el Programa de Conectividad para Barrios Populares; D-54834/20, proyecto de ley presentado por el señor diputado Ariel Fernando Pianesi(MC), proponiendo crear el Programa "Misiones Conectada" y el D-63472/23, proyecto de ley presentado por el señor diputado Jorge Eduardo Lacour(MC), proponiendo implementar el Servicio de Conectividad Rural Comunitaria en la Provincia de Misiones y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+
+PROYECTO DE LEY
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+SANCIONA CON FUERZA DE
+LEY
+MISIONES CONECTADA
+
+CAPITULO I
+
+DISPOSICIONES GENERALES
+ARTÍCULO 1.- La presente ley tiene por objeto establecer el marco legal para la promoción, planificación e implementación del acceso a servicios de conectividad satelital en el territorio de la Provincia, mediante la articulación con empresas y operadores debidamente habilitados por los organismos nacionales competentes, con el objeto de garantizar el acceso a internet en zonas sin cobertura adecuada o insuficiente. 
+ARTÍCULO 2.- La interpretación y aplicación de la presente ley se rige por los siguientes principios:
+    1) inclusión digital: garantiza el acceso efectivo a servicios de conectividad para todas las personas; 
+    2) acceso equitativo a servicios esenciales: prioriza el acceso a la conectividad en función de su impacto en el ejercicio de derechos fundamentales vinculados a la salud, la educación, la seguridad y la administración pública;
+    3) neutralidad tecnológica: adopta soluciones tecnológicas sin discriminación arbitraria entre las tecnologías disponibles y asegura flexibilidad y adaptación a la evolución técnica;
+    4) continuidad del servicio: asegura la prestación regular, ininterrumpida y confiable de los servicios de conectividad, especialmente en servicios esenciales;
+    5) eficiencia en el uso de recursos públicos: asigna y utiliza los recursos conforme a criterios de racionalidad, economicidad y maximización del impacto social.
+
+ARTÍCULO 3.- La formulación e implementación de las políticas públicas derivadas de la presente ley son orientadas por las siguientes directrices:
+    1) equidad territorial: asigna prioritariamente recursos y acciones en zonas con menor cobertura o mayores dificultades de acceso, conforme a indicadores objetivos que define la reglamentación; 
+    2) sostenibilidad operativa: diseña e implementa soluciones que aseguran la continuidad técnica, económica y funcional de los servicios de conectividad en el tiempo;
+    3) articulación interjurisdiccional: coordina con organismos nacionales, provinciales y municipales a fin de optimizar recursos, evitar superposiciones y asegurar la coherencia en la implementación. 
+
+ARTÍCULO 4.- La presente ley tiene los siguientes objetivos: 
+1) promover la integración digital y territorial de la provincia mediante el acceso equitativo a servicios de conectividad;
+2) garantizar conectividad en zonas sin cobertura;
+3) fortalecer servicios esenciales mediante infraestructura digital;
+4) promover el desarrollo productivo, la inclusión tecnológica y social;
+5) optimizar la infraestructura provincial de conectividad;
+6) facilitar el acceso igualitario a oportunidades educativas, laborales y sociales.
+
+CAPITULO II
+
+DISPOSICIONES DE IMPLEMENTACIÓN
+ARTÍCULO 5.- La presente ley se aplica en los siguientes ámbitos: 
+    1) educación y cultura: fortalecer la conectividad en establecimientos educativos del interior provincial, zonas periurbanas y espacios culturales sin acceso estable a internet, para facilitar el desarrollo de aulas virtuales, bibliotecas digitales y redes culturales en línea;
+    2) salud y bienestar: afianzar la conectividad en centros de salud y hospitales ubicados en zonas rurales o de difícil acceso, para implementar servicios de telemedicina, capacitación del personal y acceso seguro a información clínica;
+3) producción y trabajo: reforzar la conectividad de cooperativas, emprendimientos y productores agroforestales para facilitar los procesos logísticos, el comercio electrónico y el acceso a mercados;
+4) seguridad, frontera y gestión de emergencias: ampliar la conectividad satelital en comisarías, puestos de control y destacamentos, en particular en zonas de frontera y vías fluviales, para la prevención e investigación de delitos complejos, la comunicación operativa, la videoprotección, la implementación de sensores y la interoperabilidad entre organismos; 
+5) clima y ambiente: integrar la conectividad con sistemas de detección temprana de incendios y de monitoreo de condiciones de riesgo ambiental, así como fortalecer el apoyo a brigadas forestales y áreas protegidas, para optimizar la alerta temprana, el despliegue de recursos y la coordinación operativa en territorio; 
+6) administración pública y servicios: proveer conectividad para desarrollo de trámites digitales y servicios en línea en localidades donde su ausencia limita la gestión gubernamental y el acceso a derechos.
+La autoridad de aplicación puede incorporar otros ámbitos o sectores mediante acto fundado, en función de las demandas sociales, los avances tecnológicos o las necesidades estratégicas del desarrollo provincial. 
+
+ARTICULO 6.- La autoridad de aplicación se encuentra facultada para celebrar convenios y acuerdos con personas humanas o jurídicas, públicas o privadas, en particular con empresas proveedoras de servicios de conectividad satelital habilitadas por la autoridad nacional competente, así como con organismos nacionales, provinciales y municipales, cooperativas, organizaciones comunitarias e instituciones educativas y sanitarias, a los fines de implementar las acciones previstas en la presente ley.
+
+ARTÍCULO 7.- En el marco de las facultades otorgadas en el artículo 6, la autoridad de aplicación debe:
+    1) promover la instalación de antenas y terminales de usuario en puntos estratégicos del territorio provincial, incluyendo establecimientos educativos, centros de salud, puestos de control fronterizo, áreas protegidas y otros espacios de interés público; 
+    2) diseñar, implementar y promover planes de conectividad subsidiada destinados a hogares, cooperativas, establecimientos educativos, instituciones de salud y dependencias públicas;
+    3) impulsar el desarrollo de proyectos comunitarios de acceso compartido a internet en espacios públicos;
+    4) adoptar otras modalidades de intervención que resulten adecuadas para garantizar el acceso equitativo, sostenible y estratégico a los servicios de conectividad satelital, conforme a los avances tecnológicos, las necesidades locales y los acuerdos que se celebren.
+Las facultades previstas en el presente artículo deben ejercerse conforme a los principios y objetivos establecidos en la presente ley y en coordinación con el marco regulatorio nacional vigente en materia de telecomunicaciones. 
+
+ARTÍCULO 8.- El Poder Ejecutivo puede establecer incentivos fiscales y administrativos, dentro de su competencia, destinados a promover inversiones en conectividad satelital en zonas prioritarias, debiendo:
+    1) definir alcance, plazo y condiciones;
+    2) garantizar transparencia y razonabilidad;
+    3) evitar distorsiones de competencia.
+
+CAPITULO III
+DISPOSICIONES FINALES
+
+ARTÍCULO 9.- La autoridad de aplicación debe planificar, coordinar y supervisar la instalación y el uso de la conectividad satelital en el territorio provincial, con el objeto de:
+        1) maximizar la cobertura y el alcance del servicio y priorizar las zonas con déficit de conectividad;
+        2) evitar superposiciones o redundancias ineficientes con otras infraestructuras o redes existentes y promover la complementariedad tecnológica;
+        3) garantizar la continuidad operativa de los servicios de conectividad en ámbitos  esenciales, en particular los vinculados con la seguridad pública, la salud y la gestión de emergencias;
+        4) optimizar la asignación de recursos públicos y privados, conforme criterios de eficiencia, sostenibilidad y equidad territorial.
+A tales fines, la autoridad de aplicación debe establecer criterios técnicos de planificación, priorización y evaluación, conforme a los principios establecidos en la presente ley.
+
+ARTÍCULO 10.- Las acciones previstas en la presente ley se financian mediante:
+    1) partidas específicas asignadas en el Presupuesto General de la Administración Publica Provincial;
+    2) fondos provenientes de programas nacionales vinculados a inclusión digital y conectividad;
+    3) recursos de cooperación internacional;
+    4) aportes del sector privado, incluyendo esquemas de participación público-privada.
+
+ARTÍCULO 11.- La autoridad de aplicación es el Ministerio de Hacienda, Finanzas, Obras y Servicios Públicos, la cual queda facultada para el dictado de la normativa necesaria y complementaria para la implementación de la presente ley. 
+
+ARTÍCULO 12.- Se autoriza al Poder Ejecutivo a efectuar adecuaciones, modificaciones y reestructuraciones en el presupuesto General de la Administración Pública Provincial a los fines del cumplimiento de lo establecido en la presente ley. 
+
+ARTÍCULO 13.- Comuníquese al Poder Ejecutivo.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.º 24-2026/27
+
+PROYECTO DE LEY
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+SANCIONA CON FUERZA DE
+LEY
+
+MISIONES CONECTADA
+
+ARTÍCULO 1.- Se establece el marco legal para el aprovechamiento integral de servicios de conectividad satelital provistos por empresas y operadores debidamente habilitados por los organismos nacionales competentes, promoviendo convenios y alianzas estratégicas que garanticen el acceso a internet de calidad en todos los planos de la actividad del misionero que lo requiera, priorizando zonas sin cobertura adecuada. 
+
+ARTÍCULO 2.- La presente ley se rige por los principios de inclusión digital, equidad territorial, uso productivo del internet, desarrollo social, innovación tecnológica y soberanía provincial en la gestión de servicios satelitales. 
+
+ARTÍCULO 3.- La presente ley tiene los siguientes objetivos: 
+1) reducir la brecha digital y territorial mediante el acceso equitativo a conectividad satelital en todo el territorio provincial; 
+2) garantizar conectividad en zonas rurales, de frontera, periurbanas o de difícil acceso donde la infraestructura terrestre resulte insuficiente; 
+3) fortalecer servicios esenciales vinculados a educación, salud, seguridad, gestión ambiental, protección civil, producción y administración pública; 
+4) promover el desarrollo productivo, tecnológico y social mediante herramientas digitales y acceso a internet de calidad; 
+5) impulsar la modernización e integración de la infraestructura provincial de conectividad; 
+6) favorecer la inclusión digital y el acceso igualitario a oportunidades educativas, laborales y de participación ciudadana. 
+
+ARTÍCULO 4.- La presente ley se aplicará en los siguientes ámbitos: 
+1) educación y cultura: Conectividad en escuelas del interior provincial y zonas periurbanas, así como espacios culturales sin acceso estable a internet, promoviendo aulas virtuales, bibliotecas digitales y redes culturales en línea; 
+2) salud y bienestar: Conectividad en centros de salud y hospitales alejados para telemedicina, capacitación y acceso seguro a información clínica; 
+3) producción y trabajo: Conectividad para cooperativas, emprendimientos y productores agroforestales facilitando logística, comercio electrónico y acceso a mercados; 
+4) seguridad, frontera y gestión de emergencias: Conectividad satelital en comisarías, puestos de control y destacamentos, especialmente en zonas de frontera y vías fluviales, para prevención e investigación de contrabando y narcotráfico, comunicación táctica, videoprotección, despliegue de sensores IoT, interoperabilidad y articulación interinstitucional; 
+5) clima y ambiente: Integración con sistemas de detección temprana de incendios, monitoreo de condiciones de riesgo (sequía, temperatura, vientos), y apoyo a brigadas forestales y áreas protegidas para alerta, despacho y coordinación en territorio;
+6) administración pública y servicios: Conectividad para habilitar trámites digitales y servicios en línea en localidades donde la falta de conectividad limita la gestión gubernamental y el acceso a derechos;
+7) nuevas áreas de intervención: La autoridad de aplicación podrá incorporar nuevos usos y sectores, conforme a demandas sociales, avances tecnológicos o necesidades estratégicas de desarrollo provincial. 
+
+ARTÍCULO 5.- La autoridad de aplicación será responsable de suscribir convenios con proveedores de internet satelital y con organismos públicos y privados pertinentes para, entre otros fines: 
+1) la instalación de antenas y terminales de usuario en puntos estratégicos del territorio provincial, (escuelas, centros de salud, puestos de frontera, parques y reservas); 
+2) el diseño y promoción de planes de conectividad subsidiados destinados a hogares, cooperativas, productores, escuelas, hospitales y dependencias pública; 
+3) el desarrollo de proyectos comunitarios de acceso compartido a internet en espacios públicos; 
+4) cualquier otra modalidad que contribuya a garantizar el acceso equitativo, sostenible y estratégico a servicios de conectividad satelital, en función de los avances tecnológicos, las necesidades locales y los acuerdos que se celebren. 
+
+ARTÍCULO 6.- La Provincia podrá establecer reducciones impositivas, facilidades administrativas y apoyo logístico a empresas proveedoras que prioricen la cobertura en Misiones y la capacitación local en instalación y mantenimiento de antenas.
+
+ARTÍCULO 7.- La autoridad de aplicación deberá garantizar que la instalación y uso de la conectividad satelital se planifique para maximizar su alcance, evitar redundancias con otras redes y garantizar continuidad operativa crítica para seguridad, salud y emergencias. 
+
+ARTÍCULO 8.- Se financiará con partidas del presupuesto provincial, cooperación internacional, programas nacionales de inclusión digital, y aportes privados. 
+
+ARTÍCULO 9.- Es autoridad de aplicación el Ministerio de Hacienda, Finanzas, Obras y Servicios Públicos.
+
+ARTÍCULO 10.- Se autoriza al Poder Ejecutivo a efectuar adecuaciones, modificaciones y reestructuraciones en el presupuesto General de la Administración Pública Provincial a los fines del cumplimiento de lo establecido en la presente Ley. 
+
+ARTÍCULO 11.- Comuníquese al Poder Ejecutivo.
+FUNDAMENTOS:
+
+La conectividad a internet de calidad es hoy un derecho habilitante que permite el ejercicio pleno de otros derechos como la educación, la salud, el trabajo, la participación ciudadana y el acceso a la información. En la Provincia de Misiones, su geografía de relieve accidentado, con áreas rurales y selva subtropical, dificulta la llegada de redes terrestres de fibra óptica o cableado tradicional, lo que genera una heterogeneidad territorial en el acceso que afecta especialmente a comunidades no urbanas, pueblos originarios y a productores rurales. 
+La tecnología satelital de órbita baja 1, representada por sistemas como Starlink, Kuiper, u otros, ofrece una solución inmediata y eficaz para superar las limitaciones de infraestructura terrestre. Estos sistemas utilizan constelaciones de satélites de baja latencia y alta velocidad que permiten brindar internet de calidad en cualquier punto geográfico, sin necesidad de tendidos físicos extensos. Esta tecnología representa numerosos beneficios para los más variados ámbitos de aplicación. En este sentido las antenas satelitales de nueva generación, permiten: 
+•	garantizar la conexión de escuelas rurales, posibilitar aulas virtuales, bibliotecas digitales y proyectos culturales en línea;
+•	habilitar la telemedicina y el acceso remoto a información sanitaria crítica;
+•	que a productores y emprendedores de zonas alejadas accedan al comercio electrónico y a mercados nacionales e internacionales;
+•	fortalecer la comunicación de fuerzas de seguridad, bomberos, brigadas forestales, entre otros;
+•	trámites en línea y mejorar la gestión en localidades sin redes terrestres;
+•	enfoque de seguridad y frontera: La geografía misionera, con extensa frontera internacional y corredores fluviales, exige capacidades de comunicación robustas para la prevención e investigación de delitos complejos, en particular contrabando y narcotráfico. La conectividad satelital de baja latencia permite enlazar puestos remotos, transmitir video en tiempo real, operar sensores y cámaras, y sostener comunicaciones seguras entre fuerzas, mejorando los tiempos de respuesta y la coordinación interjurisdiccional. 
+•	Gestión climática e incendios: La conectividad satelital habilita redes de sensores ambientales (temperatura, humo, humedad de combustibles) y nodos de alerta temprana, integrables con imágenes satelitales y sistemas de despacho de brigadas. Esto acorta la ventana de detección, mejora la movilización de recursos y reduce daños a personas, infraestructura y ecosistemas. 
+"La tecnología satelital de órbita baja" es un sistema moderno de satélites que, al estar más cerca de la Tierra, permite comunicaciones más rápidas y efectivas, con potencial para reducir la brecha digital y mejorar servicios esenciales en regiones sin, o, con escasa infraestructura terrestre. Además, fortalece la adaptación al clima al mantener operativas las comunicaciones críticas durante eventos extremos. 
+Entre los antecedentes de experiencias de uso de tecnología satelital, se podría nombrar las experiencias innovadoras en otros países y provincias, donde se ha demostrado que la conectividad satelital puede ser un catalizador de desarrollo. Por ejemplo, en Canadá y Alaska, Starlink ha conectado comunidades árticas sin otra alternativa, transformando radicalmente la vida en comunidades aisladas. Por ejemplo, en el pueblo de Chevak, los residentes disfrutan de una conexión de bajo costo mucho más rápida y confiable, y esto les permitía mantenerse al día con las noticias, realizar videollamadas con familiares, usar mapas para pesca y hasta solicitar repuestos por internet. En Brasil, antenas satelitales han permitido conectividad en comunidades remotas de la Amazonia y en zonas productivas del sur. Otro ejemplo es el de Chile, donde en 2021 se instalaron antenas satelitales en el caserío de Sotomó (Región de Los Lagos), una comunidad accesible solo por bote y de muy difícil acceso, el servicio posibilitó que los estudiantes y el docente puedan acceder a contenidos educativos en línea, videollamadas, museos virtuales y actividades escolares digitales. La iniciativa también contempló otra antena en Caleta Sierra, un puerto pesquero del norte de Chile, como parte de un estudio piloto para explorar el impacto de la conectividad satelital en comunidades aisladas 
+A nivel local, el gobierno de Misiones inicio la instalación de antenas Starlink en escuelas, hospitales y destacamentos, logrando amplia cobertura en comunidades previamente desconectadas. Este proyecto de ley busca escalar y sistematizar esos esfuerzos, dándoles un marco normativo que garantice su continuidad y expansión. 
+Por su parte, como antecedentes normativos nacionales, se encuentra la ley que se apoya en un conjunto de normas nacionales que le dan sustento legal y técnico: 
+•	Ley N.º 24.338 – Actividades Espaciales: crea la CONAE y establece el marco nacional para la utilización de capacidades satelitales con fines pacíficos y de desarrollo. 
+•	Ley N.º 27.078 – Argentina Digital: declara de interés público el desarrollo de las TIC, y los recursos asociados, y habilita a las provincias a celebrar convenios para garantizar conectividad. 
+•	Ley N.º 27.208 – Plan Satelital Geoestacionario Argentino 2015–2035: de desarrollo de la Industria Satelital. Declara de interés nacional el desarrollo del sector satelital, impulsa I+D y la operación de satélites geoestacionarios de telecomunicaciones, promoviendo la investigación, desarrollo y fabricación de satélites, así como la formación de profesionales en esta área, consolidando la soberanía satelital del país. 
+•	Resolución ENACOM 58/2025: aprueba el Reglamento General de Gestión y Servicios Satelitales, unificando requisitos para operadores geoestacionarios y no geoestacionarios. 
+•	Resolución ENACOM 955/2025: autoriza a Starlink Argentina S.R.L. a operar en el país bajo el régimen técnico vigente. 
+Estas normativas no sólo reconocen la viabilidad jurídica de la conectividad satelital, sino que la promueven como herramienta de desarrollo, dando a las provincias la posibilidad de ser protagonistas en su implementación. 
+Todo ello se traduce en un valor estratégico para Misiones, dado que ese marco normativo nacional se desarrollaría a la escala provincial, definiendo Marandú Comunicaciones S.E. como autoridad de aplicación técnica, lo que garantiza la integración de la conectividad satelital con la infraestructura provincial de fibra óptica y la gestión local de servicios. 
+El modelo propone la celebración de convenios, incentivos a empresas proveedoras, capacitación local y planificación territorial para evitar redundancias y maximizar el impacto. Se trata de una norma práctica, destinada a optimizar y expandir las condiciones actuales de conectividad en Misiones; con una visión de desarrollo sostenible, inclusión digital y soberanía tecnológica. La posibilidad de conectar cada escuela, puesto sanitario, destacamento policial, oficina pública, productor rural y comunidad originaria abre oportunidades inéditas para el bienestar y la productividad de la población misionera. 
+Por todo lo expuesto, y considerando el valor estratégico de fortalecer la infraestructura digital provincial, se solicita la aprobación del presente proyecto de ley.
+Acompañantes:   Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Benitez, Roberto Hugo y Dip. Bundziak, Rudi Samuel y Dip. Butvilofsky, Sara Carolina y Dip. Centeno, Anazul y Dip. Franco, Paula Virginia y Dip. Lemes, Waldovino Enio y Dip. Macias, Sebastian Horacio y Dip. Martinez, Carlos Horacio y Dip. Mendez Ason, Maria del Carmen y Dip. Nuñez, Blanca Raquel y Dip. Pastori, José Luis y Dip. Rodriguez, Juan Manuel y Dip. Schierse, María Heidy y Dip. Soboczinski, Roque y Dip. Soler, Arabela Azul Maria y Dip. Szychowski, Juan José y Dip. Tartaglino, Lilian Catalina y Dip. Zalesak, Alicia Beatriz.
+
+Sr. Presidente (Macías).- Tiene la palabra el diputado Arnhold. 
+Sr. Arnhold.- Señor presidente: quiero comenzar saludando y agradeciendo la presencia de las autoridades y representantes de las instituciones que nos acompañan hoy. Agradecerle a usted, como así también a la presidenta de la Comisión de Legislación General, Justicia y Comunicaciones, Anazul Centeno y al espacio que represento, por permitirme ser miembro informante y en forma muy especial a todos quienes han participado en la elaboración de los distintos proyectos que hoy se encuentran unificados en el presente, que fueron mencionados por Secretaría. 
+El proyecto de ley que estamos considerando denominado “Misiones Conectada” parte de una realidad concreta. La conectividad a Internet constituye hoy una infraestructura esencial para todo el desarrollo educativo, sanitario, productivo y social de cualquier comunidad.
+La conectividad hoy no es un lujo, es una gran necesidad, es una herramienta de desarrollo y de igualdad. En nuestra provincia, esta necesidad adquiere dimensión particular, todos sabemos que Misiones presenta una geografía extensa y diversa, con zonas rurales, colonias alejadas, comunidades alejadas también, áreas de frontera y sectores donde las características del territorio dificultan la instalación o ampliación de redes terrestres de fibra óptica y otras infraestructuras tradicionales como conocemos todos.
+Frente a esta realidad, la conectividad satelital constituye una alternativa tecnológica que permite complementar las redes existentes y brindar un servicio en aquellos lugares donde la cobertura es prácticamente inexistente, insuficiente o presenta dificultades para su ampliación. Ese es precisamente el objetivo de esta iniciativa, establecer un marco legal que permita promover, planificar y facilitar la implementación de soluciones de conectividad satelital en todo el territorio de nuestra provincia, priorizando zonas que presentan mayores déficits. Se trata entonces de sumar una herramienta más para que ningún lugar de Misiones quede desconectado.
+Esta propuesta contempla distintos ámbitos de aplicación, fundamentalmente en Educación permitirá fortalecer la conectividad de establecimientos ubicados en zonas rurales y alejadas como hacía mención al comienzo, facilitando el acceso a plataformas educativas, contenidos digitales y herramientas de capacitación. En salud podrá contribuir a mejorar las comunicaciones en centros sanitarios de difícil acceso, principalmente a los hospitales, los CAPS y posibilitar herramientas como la telemedicina y la capacitación a distancia. En el ámbito productivo, permitirá acompañar a nuestros productores, a las cooperativas y emprendimientos mediante el acceso a herramientas digitales, al comercio electrónico y al sistema de gestión y obviamente a nuevos mercados.
+En materia de seguridad y emergencias, la conectividad puede resultar especialmente relevante en zona de frontera, y vaya que tenemos frontera, destacamentos, puestos de control y sectores de difícil acceso, fortaleciendo las comunicaciones y la coordinación entre organismos. También podrá ser utilizada por el monitoreo ambiental y la prevención de incendios así como para mejorar la capacidad de respuesta de los distintos organismos que intervienen ante situaciones de emergencia. Finalmente, permitirá ampliar el acceso a servicios y trámites digitales acercando la administración pública a localidades donde actualmente las limitaciones de conectividad dificultan su utilización.
+Ahora bien, para que esta política pública sea eficiente, no alcanza con instalar solamente infraestructura, es necesario realizar una planificación que permita identificar las zonas con mayores necesidades, priorizar aquellos lugares donde no existan alternativas adecuadas y al mismo tiempo evitar inversiones redundantes o superposiciones con redes que ya están disponibles. La iniciativa busca precisamente eso, generar articulación y favorecer la complementariedad entre las distintas tecnologías de conectividad existentes.
+En este sentido, la Provincia de Misiones ya ha comenzado a implementar soluciones de conectividad satelital a través de Marandú, en establecimientos educativos, centros de salud y dependencias ubicadas en zonas donde existen, como decía, dificultades de acceso a redes convencionales, incorporando las tecnologías como Starlink. El presente proyecto procura dar continuidad, ordenar, ampliar esa experiencia dentro de un marco normativo, permitiendo que la política de conectividad pueda desarrollarse de manera planificada y sostenida.
+La autoridad de aplicación será el Ministerio de Hacienda, Finanzas, Obras y Servicios Públicos, que podrá celebrar a través de convenios y acuerdos necesarios con los organismos nacionales, provinciales y municipales, con cooperativas, instituciones comunitarias, organizaciones y empresas de proveedores de servicios de conectividad satelital debidamente habilitadas por la Autoridad Nacional competente. Este financiamiento, que ya se viene dando, podrá provenir de partidas específicas al presupuesto de programas nacionales vinculados a inclusión digital y conectividad, de los distintos recursos de cooperación internacional y de aportes –obviamente  del sector privado conforme a la normativa vigente. Se trata entonces de establecer las herramientas necesarias para que la provincia pueda avanzar allí donde todavía existen dificultades de acceso y al mismo tiempo acompañar el crecimiento de las redes y tecnologías que ya están disponibles hoy día.
+Señor presidente, la transformación digital es un proceso que ya está ocurriendo. El desafío del Estado es lograr que ese proceso alcance a todo nuestro territorio provincial y que las condiciones geográficas o de infraestructura no se conviertan en un límite para el desarrollo de las comunidades. Por eso, Misiones Conectada propone una política de alcance provincial orientada a reducir las brechas territoriales de conectividad y a incorporar soluciones tecnológicas allí donde resulten exclusivamente necesarias. Una política que busca que la distancia, la ruralidad o las características de nuestro territorio no sean un obstáculo para acceder a la educación, a la salud, al trabajo, a la producción o a los servicios del Estado.
+Como hacía mención, que llegaba a distintos lugares de la provincia en distintos aspectos, solicito la autorización para proyectar un video donde hace referencia –justamente  a los grandes alcances y beneficios que genera a la población más que nada alejada y en centros rurales.
+
+- Se proyecta video.
+Para finalizar, considero que esta iniciativa representa una herramienta concreta para acompañar el desarrollo de nuestra provincia y ampliar el acceso a servicios y oportunidades que hoy dependen en gran medida de contar con una conectividad adecuada.
+Por todo lo expuesto y considerando el valor estratégico de fortalecer la infraestructura digital provincial y por sobre todas las cosas, brindar oportunidades en condiciones igualitarias para todos los habitantes de nuestra provincia, solicito la aprobación del presente proyecto de ley mediante el acompañamiento de todo el Pleno. Muchas gracias.
+
+Sr. Presidente (Macías).- Tiene la palabra la diputada Stekler.
+Sra. Stekler.- Señor presidente: este proyecto de ley tiene por objeto crear un marco regulatorio para la promoción, planificación e implementación del acceso de servicio de conectividad satelital y tiene como misión promover la integración digital y territorial, garantizar conectividad en zonas sin cobertura, fortalecer servicios esenciales mediante infraestructura digital, promover el desarrollo productivo, la inclusión tecnológica y social, optimizar la infraestructura provincial de conectividad y facilitar el acceso igualitario a oportunidades educativas, laborales y sociales. Son objetivos nobles los que menciona este proyecto, sin embargo, la gran omisión en la que incurre es Marandú Comunicaciones.
+Marandú Comunicaciones es una Sociedad del Estado que fue creada por un decreto del Poder Ejecutivo Provincial en el año 2011 y sus objetivos son: prestar servicios de telecomunicaciones y conectividad con tecnologías actuales y futuras a todo el territorio de la provincia; desarrollar y administrar infraestructura tecnológica y redes de comunicaciones, investigar, innovar y desarrollar tecnologías vinculadas al sector y transferir tecnología y brindar asistencia al sector público y privado.
+Se aprecia que los objetivos de esta ley están comprendidos dentro de la actividad propia de Marandú Comunicaciones. Desde su creación en el 2011, esta empresa ha sido beneficiada con sucesivos aumentos de capital.
+En el 2021 se aprobó un aumento de capital del 177 por ciento, en el 2022 se volvió a aprobar un aumento que multiplicó por 5 su capital y en el 2024 se aprobó un incremento del 91,7 por ciento, lo que resulta que Marandú Comunicaciones tiene un capital social de 7.500 millones de pesos, todos integrados por el Estado Provincial.
+Pero además de esto, Marandú Comunicaciones recibió para este año transferencias presupuestarias de 8.816 millones de pesos. Eso equivaldría, si hiciéramos la cuenta de cuántas antenas Starlink podríamos comprar con toda esa plata que va a Marandú Comunicaciones, serían 35.700 antenas Starlink a precio de lista.
+La provincia tiene una empresa creada, capitalizada y financiada con la plata de los misioneros para intervenir en telecomunicaciones. Sin embargo, este proyecto organiza toda una política pública sin definir qué papel cumplirá esa empresa. Para el proyecto de ley, Marandú no existe.
+El proyecto habilita al Ministerio de Hacienda a contratar operadores privados, otorgar subsidios, promover incentivos y administrar recursos provenientes del presupuesto provincial, programas nacionales, cooperaciones internacionales y aportes privados.
+Sin embargo, no explica cómo se articulan esos nuevos recursos con una empresa estatal que ya fue creada y está financiada por el Estado provincial para intervenir en el mismo sector.
+El bloque de La Libertad Avanza no va a acompañar este proyecto de ley, pero no es porque votamos en contra de la conectividad de los misioneros. Votamos en contra de un proyecto que organiza una nueva política pública sin integrar, evaluar y ni siquiera mencionar a la empresa estatal que la propia provincia creó para prestar esos servicios.
+Antes de habilitar nuevos contratos, nuevos subsidios y nuevas reasignaciones presupuestarias, el Estado debe explicar qué papel cumplirá Marandú Comunicaciones y por qué la capacidad instalada que ya financiamos no resulta suficiente. Quizás Marandú Comunicaciones no está cumpliendo con los objetivos previstos y es por eso que necesitamos una nueva ley y por eso se propicia este proyecto.
+Para nosotros, para el bloque de los diputados de La Libertad Avanza, la duplicidad del gasto para los mismos fines, es un ejemplo de la ineficiencia del Estado y es por eso que no vamos a acompañar este proyecto de ley. Gracias.
+Sr. Presidente (Macías).- En consideración en general.
+Se va a votar.
+- Se vota y resulta afirmativa.
+- En particular, sin observaciones, se votan y aprueban los Capítulos I, II y III. 
+Sr. Presidente (Macías).- Queda aprobado el proyecto de ley.
+* Ver LEY XX - N.° 12, en Apéndice.
+23 - SENTIDO DE LA VOTACIÓN EN DICTÁMENES AL ARCHIVO Y A SUS ANTECEDENTES Y DE PROYECTOS DE COMUNICACIÓN Y DECLARACIÓN DEL PLAN DE LABOR
+
+Sr. Presidente (Macías).- Antes de pasar a votar de manera conjunta los dictámenes que remiten al Archivo y a sus Antecedentes, y aquellos que han sido emitidos sobre proyectos de comunicación y declaración que integran el plan de labor, si algún diputado desea aclarar el sentido de su voto respecto de algún expediente, este es el momento para expresarse.
+
+24 –RESOLUCIÓN-  VOTACIÓN CONJUNTA Y SIMULTÁNEA, EN GENERAL Y EN PARTICULAR DE LOS DEMÁS DICTÁMENES DEL PLAN DE LABOR DE LA SESIÓN
+
+Sr. Presidente (Macías).- Están en consideración en general y en particular los dictámenes antes referenciados del plan de labor.
+Se van a votar.
+- Se vota y resulta afirmativa.
+Sr. Presidente (Macías).- Aprobados.
+*Ver RESOLUCIÓN C.R./R. 23-2026/27, En Apéndice
+
+25 - REFERENCIA A DICTÁMENES
+
+Sr. Presidente (Macías).- Se invita a aquellos diputados que deseen expresarse respecto a los dictámenes antes referenciados, a que lo hagan en este momento.
+Sr. Presidente (Macías).-Tiene la palabra el diputado Amarilla.
+Sr. Amarilla.- Señor presidente: referente al proyecto que se ha presentado, que declara de Interés Provincial el Centro Numismático y Filatélico de Misiones; en el Recinto tenemos la presencia del señor José Manuel Alejandro Nazaruk, quien es ingeniero civil y presidente de la Comisión Directiva del Centro Numismático y Filatélico de Misiones, también del licenciado Francisco Castorino Santander, socio de CeNuFiM y del señor Mario Alejandro Jesús Chaparro, que es profesor y socio de CeNuFiM, a quienes agradezco que me hayan acercado ese proyecto y que lo podamos llevar adelante y que pueda tomar el interés provincial que se merece. 
+Así que pido a mis pares un fuerte aplauso para esta gente, que desde hace muchísimos años viene dedicándose a esta situación de coleccionar billetes, de coleccionar monedas y que verdaderamente me pareció muy importante que también lo podamos replicar en los colegios y acá en la provincia de Misiones, con un reconocimiento. Gracias.
+- Aplausos.
+26 - HOMENAJES
+
+Sr. Presidente (Macías).- Tiene la palabra la diputada Méndez Asón.
+Sra. Méndez Asón.- Señor presidente: hoy 13 de agosto, es el Día del Trabajador y Trabajadora del INTA. 
+En la Provincia de Misiones es extenso el trabajo que hacen en dos experimentales y 13 agencias. Así que va nuestro reconocimiento, nuestro profundo agradecimiento por su compromiso, por todo el aporte que hacen en las chacras misioneras, para poder seguir sosteniendo la defensa de la soberanía productiva a través de la ciencia, el abordaje territorial que hacen sus técnicos. 
+Me tocó hace algunos años ser parte de Cambio Rural, trabajar con ese programa en Aristóbulo. Así que a los que eran mis compañeros, a Germán, a Walter en Aristóbulo, a los ingenieros Ingaramo, Buscaglia de acá de Posadas y a todo el personal del INTA, que son orgullosamente estatales. A todos ellos feliz día.
+
+Sr. Presidente (Macías).- Tiene la palabra la diputada Butvilofsky.
+Sra. Butvilofsky.- Señor presidente: hoy 13 de agosto, quiero detenerme por un momento en una fecha que dejó una profunda marca en la historia. Hace exactamente 65 años en 1961, comenzaba a levantarse el Muro de Berlín, uno de los símbolos más dolorosos de la división del Siglo XX. Y no quiero recordar esta fecha solamente para hablar de un muro, quiero recordarla justamente para hablar de todo lo que somos capaces de construir cuando decidimos derribarlos. Porque los muros no empiezan con ladrillos, empiezan mucho antes; empiezan cuando dejamos de escucharnos, cuando el que piensa distinto deja de ser un adversario y pasa a ser un enemigo, cuando la intolerancia y la división ocupan el lugar de la política. Por eso esta fecha no pertenece solamente al pasado, es también una advertencia para el presente. 
+La política puede levantar muros, profundizar distancias y encerrarse detrás de sus propias certezas, pero también puede hacer algo mucho más grande, puede abrir nuevos caminos. Y hacerlo no significa borrar las diferencias o renunciar a nuestras convicciones, ni volver para atrás, significa tener un rumbo claro y la decisión de construir hacia adelante. Lo digo desde mis raíces alemanas, pero también desde una identidad profundamente misionera, porque Misiones sabe de fronteras y límites, pero sobre todo sabe de convivencia. 
+Aquí 28 grupos étnicos, con sus lenguas, sus culturas, sus tradiciones, su historia, construyeron este crisol extraordinario que hoy nos distingue. Misiones hizo de la diversidad una fortaleza y esa enseñanza también vale para la política, porque el futuro no se construye levantando muros, se construye caminando el territorio, escuchando a nuestros municipios, comprendiendo cada realidad y estando donde verdaderamente importa, junto a la gente.
+ Por eso hoy no homenajeamos un muro, recordamos aquel trágico 13 de agosto para comprender algo que la historia terminó demostrando, ninguna división debería convertirse en destino. Y allí también está nuestra responsabilidad, no tenemos que esperar décadas para advertir cuando las distancias empiezan a convertirse en muros, la política debe tener la grandeza de actuar antes, sostener convicciones, escuchar, avanzar y mirar hacia adelante, porque avanzar es tener un rumbo, caminar junto a nuestra gente y animarnos a construir lo que viene. Que aquel muro nos recuerde siempre que las divisiones pueden levantarse muy rápido, pero sus consecuencias pueden durar generaciones. Por eso, el verdadero coraje político está en no permitir que los muros se vuelvan inevitables. Muchas gracias.
+Sr. Presidente (Macías).- Tiene la palabra la diputada Centeno.
+Sra. Centeno.- Señor presidente: lo vimos en la tele y sabemos que estamos en vísperas de un nuevo aniversario del paso a la inmortalidad del general José de San Martín. Desde nuestro bloque creemos que esto amerita un pequeño homenaje. 
+Hace unos días escuchaba a una historiadora en un canal de streaming, que a mí me gusta mucho y retrataba ciertas escenas que por ahí no escuchamos en la historia clásica como la cuentan. Y hay una que me quedó y que hablaba que en el año 1816, mientras San Martín preparaba el Cruce de los Andes, se reunió con los caciques pehuenches en el Fuerte de San Carlos al sur de Mendoza, fue a dialogar, a hablar con ellos y a pedirles autorización para atravesar sus territorios con el ejército, por supuesto, iba rumbo a Chile. 
+Creo yo que esta es una historia, una anécdota que lo pinta como era. Un hombre dispuesto a escuchar, un hombre dispuesto a construir acuerdos, a comprender que la causa de la independencia debía ser una causa compartida. Un hombre que también se negó a utilizar el Ejército de los Andes en las luchas internas de los argentinos. Él creía claramente que las armas que se habían levantado, que habían sido levantadas para conquistar la libertad no podían utilizarse para enfrentar a compatriotas. 
+Pero más allá de lo mucho que podemos hablar de su extraordinaria labor militar, San Martín fue un hombre que supo ver que la independencia no se construía solamente con ejércitos, sino también con diálogo -como les decía recién- con acuerdos y con una mirada profundamente americana. 
+Entendió que la independencia no se mendiga, que la independencia se conquista con sacrificio, su coraje no se agotó en el campo de batalla. Tuvo también el coraje más difícil, creo yo, que fue el de apartarse del poder cuando vislumbró que su presencia podía dividir a quienes debían estar unidos. Ese gesto de humildad ante la patria es quizás su lección más grande. La verdadera grandeza no busca honores sino resultados para el pueblo. 
+Desde Misiones, una tierra que también supo y que sabe de gestas y de luchas por la tierra, por la libertad y por la identidad, honramos hoy la memoria del Libertador. 
+Que su ejemplo de coraje y convicción siga inspirando a quienes tenemos la responsabilidad de representar a nuestra gente y sobre todo en estos tiempos en los que estamos con un Gobierno Nacional que impulsa leyes entreguistas, de enajenación de lo nuestro, de nuestras tierras, de nuestros recursos naturales, de desprecio por lo nacional.
+Creo que cobra más importancia y vigencia que nunca la frase del general, su frase más conocida -creo yo- que dice: “Seamos libres y lo demás no importa nada”. Muchas gracias. 
+Sr. Presidente (Macías).- Tiene la palabra la diputada Soler. 
+Sra. Soler.- Señor presidente: buenas noches a todos. 
+En este breve momento, quiero hacer un homenaje a quienes integran el clúster mandioquero en la Provincia de Misiones. Para quienes no conocen, somos los únicos productores de fécula de mandioca en todo el país. 
+Hace años vienen atravesando crisis en sus costos de producción y hace casi dos años han hecho la propuesta -cuando yo estaba en el Ministerio del Agro- de pensar en la posibilidad de generar una reducción al IVA. Parecía muy avezado, parecía casi imposible, contra viento y marea, con un Gobierno que mucho habló de la reducción de impuestos y nada hizo hasta el momento, me refiero al Gobierno de La Libertad Avanza. Lo hemos logrado, hemos hecho un trabajo articulado con el Ministerio de Industria, con el diputado nacional Oscar Herrera Ahuad y hoy nos llena de orgullo poder decir que una industria misionera, que el producto que obtienen de nuestros productores primarios de mandioca puedan lograr una reducción en un impuesto tan importante y tan valioso como el IVA y poder así equipararse a la harina de trigo.
+Me gustaría que este tipo de gestión, más allá -por suerte- que tuve el tiempo de no solo dedicarme a hacer pedidos de informes al Ejecutivo Provincial para dar respuesta a los compañeros, sino que también pude tener el tiempo de hacer este tipo de gestiones. Así que invito al resto de compañeros legisladores que se presten un poquito de tiempo para hacer esto, sobre todo a quienes tienen el teléfono directo con el Gobierno Nacional y que sepan que este tipo de acciones pueden cambiar sustancialmente la vida de muchísimas familias misioneras, solo eso. Gracias. 
+Sr. Presidente (Macías).- No habiendo más temas que tratar, se levanta la sesión. Muchísimas gracias por venir.
+- Era la hora 21 y 30.
+
+
+
+
+
+ 
+27 - DECLARACIÓN- POR EL 105.º ANIVERSARIO DE LA LOCALIDAD DE BERNARDO DE IRIGOYEN.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de ASUNTOS CONSTITUCIONALES, DE LOS DERECHOS HUMANOS, MUNICIPALES Y JUICIO POLÍTICO, ha considerado el Expediente D-70458/26, proyecto de -DECLARACIÓN- presentado por los señores diputados Blanca Raquel Nuñez, Alejandro Fabián Arnhold y Waldovino Enio Lemes, expresando su beneplácito por el 105.° Aniversario de la localidad de Bernardo de Irigoyen, a celebrarse el 11 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el 105.° Aniversario de la localidad de Bernardo de Irigoyen, a celebrarse el 11 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Municipalidad de Bernardo de Irigoyen.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.° 52-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su Beneplácito por el 105° Aniversario de la fundación de la localidad de Bernardo de Irigoyen que se conmemora el día 11 de Julio del corriente.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, a la Municipalidad de Bernardo de Irigoyen.
+Dip. Nuñez, Blanca Raquel
+
+FUNDAMENTOS
+Sr. Presidente 
+Bernardo de Irigoyen antiguamente llamado Barracón, es la ciudad más oriental de la Argentina continental, constituye la única frontera seca con el vecino país de Brasil ya que solamente una Avenida la separa de las ciudades brasileñas de Dionisio Cerqueira en el estado de Santa Catarina y Barracao en el Estado de Paraná.
+También es uno de los puntos más altos de la provincia porque se emplaza sobre el Cerro Barracón a 835 m. sobre el nivel del mar.
+La historia de la localidad se remonta a 1868, cuando Don Pedro II emperador del Brasil envió a sus subordinados a través de esta frontera seca y creo picadas en plena selva rumbeando hacia la orilla del río Paraná.
+Hoy se encuentran en ese lugar 3 pujantes ciudades: Bernardo de Irigoyen, y las brasileñas Dionisio Cerqueira y Barracao.
+A esta región no solamente llegaron aventureros que a través del tiempo se hicieron colonos o comerciantes, quienes mancomunados con los nativos, en esfuerzo y sacrificio, fueron puntales de la prosperidad de la localidad. En la zona también se afincaron personas importantes en la docencia y en la seguridad que marcaron una época en lo que es Bernardo de Irigoyen hoy.
+La primera escuela en Bernardo de Irigoyen, tenía el número 49 hoy es la escuela de frontera 604, siendo la primera directora de ese establecimiento Concepción Zuviría de la Cava en el año 1909. Así mismo la primera maestra fue la correntina rosa López, que llego al lugar en 1911 con 15 años.
+En lo que respecta a seguridad, se nombra al Sargento de policía Eduardo Ramírez, defensor de la soberanía, un hombre de gran coraje que hacía recorridas por las interminables y estrechas picadas del Norte misionero, en defensa del territorio se tiroteada con partidas de contrabandistas y hacía respetar la soberanía ante fuerzas brasileñas en está caliente frontera.
+Por otra parte, en 1898 se habilitó un juzgado de paz registrado por decreto nacional en 1906. El mismo se hallaba funcionado para atención al público con el registro civil, hacia 1907 el sargento Bautista Genes a cargo de un destacamento policial cuidaba la seguridad de la población.
+Su población actual, cercana a los 30.000 habitantes, es gente de trabajo que día a día convive estrechamente con sus vecinos brasileños en la denominada “frontera seca”. 
+Una de sus celebraciones destacadas es, el Festival Internacional de Turismo "La Frontera", el cual se celebra anualmente en el Parque Turístico y Ambiental de la Integración, en el mes de agosto. Es un importante evento que une las culturas, gastronomía y shows de Argentina y Brasil, celebrando la peculiar frontera seca que comparte con las localidades brasileñas de Dionisio Cerqueira y Barracão.
+El próximo 11 de julio Bernardo de Irigoyen, cabecera del Departamento General Manuel Belgrano conmemorará su 105° Aniversario. Sus pobladores han sabido adaptarse y emprender nuevos desafíos y actividades económicas según las distintas situaciones coyunturales que atraviesan al ser una localidad de frontera, son gente pujante y honesta que enaltecen día a día los valores de sus pioneros.
+Por estas breves consideraciones, solicito el acompañamiento de mis pares para la aprobación del presente proyecto.
+Teléfono Municipalidad: +54 9 3741 63-2002
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Lemes, Waldovino Enio
+*Ver Declaración C.R./D.433-2026/27, en Apéndice
+
+28 -DECLARACIÓN- POR EL 211.ER ANIVERSARIO DEL CONGRESO DE LOS PUEBLOS LIBRES.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de ASUNTOS CONSTITUCIONALES, DE LOS DERECHOS HUMANOS, MUNICIPALES Y JUICIO POLÍTICO, ha considerado el Expediente D-70527/26, proyecto de  -DECLARACIÓN- presentado por los señores diputados María del Carmen Méndez Asón y Alejandro Fabián Arnhold, expresando su beneplácito por el 211.° Aniversario del Congreso de los Pueblos Libres, celebrado el 29 de junio de 1815 en Concepción del Uruguay - Entre Ríos y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el 211er Aniversario del Congreso de los Pueblos Libres, celebrado el 29 de junio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.° 53-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la conmemoración del 211° aniversario del Congreso de los Pueblos Libres, celebrado el 29 de junio de 1815 en Concepción del Uruguay, Entre Ríos. 
+SEGUNDO: Remitir copia al Poder Ejecutivo. 
+Dip. Mendez Ason, Maria del Carmen
+FUNDAMENTOS
+El presente proyecto tiene por finalidad expresar el beneplácito de esta Honorable Cámara de Representantes de la Provincia de Misiones con motivo de la conmemoración del 211° aniversario del Congreso de los Pueblos Libres, celebrado el 29 de junio de 1815 en la histórica Villa de Concepción del Uruguay, entonces conocida como Arroyo de la China. Esta fecha constituye uno de los acontecimientos más trascendentales del proceso emancipador de las Provincias Unidas del Río de la Plata y representa un verdadero hito en la construcción de los ideales de libertad, autonomía y organización federal que dieron forma a nuestra Nación.
+El Congreso de los Pueblos Libres fue convocado por el General José Gervasio Artigas, Protector de los Pueblos Libres, quien promovió un modelo político profundamente democrático para su tiempo, basado en la igualdad de las provincias, el respeto por las autonomías locales, la participación de los pueblos en las decisiones de gobierno y la defensa de la soberanía popular. Aquel encuentro reunió a representantes de la Banda Oriental, Entre Ríos, Corrientes, Córdoba, Santa Fe y Misiones, conformando la Liga de los Pueblos Libres, una alianza que sostenía con firmeza la necesidad de una organización federal frente a los proyectos centralistas que predominaban en la época.
+La participación de Misiones en este Congreso constituye un motivo de profundo orgullo para todos los misioneros. Nuestra provincia no fue una espectadora pasiva del proceso histórico, sino una protagonista comprometida con la construcción de un proyecto político basado en la justicia, la igualdad y la dignidad de los pueblos. La presencia misionera en aquella asamblea demuestra que, desde los albores de nuestra historia, esta tierra colorada abrazó los valores de la libertad, la autodeterminación y la defensa de sus derechos, dejando una huella imborrable en la conformación del federalismo argentino.
+El ideario artiguista representó mucho más que un programa político circunstancial. Constituyó una verdadera filosofía de gobierno orientada a garantizar la igualdad entre los habitantes, promover la distribución equitativa de los recursos, proteger a los sectores más vulnerables y fortalecer la participación de las comunidades en las decisiones públicas. Su legado trascendió las fronteras del tiempo y continúa inspirando los valores democráticos que sostienen nuestra organización institucional.
+Para Misiones, recordar esta fecha implica también rendir homenaje a quienes, con valentía y convicción, defendieron la identidad de nuestra provincia en uno de los momentos fundacionales de la historia regional. Significa reconocer a aquellos hombres que comprendieron que la libertad no podía existir sin justicia, que la unión solo era posible respetando las particularidades de cada pueblo y que el verdadero progreso debía construirse desde la solidaridad y el compromiso colectivo.
+La conmemoración del Congreso de los Pueblos Libres invita además a reflexionar sobre la vigencia del federalismo como principio esencial para el desarrollo equilibrado de nuestro país. En un territorio tan diverso como la Argentina, fortalecer el federalismo significa garantizar igualdad de oportunidades para todas las provincias, reconocer el valor de las identidades regionales y promover un crecimiento armónico que contemple las necesidades y potencialidades de cada comunidad. Estos ideales encuentran una profunda expresión en Misiones, provincia que históricamente ha defendido su identidad, su cultura, sus recursos naturales y el esfuerzo de su gente como pilares de un modelo de desarrollo propio.
+Por todo lo expuesto solicito a mis pares de la legislación que me acompañen en la presente declaración.
+  
+Fuente: https://www.electoralmisiones.gov.ar/29-de-junio-de-1815-aniversario-de-los-pueblos-libres/
+Acompañantes: Dip. Arnhold, Alejandro Fabian
+*Ver Declaración C.R./D.434-2026/27, en Apéndice
+
+29 -DECLARACIÓN- LA PARTICIPACIÓN DE EMPRESAS MISIONERAS EN LA FERIA ARTEFACTA.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de COMERCIO, INDUSTRIA, DERECHOS DE USUARIOS Y CONSUMIDORES Y TURISMO ha considerado el Expediente D-70501/26, proyecto de declaración presentado por los señores diputados Blanca Raquel Nuñez, Alejandro Fabián Arnhold y Waldovino Enio Lemes, declarando de Interés Provincial la participación de 14 empresas misioneras en ARTEFACTA 2026, la feria especializada en muebles, colchones y diseño, a realizarse en la Ciudad Autónoma de Buenos Aires, del 29 de junio al 1 de julio y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la participación de empresas misioneras en la Feria Artefacta, realizada en el Pabellón Amarillo de La Rural – Predio Ferial de Buenos Aires, los días 29, 30 de junio y 1 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo y al Ministerio de Industria de la Provincia.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.º 39 - 2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la participación de 14 empresas misioneras en ARTEFACTA 2026, la feria especializada en muebles, colchones y diseño desarrollada desde el lunes 29 de junio al miércoles 1° de julio del corriente, en el Pabellón Amarillo de La Rural de Buenos Aires.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial y al Ministerio de Industria de la provincia.
+Dip. Nuñez, Blanca Raquel
+FUNDAMENTOS
+Misiones tendrá una destacada participación en ARTEFACTA 2026, la feria especializada en muebles, colchones y diseño que se desarrollará desde este lunes 29 de junio al miércoles 1° de julio en el Pabellón Amarillo de La Rural de Buenos Aires. 
+La representación estará integrada por 14 empresas misioneras, que exhibirán sus productos y participarán en rondas de negocios orientadas a generar nuevas oportunidades comerciales.
+La iniciativa busca fortalecer la presencia de las firmas locales en mercados nacionales. Además, el Ministerio de Industria coordinará la agenda de encuentros entre compradores y vendedores para promover alianzas estratégicas y ampliar los canales de comercialización de productos con valor agregado.
+Durante las tres jornadas, las firmas de la provincia formarán parte de los espacios de exhibición y de las mesas de negocios preparadas para el intercambio técnico y comercial. La delegación estará integrada por Eco Nativo de Dos de Mayo; Olivera Mueblería de San Pedro; Maderas Misiones, Joint Argentina S.A. (Puntomad) de Posadas; Industria Luft de Puerto Rico; Fariwoods Leandro y DIMADERA SRL de Leandro N. Alem; Laharrague Chodorge y Taeda de Montecarlo; Grandes Bosques SRL de San Vicente; Renacer Aserradero y San José SRL de Eldorado; Coníferas SRL de Puerto Esperanza y Sillones Arcoíris de Oberá.
+La feria también incluirá un programa de charlas y conferencias técnicas sobre innovación, diseño sustentable y nuevas tendencias de consumo. En esta línea, la combinación de actividades presenciales y herramientas de vinculación digital buscará potenciar la proyección de las marcas misioneras en los mercados nacional y regional.
+Fortalecer la cadena de valor mediante la incorporación de diseño, complementada con herramientas como las rondas de negocios y la visibilización en plataformas comerciales de esta envergadura, constituye un eje central de las políticas públicas del Gobierno de Misiones orientadas al sostenimiento y la proyección competitiva del entramado empresarial local.
+Por estas breves consideraciones, solicito el acompañamiento de mis pares en la presente declaración de interés.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Lemes, Waldovino Enio
+*Ver Declaración C.R./D.435-2026/27, en Apéndice
+
+30 -DECLARACIÓN- LA XV EDICIÓN DE LA FIESTA Y FERIA REGIONAL DEL TURISMO RURAL.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de COMERCIO, INDUSTRIA, DERECHOS DE USUARIOS Y CONSUMIDORES Y TURISMO ha considerado el Expediente D-70543/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Aryhatne Nicold Bahr y Carlos Horacio Martínez, declarando de Interés Provincial la XV Edición la Fiesta del Turismo Rural, a realizarse en la localidad de Capioví, los días 18, 19, 25 y 26 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la XV Edición de la Fiesta y Feria Regional del Turismo Rural, que se realizará en la localidad de Capioví, los días 18, 19, 25 y 26 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Municipalidad de Capioví.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.º 40 - 2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la “XV Edición la Fiesta del Turismo Rural”, que se realizará los días18, 19, 25 y 26 de julio del corriente año en la localidad de Capioví.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial y a la Municipalidad de Capioví.
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS.
+En la localidad de Capioví los días 18, 19, 25 y 26 de julio del corriente año, se llevará adelante la “XV Edición la Fiesta del Turismo Rural”, con el objetivo de fomentar, promover y apuntalar el turismo rural en ámbitos naturales, complementado con la gastronomía regional, logrando que de a poco se consolide en el calendario de actividades de la provincia, principalmente porque Capioví cuenta con recursos destacados en estos rubros.
+El evento contará con expo animales de granja, paseo de artesanos, patio gastronómico, números artísticos, música y más. La fiesta presenta grandes atractivos en forma de concursos, por un lado el tradicional concurso del Reviro, donde expertos ponen en juego sus mejores estrategias para lograr convencer a los jurados y así llevarse el primer puesto, además se ofrecerá durante dos fines de semana consecutivos una variada programación destinada a vecinos y visitantes, con propuestas que combinan tradiciones rurales, espectáculos, gastronomía.
+Las raíces inmigrantes también se recuerdan con un concurso que puede adoptar varios nombres, pero que popularmente se conoce “Calzoncillo al revés”, una muestra de las dulces exquisiteces que las abuelas trajeron del viejo mundo.
+Con respecto a los antecedentes de la fiesta que fue instituida por LEY VI – Nº 131, la misma empezó por iniciativa de productores rurales y la Municipalidad en el año 2005, desarrollándose hasta el año 2009, donde hubo una interrupción hasta su reedición en el año 2017 hasta la fecha.
+Es necesario destacar que Capioví es una de las localidades pioneras en cuanto a la actividad del agroturismo, encuadrada dentro de las alternativas del turismo rural, que viene desarrollando desde hace 20 años como parte de una política de estado municipal y el esfuerzo de los emprendedores que comenzaron con dicha actividad y los que aún continúan.
+El municipio y su zona de influencia cuenta con emprendimientos vinculados al turismo en el medio rural: Agroturismo SOF, Agroturismo “NAVIDAD”, Agro- camping “JC”, Agro- camping “LA BAJADA VIEJA”, Camping “EL RECREO” y la Cooperativa de Trabajo y Turismo “LAS VERTIENTES” Ltda.
+Cabe mencionar que el público podrá disfrutar de la exhibición de animales de granja y de “El Mundo de los Peques”, un espacio especialmente diseñado para los niños con juegos y actividades recreativas.
+La propuesta artística también tendrá un lugar destacado. Durante el primer fin de semana se presentarán la Agrupación Folklórica Tradicional Siempre en Danza, Pablo y su Grupo, el Ballet de Danzas Paraguayas de Jardín América, la Banda Musical La Pipeta, Grupo Sumampa y Tche Gaitero.
+En tanto, para el segundo fin de semana está prevista la actuación del Ballet Immer Lustig de la Colectividad Alemana de 25 de Mayo, Nuevo Amanecer, Cervecería Show, Albicio Christ Esencias Alemanas y Leo y su Grupo, además del Paseo de Fierros Clásicos con vehículos antiguos, intercambio de semillas, charlas temáticas y un desfile de disfraces destinado a niños de entre 1 y 12 años.
+Por estas breves consideraciones sobre este evento y para el reconocimiento de los emprendedores regionales, solicito a mis pares la aprobación del presente Proyecto de Declaración.
+Acompañantes: Dip. Bahr, Aryhatne Nicold y Dip. Martinez, Carlos Horacio
+*Ver Declaración C.R./D.436-2026/27, en Apéndice
+
+31 -DECLARACIÓN- LA JORNADA: HISTORIA, TERRUÑO Y ANÁLISIS SENSORIAL DE LA YERBA MATE
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de DESARROLLO FORESTAL, AGROPECUARIO y de COOPERATIVAS, ha considerado el Expediente D-70482/26, proyecto de declaración presentado por los señores diputados Juan José Szychowski y Alejandro Fabián Arnhold, declarando de Interés Provincial la Jornada "Historia, Terruño y Análisis Sensorial de la Yerba Mate", realizada en la ciudad de Posadas, el 18 de junio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la jornada: Historia, Terruño y Análisis Sensorial de la Yerba Mate, que se realizó en la Universidad Gastón Dachary de la ciudad de Posadas, el 18 de junio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Universidad Gastón Dachary y a la Academia de la Yerba Mate.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.° 45-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la jornada “Historia, Terruño y Análisis Sensorial de la Yerba Mate”, que se realizara el día jueves 18 de junio, en la sede centro de la Universidad Gastón Dachary (UGD) de la ciudad de Posadas. 
+SEGUNDO: Remitir copia al Poder Ejecutivo, Academia de Yerba Mate y la Universidad Gastón Dachary (UGD).
+Dip. Szychowski, Juan Jose
+FUNDAMENTOS
+La Academia de la Yerba Mate, en conjunto con la Universidad Gastón Dachary (UGD), realizará una charla abierta titulada “Historia, Terruño y Análisis Sensorial de la Yerba Mate”, una propuesta orientada a profundizar el conocimiento sobre uno de los productos emblemáticos de la economía regional y fortalecer las competencias vinculadas a su valoración e identidad.
+La actividad tendrá lugar el jueves 18 de junio, a las 18:00, en la sede centro de la Universidad Gastón Dachary, en la ciudad de Posadas y contará con la modalidad híbrida, posibilitando la participación de manera presencial y mediante webinar a través de la plataforma Zoom.
+La actividad está dirigida a productores, profesionales del sector, estudiantes, emprendedores gastronómicos, comerciantes y consumidores interesados en profundizar sus conocimientos sobre la cultura matera y las nuevas tendencias vinculadas al análisis de calidad del producto.
+La exposición estará a cargo de Leonardo Paredes Urrutia, director de la Academia de la Yerba Mate, quien abordará la evolución histórica del cultivo, la influencia del terruño en las características del producto y las herramientas básicas del análisis sensorial que forman parte de las certificaciones profesionales impulsadas por la institución.
+La jornada propone un recorrido por los factores que explican la identidad de la yerba mate más allá de su proceso industrial.
+Entre los ejes temáticos se analizarán la historia de la producción yerbatera, el concepto de terruño y origen, las metodologías de evaluación sensorial y una experiencia práctica de cata, contenidos que hoy adquieren creciente relevancia en un mercado donde la diferenciación por calidad y origen comienza a consolidarse como un atributo de valor agregado.
+Desde una perspectiva económica, este tipo de capacitaciones acompañan un proceso de transformación de la cadena yerbatera, que busca complementar la producción primaria con mayores niveles de conocimiento técnico, construcción de marca y valorización del origen, aspectos considerados estratégicos para mejorar el posicionamiento de la yerba mate argentina en mercados nacionales e internacionales.
+Por todo lo expuesto solicito a mis pares el acompañamiento con su voto favorable al presente proyecto.
+Acompañantes: Dip. Arnhold, Alejandro Fabian
+*Ver Declaración C.R./D.437-2026/27, en Apéndice
+
+32 -DECLARACIÓN- EL 96.º ANIVERSARIO DE LA COOPERATIVA AGRÍCOLA MIXTA DE MONTECARLO LIMITADA.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de DESARROLLO FORESTAL, AGROPECUARIO y de COOPERATIVAS, ha considerado el Expediente D-70483/26, proyecto de declaración presentado por los señores diputados Roberto Hugo Benítez, Alejandro Fabián Arnhold, Rudi Samuel Bundziak y José Luis Pastori, expresando su beneplácito por el 96.° Aniversario de la Cooperativa Agrícola Mixta de Montecarlo Limitada, a celebrarse el 24 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el 96.° Aniversario de la Cooperativa Agrícola Mixta de Montecarlo Limitada, a celebrarse el 24 de julio de 2026.
+SEGUNDO: Su beneplácito por la distinción Medalla de Oro otorgada a la Yerba Mate Aguantadora Suave en la primera edición del Mundial de la Yerba Mate, realizado en la Ciudad Autónoma de Buenos Aires, del 5 al 7 de junio de 2026.
+TERCERO: Remitir copia al Poder Ejecutivo provincial y a la Cooperativa Agrícola Mixta de Montecarlo Limitada.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.° 46-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su Beneplácito por el 96.° Aniversario de la Cooperativa Agrícola Mixta de Montecarlo Limitada el día 24 de Julio del corriente año.
+SEGUNDO: De Interés Provincial a la distinción a la Yerba Mate Aguantadora Suave, producida por la Cooperativa Agrícola Mixta de Montecarlo Limitada con la medalla de oro en el Primer Mundial de la Yerba Mate, realizado del 5 al 7 de junio en la Ciudad de Buenos Aires.
+TERCERO: Remitir copia al Poder Ejecutivo provincial y a la Cooperativa Agrícola Mixta de Montecarlo Limitada.
+Dip. Benítez, Roberto Hugo
+FUNDAMENTOS
+El 26 de julio próximo se estará conmemorando el 96° Aniversario de la Cooperativa Agrícola Mixta de Montecarlo Limitada 
+La historia comienza en Montecarlo, colonia en ese entonces de habitantes inmigrantes en su mayoría alemanes, que habían venido en busca de tierras para el cultivo, a lo cual se dedicaron exhaustivamente. Los plantíos esencialmente eran el maíz, el tabaco, la mandioca y en 1926 se comenzó a cultivar yerba mate. La única vía de comunicación a principios del siglo era el río Paraná, y las barcazas eran el único medio para viajar a las ciudades y transportar los productos que producían y requerían los habitantes.
+Para facilitar la comercialización de las cosechas los agricultores decidieron hermanarse el 24 de Julio de 1930 bajo los principios cooperativos, entendiendo que esa era la única vía para poder progresar.
+Así fundaron la Cooperativa Agrícola Mixta de Montecarlo Limitada. Se priorizó con este fin construir y organizar un almacén de ramos generales y luego el secadero de yerba mate. Desde ese entonces, y gracias a los valores de nuestros antepasados esta institución practica con orgullo los principios de la Cooperación.
+Hoy la Cooperativa Agrícola Mixta de Montecarlo Limitada cuenta con aproximadamente 800 socios activos, en su gran mayoría pequeños productores. Sus actividades fundamentales son la producción, elaboración y comercialización de yerba mate y fécula de mandioca; aunque también posee supermercados y estaciones de servicios, y se dedica al acopio y comercialización de madera para las industrias de pasta celulósica. También es agente de ventas de una de las compañías de seguros más importante del país.
+Cabe destacar que la yerba mate Aguantadora Suave, producida por la Cooperativa Agrícola Mixta de Montecarlo Limitada, fue distinguida con la medalla de oro en el Primer Mundial de la Yerba Mate, realizado del 5 al 7 de junio en la Ciudad de Buenos Aires, con participación de productores y especialistas de distintos países.
+De acuerdo con el informe oficial del certamen, Aguantadora Suave obtuvo una puntuación general de 93,31 sobre 100. En la ficha técnica presentada por el productor se destacó que la yerba cuenta con 14 meses de estacionamiento natural. Durante la fase visual, los jueces observaron una molienda gruesa de color verde con notas amarillas, sin presencia de semillas ni elementos ajenos a lo esperado. En la fase olfativa se identificaron notas a vainilla, perfiles golosos equilibrados y una sutil presencia de durazno.
+En cuanto a la degustación, el jurado destacó la armonía entre sabores, con una entrada amarga acompañada por notas ácidas que aportan equilibrio en boca. Como conclusión general, el reporte definió a Aguantadora Suave como una yerba balanceada entre amargor, dulzor y acidez.
+El Primer Mundial de la Yerba Mate tuvo como sede principal el Museo del Mate de Buenos Aires y contó con actividades simultáneas en distintas subsedes distribuidas en América, Europa y Oceanía. La obtención de la medalla de oro posiciona a Aguantadora entre las mejores yerbas evaluadas del mundo y representa un nuevo reconocimiento para la tradición yerbatera de Montecarlo y de toda la provincia de Misiones.
+Por estas consideraciones solicitamos el acompañamiento de nuestros Pares.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bundziak, Rudi Samuel y Dip. Pastori, José Luis
+*Ver Declaración C.R./D.438-2026/27, en Apéndice
+
+33 -DECLARACIÓN- LA V FIESTA PROVINCIAL DEL PRODUCTOR DE AZÚCAR RUBIO ARTESANAL
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de DESARROLLO FORESTAL, AGROPECUARIO y de COOPERATIVAS, ha considerado el Expediente D-70511/26, proyecto de declaración presentado por los señores diputados Waldovino Enio Lemes, Alejandro Fabián Arnhold, Roberto Hugo Benítez, Blanca Raquel Nuñez y José Luis Pastori, declarando de Interés Provincial la V Fiesta Provincial del Azúcar Rubio Artesanal, a realizarse en la localidad de Mojón Grande, el 26 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la V Fiesta Provincial del Productor del Azúcar Rubio Artesanal, a realizarse en la Plaza San Martín de la localidad de Mojón Grande, el 2 de agosto 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Municipalidad de Mojón Grande.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.° 47-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Declárase de Interés Provincial la realización de la “V Fiesta Provincial del Azúcar Rubio Artesanal”, a llevarse a cabo el día 26 de julio de 2026 en el municipio de Mojón Grande.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al municipio de Mojon Grande.
+Dip. Lemes, Waldovino Enio
+FUNDAMENTOS
+El presente proyecto tiene como finalidad declarar de interés provincial la V Fiesta Provincial del Azúcar Rubio Artesanal, una de las celebraciones más representativas del municipio de Mojón Grande y de la zona sur de la provincia de Misiones, que se llevará a cabo el día domingo 26 de julio de 2026, poniendo en valor una producción artesanal que forma parte de la identidad, la historia y la cultura de nuestra comunidad.
+Cabe destacar que, mediante la Ley VIII – N.º 107, se estableció al mes de julio de cada año como el “Mes Provincial del Azúcar Rubio Artesanal”, con el objetivo de promover actividades educativas, culturales, turísticas y productivas que permitan visibilizar la importancia de esta elaboración tradicional. Asimismo, dicha normativa reconoce a Mojón Grande como sede permanente de esta celebración, en virtud de su trayectoria y del compromiso sostenido de sus productores con la preservación de esta práctica.
+La quinta edición de esta fiesta provincial reafirma el crecimiento de una celebración que año tras año convoca a productores, emprendedores, artesanos, familias y visitantes de distintos puntos de la provincia, generando un espacio de encuentro donde se destacan las costumbres, los sabores regionales, la música y las expresiones culturales propias de nuestra tierra misionera.
+Esta jornada representa una oportunidad para mostrar el trabajo de quienes mantienen viva la producción del azúcar rubio artesanal, transmitiendo saberes de generación en generación y fortaleciendo el arraigo de las comunidades rurales. La elaboración artesanal constituye no solo una actividad económica, sino también un patrimonio cultural que refleja el esfuerzo, la dedicación y la identidad de los productores locales
+La Fiesta Provincial del Azúcar Rubio Artesanal se ha consolidado como un evento de gran relevancia turística y productiva, impulsando el movimiento económico del municipio, promoviendo el consumo de productos regionales y generando un espacio de integración para toda la comunidad. La llegada de visitantes de distintos lugares permite difundir las tradiciones de Mojón Grande y fortalecer el turismo interno dentro de la provincia de Misiones.
+Asimismo, el reconocimiento alcanzado por esta producción artesanal demuestra el valor y la calidad del producto misionero, logrando trascender las fronteras locales e incorporándose a circuitos comerciales que ponen en evidencia la capacidad productiva de nuestros pequeños elaboradores.
+En este sentido, acompañar institucionalmente la realización de la V Fiesta Provincial del Azúcar Rubio Artesanal significa reconocer el esfuerzo de una comunidad que apuesta al desarrollo a través del trabajo, la producción, la cultura y el fortalecimiento de nuestras raíces.
+Por todo lo expuesto, y en el marco de lo establecido por la Ley VIII – N.º 107, resulta oportuno declarar de interés provincial esta nueva edición de la Fiesta Provincial del Azúcar Rubio Artesanal, reafirmando su importancia cultural, productiva, turística y social para toda la provincia de Misiones.
+Solicito a mis pares el acompañamiento al presente proyecto.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Benitez, Roberto Hugo y Dip. Nuñez, Blanca Raquel y Dip. Pastori, José Luis
+*Ver Declaración C.R./D.439-2026/27, en Apéndice
+
+34 -DECLARACIÓN- LA 11.a EDICIÓN DE LA FIESTA PROVINCIAL DE LOS ENVASADOS Y PRODUCTOS ARTESANALES REGIONALES.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de DESARROLLO FORESTAL, AGROPECUARIO y de COOPERATIVAS, ha considerado el Expediente D-70515/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Carlos Horacio Martínez y Juan José Szychowski, declarando de Interés Provincial la XI Fiesta Provincial del Envasado, a realizarse en el Parador 3 de Mayo - Garuhapé, los días 24, 25 y 26 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 11.a edición de la Fiesta Provincial de los Envasados y Productos Artesanales Regionales, a realizarse en el Parador 3 de Mayo de la localidad de Garuhapé, los días 24, 25 y 26 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo, Ministerio de Turismo, Secretaría de Estado de Cultura de la Provincia y a la Municipalidad de Garuhapé.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.° 48-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO -Declarar de interés provincial la realización de la XI Fiesta Provincial del Envasado, que tendrá lugar los días 24, 25 y 26 de julio de 2026, en el Parador 3 de Mayo del municipio de Garuhapé, sede permanente de la Fiesta Provincial de los Envasados y Productos Artesanales Regionales, instituida por la Ley IV – N.° 208, por su trascendencia cultural, productiva, turística y económica para la provincia.
+SEGUNDO -Remitir copia al Poder Ejecutivo Provincial, a la Municipalidad de Garuhapé y a los organizadores del evento. 
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS
+La XI Fiesta Provincial del Envasado, que se llevará a cabo los días 24, 25 y 26 de julio de 2026 en el Parador 3 de Mayo del municipio de Garuhapé, constituye una celebración que año tras año fortalece la identidad productiva, cultural y turística de la Provincia de Misiones, promoviendo el trabajo de productores, emprendedores, artesanos y elaboradores de alimentos regionales.
+La importancia de este acontecimiento fue reconocida por esta Honorable Cámara mediante la Ley IV - N.° 208, que instituyó al Parador 3 de Mayo del municipio de Garuhapé como sede permanente de la Fiesta Provincial de los Envasados y Productos Artesanales Regionales, a celebrarse durante el mes de julio de cada año. Dicha norma puso de manifiesto el valor que reviste esta festividad para el desarrollo de las economías regionales, el fortalecimiento de las actividades productivas y la preservación del patrimonio cultural misionero.
+En ese marco, la undécima edición de la fiesta reafirma los objetivos que motivaron su institucionalización, consolidándose como un espacio de promoción y difusión de los productos elaborados en la Provincia, especialmente aquellos que incorporan valor agregado mediante procesos de elaboración y envasado artesanal. Asimismo, brinda a pequeños productores y emprendedores una oportunidad para exhibir y comercializar sus productos, favoreciendo la generación de ingresos, el crecimiento de los emprendimientos locales y el fortalecimiento de las cadenas productivas.
+La realización de este evento también contribuye al desarrollo del turismo interno, convocando a visitantes de distintos puntos de la Provincia y de la región, quienes encuentran en esta celebración una propuesta que combina gastronomía, cultura, música, artesanías y tradiciones, generando un importante movimiento económico para Garuhapé y localidades cercanas.
+Resulta oportuno destacar que este tipo de iniciativas se encuentran en consonancia con las políticas públicas orientadas a impulsar el desarrollo local, promover el agregado de valor en origen, fomentar el emprendedurismo y preservar las expresiones culturales que distinguen a la Provincia de Misiones.
+Por todo lo expuesto, y considerando la trascendencia cultural, productiva, turística y social de la XI Fiesta Provincial del Envasado, corresponde que esta Honorable Cámara renueve su acompañamiento mediante la presente Declaración de Interés Provincial, reconociendo un evento que constituye un verdadero patrimonio de la comunidad de Garuhapé y de todos los misioneros.
+ 
+Acompañantes: Dip. Martinez, Carlos Horacio y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.440-2026/27, en Apéndice
+
+35 -DECLARACIÓN- DÍA INTERNACIONAL DEL COOPERATIVISMO
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de DESARROLLO FORESTAL, AGROPECUARIO y de COOPERATIVAS, ha considerado el Expediente D-70517/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Carlos Horacio Martínez y Juan José Szychowski, expresando su beneplácito por la realización del Acto Departamental conmemorativo que, en el marco del Año Internacional de las Cooperativas 2026 y bajo el lema "Cooperativas por un mundo en paz" del Día Internacional del Cooperativismo, se realizará en la ciudad de Puerto Rico, el 4 de julio y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el acto departamental en conmemoración al Día Internacional del Cooperativismo que, bajo el lema: Cooperativas por un mundo en paz, se realizó en el Salón Auditorio de la Cooperativa de Luz y Fuerza de la ciudad de Puerto Rico, el 4 de julio de 2026.
+SEGUNDO: Su reconocimiento a las cooperativas del departamento General San Martín por promover los valores y principios del cooperativismo y, fomentar la participación de las nuevas generaciones mediante el apoyo a las cooperativas escolares.
+TERCERO: Remitir copia al Poder Ejecutivo provincial, Municipalidad de Puerto Rico, Cooperativa Luz y Fuerza de Ldor. Gral. San Martín Ltda.; Cooperativa de Gas, Servicios Públicos y Vivienda Misiones Ltda de la ciudad de Puerto Rico y a la Cooperativa Agua Puras Puerto Rico Ltda.
+Sala de Comisión, Posadas, 8 de julio de 2026.
+Dictamen N.° 49-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO- El beneplácito por la realización del Acto Departamental conmemorativo del Día Internacional del Cooperativismo, a llevarse a cabo el día 4 de julio de 2026, a las 19:30 horas, en el Salón Auditorio de la Cooperativa de Luz y Fuerza de la ciudad de Puerto Rico, Departamento General San Martín, en el marco del Año Internacional de las Cooperativas 2026, bajo el lema "Cooperativas por un mundo en paz".
+
+SEGUNDO-Destacar la importancia de la actividad por promover los valores y principios del cooperativismo, fortalecer la economía social y solidaria, reconocer el trabajo de las cooperativas del Departamento General San Martín y fomentar la participación de las nuevas generaciones mediante el apoyo a las cooperativas escolares.
+
+TERCERO- Remitir copia al Poder Ejecutivo Provincial, a la Municipalidad de Puerto Rico y a los organizadores del evento. 
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS
+Señor Presidente:
+El cooperativismo constituye uno de los pilares del desarrollo económico y social de la Provincia de Misiones, promoviendo un modelo de gestión basado en la solidaridad, la ayuda mutua, la democracia, la participación y el compromiso con el desarrollo local.
+Cada primer sábado de julio se conmemora el Día Internacional del Cooperativismo, fecha establecida por la Alianza Cooperativa Internacional y reconocida por las Naciones Unidas, con el propósito de visibilizar el aporte de las cooperativas al crecimiento económico sostenible, la inclusión social y la construcción de comunidades más equitativas.
+La celebración adquiere una especial relevancia durante el Año Internacional de las Cooperativas 2026, impulsado por las Naciones Unidas, cuyo objetivo es destacar el papel estratégico de las cooperativas en el cumplimiento de los Objetivos de Desarrollo Sostenible y en la construcción de sociedades más pacíficas, resilientes e inclusivas.
+El acto departamental reunirá a cooperativas de diversos sectores productivos y de servicios del Departamento General San Martín, incluyendo además la entrega de aportes destinados a cooperativas escolares, fortaleciendo la educación cooperativa y promoviendo la participación de niños y jóvenes en los valores de la cooperación.
+Este tipo de encuentros favorece el intercambio de experiencias, el fortalecimiento institucional del movimiento cooperativo y el reconocimiento del importante aporte que realizan diariamente las cooperativas al desarrollo económico, social y comunitario de nuestra Provincia.
+Por todo lo expuesto, y considerando la trascendencia institucional, educativa y social del evento, se solicita a los señores diputados el acompañamiento del presente Proyecto de Declaración.
+ 
+Acompañantes: 	Dip. Martinez, Carlos Horacio y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.441-2026/27, en Apéndice
+
+36 -DECLARACIÓN- EL 5.º ENCUENTRO INTERNACIONAL DE AUTOS CLÁSICOS Y ANTIGUOS, REALIZADO EN LA LOCALIDAD DE CAPIOVÍ
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70103/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Aryhatne Nicold Bahr, Carlos Horacio Martínez y Juan José Szychowski, declarando de Interés Provincial el 5.° Encuentro de Autos Clásicos y Antiguos, a realizarse en la localidad de Capioví, los días 1 y 2 de agosto de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el 5.° Encuentro Internacional de Autos Clásicos y Antiguos, que se realizará en el Polideportivo Municipal de la localidad de Capioví, los días 31 de julio, 1 y 2 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Municipalidad de Capioví y al grupo Fierros Clásicos Capioví.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 78-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el 5° Encuentro de Autos Clásicos y Antiguos, a llevarse a cabo Complejo Municipal de la localidad de Capioví, los días 1 y 2 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, Municipalidad de Capioví y al grupo “Fierros Clásicos de Capioví”.
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS
+Los días 1 y 2 de agosto del corriente año se llevará adelante el “Encuentro de Autos Clásicos y Antiguos”, que tendrá lugar en las instalaciones del Complejo Municipal de la Localidad de Capioví. El evento es de relevancia cultural, turística y social para la provincia, ya que convoca a coleccionistas, restauradores, clubes de autos y familias de toda la región.
+El encuentro contará con la participación de más de 500 autos clásicos y antiguos en exhibición. Para la ocasión habrá números artísticos y musicales, exposición en los stands de productos y servicios de los comercios que acompañan la iniciativa y la visita de más de 5.000 personas provenientes de las provincias de Córdoba, Buenos Aires, Santa Fe, Santiago del Estero, Neuquén, Mendoza, Corrientes, Entre Ríos y de los países vecinos de Uruguay, Brasil y Paraguay. 
+Es necesario resaltar que este Encuentro de Autos Clásicos y Antiguos no solo consiste incentivar el desarrollo de una pasión, sino que forma parte del patrimonio cultural de nuestra sociedad, cada vehículo expuesto representa una época, un diseño y una tecnología que marcaron la historia del siglo XX. Preservar y exhibir estos autos es conservar la memoria colectiva y educar a las nuevas generaciones sobre la evolución de la industria automotriz, también fomentar las relaciones sociales tan necesarias como las reuniones y reencuentro de amigos, formar nuevas amistades que se unen a través de esta pasión por los fierros.
+Considerando que este tipo de eventos es un impulso al turismo y la economía local, debido a la cantidad de participantes y público que asiste generando así un importante movimiento en hotelería, gastronomía, estaciones de servicio y comercios locales es que solicito el acompañamiento de mis pares en el presente Proyecto de Declaración.
+Acompañantes: Dip. Bahr, Aryhatne Nicold y Dip. Martinez, Carlos Horacio y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.442-2026/27, en Apéndice
+
+37 -DECLARACIÓN- POR LAS IV JORNADAS DEL DEPARTAMENTO DE MATEMÁTICA.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA,INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70177/26,proyecto de declaración presentado por los señores diputados Alicia Beatriz Zalesak, Alejandro Fabián Arnhold, Rudi Samuel Bundziak, Arabela Azul María Soler y Juan José Szychowski, declarando de Interés Provincial la realización de las "IV Jornadas del Departamento de Matemática", a desarrollarse del 5 al 7 de agosto de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la IV Jornadas del Departamento de Matemática, que se realizará en la Facultad de Ciencias Exactas, Químicas y Naturales de la Universidad Nacional de Misiones, del 5 al 7 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Facultad de Ciencias Exactas, Químicas y Naturales de la Universidad Nacional de Misiones.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 79-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la realización de las “IV Jornadas del Departamento de Matemática”, organizadas por el Departamento de Matemática de la Facultad de Ciencias Exactas, Químicas y Naturales perteneciente a la Universidad Nacional de Misiones, a desarrollarse los días 5, 6 y 7 de agosto de 2026, en el Módulo de Farmacia y Bioquímica.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, al Departamento de Matemática de la Facultad de Ciencias Exactas, Químicas y Naturales perteneciente a la Universidad Nacional de Misiones.
+Dip. Zalesak, Alicia Beatriz
+FUNDAMENTOS
+El presente proyecto tiene por objeto declarar de Interés Provincial la realización de las “IV Jornadas del Departamento de Matemática”, organizadas por el Departamento de Matemática de la Facultad de Ciencias Exactas, Químicas y Naturales perteneciente a la Universidad Nacional de Misiones, a desarrollarse los días 5, 6 y 7 de agosto de 2026, en el Módulo de Farmacia y Bioquímica de dicha unidad académica. 
+Estas Jornadas constituyen un espacio académico, científico y extensionista de gran relevancia para la provincia de Misiones, orientado a promover el intercambio de conocimientos, experiencias y avances vinculados a la matemática, su enseñanza, sus aplicaciones tecnológicas y su articulación con otras disciplinas científicas. Desde el año 2012, el Departamento de Matemática impulsa este tipo de encuentros como ámbitos permanentes de reflexión, investigación y divulgación científica. 
+La propuesta se encuentra dirigida a docentes, investigadores, estudiantes de grado y posgrado, así como también a integrantes del sistema educativo regional y público interesado, promoviendo una participación amplia y federal. En particular, las Jornadas buscan fortalecer los vínculos entre la universidad y las instituciones educativas de nivel medio y superior, generando un espacio de articulación académica que favorezca la circulación de experiencias didácticas innovadoras y el desarrollo de propuestas pedagógicas en el área de la matemática. 
+Entre sus principales objetivos se destacan la creación de espacios de interacción y participación para acercar la matemática a la comunidad; la consolidación del Departamento de Matemática como referente académico regional; y la promoción de la divulgación científica mediante la transferencia de conocimientos y experiencias de docencia, investigación y extensión. 
+En un contexto global atravesado por la transformación digital, el desarrollo científico-tecnológico y la creciente demanda de pensamiento lógico y capacidades analíticas, la matemática adquiere un rol estratégico para el desarrollo humano, educativo y productivo. En este sentido, las Jornadas abordarán ejes temáticos vinculados a matemática aplicada, modelización matemática, inteligencia artificial, ciencia de datos, optimización, biomatemática, educación matemática, tecnologías digitales aplicadas a la enseñanza y recursos computacionales para el aprendizaje. 
+El evento prevé conferencias plenarias, talleres, cursos de formación, presentaciones orales y exposiciones de pósters científicos, generando instancias concretas de formación continua, intercambio académico y fortalecimiento profesional. Los trabajos aceptados serán publicados en un Libro de Resúmenes con ISBN, garantizando la difusión y accesibilidad de la producción científica regional. 
+Cabe destacar que la organización de estas Jornadas representa también una importante instancia formativa para estudiantes avanzados y jóvenes docentes que participan activamente en las tareas de planificación, coordinación y logística del evento, fortaleciendo competencias vinculadas con la gestión académica, la comunicación científica y el trabajo colaborativo. 
+La trayectoria institucional del evento constituye otro aspecto relevante. Las Jornadas cuentan con antecedentes formales desde el año 2012, habiéndose realizado previamente la I, II y III Jornada del Departamento de Matemática, consolidando una política académica sostenida de promoción de la investigación, la docencia y la extensión universitaria en el área matemática. 
+Resulta oportuno señalar que la educación científica y matemática constituye una herramienta fundamental para el desarrollo estratégico de la provincia, en tanto fortalece capacidades críticas, promueve la innovación y contribuye a la formación de recursos humanos altamente calificados. La generación de espacios académicos de estas características permite posicionar a Misiones como un polo regional de producción de conocimiento, articulación universitaria y desarrollo educativo.
+Cnsiderando la importancia académica, científica, educativa y social, valoramos el compromiso de la comunidad universitaria con la producción y democratización del conocimiento, estimamos pertinente declarar de Interés Provincial la realización de dicho evento.
+Por todo lo expuesto solicito a mis pares el acompañamiento en este proyecto.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bundziak, Rudi Samuel y Dip. Soler, Arabela Azul Maria y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.443-2026/27, en Apéndice
+
+38 -DECLARACIÓN- LA 4.a EDICIÓN DEL CAPI-JHOBY TRAIL RUNNING
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70204/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Waldovino Enio Lemes, María Heidy Schierse y Juan José Szychowski, declarando de Interés Provincial la 4.° Edición del "Capi-Jhoby TrailL Running", a realizarse en la localidad de Capioví, los días 18 y 19 de julio de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 4.a Edición del Capi-Jhoby Trail Running, que se realizará en la localidad de Capioví, los días 18 y 19 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Municipalidad de Capioví.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 80-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 4° Edición del “CAPI-JHOBY TRAIL RUNNING”, que se realizará en el Municipio de Capioví, los días 18 y 19 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial y a la Municipalidad de Capioví.
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTO
+Los días 18 y 19 de julio del corriente año se llevará adelante en el municipio de Capioví, la 4° Edición del “CAPI-JHOBY TRAIL, el evento se desarrolla en un entorno natural único, con senderos que atraviesan el monte misionero, saltos y picadas. Las distancias y el terreno ofrecen un desafío para los corredores, con obstáculos y desniveles, atrayendo a participantes de toda la región, de diferentes niveles y edades, fomentando la camaradería y el espíritu de aventura, los cuales se comprometen con la protección de la naturaleza y la comunidad local. Es educación ambiental en movimiento.
+La carrera de aventura presentará una distancia participativa KIDS/ menores, de (800m) y cinco distancias competitivas tales como 5 K, 10K, 15K, 21K y 32K. Las categorías se ajustarán a las edades oficiales de la Federación Internacional de Atletismo.
+En necesario resaltar que experimentar este tipo de actividad física en la naturaleza de Capioví es vivir una aventura emocionante y liberadora que fomenta la salud y el bienestar de los que comparten la pasión por el deporte.
+No es menor mencionar que Capioví se constituye como una de las localidades pioneras en cuanto a la actividad del agroturismo, dentro del marco del turismo rural, instaurado hace más de 20 años dentro de la perspectiva política del Estado Municipal y por LEY VI – Nº 131 se estableció como sede permanente de la Fiesta y Feria Regional del Turismo Rural.
+Considerando la importancia de la carrera, es fundamental reconocer que en el centro de provincia hay un pueblo que transformó su arroyo en escenario deportivo, su monte en aula, visibilizando que el desarrollo también pasa por los senderos de la tierra colorada, es por ello que solicito el acompañamiento de mis pares para la aprobación del presente Proyecto de Declaración.
+Acompañantes: Dip. Lemes, Waldovino Enio y Dip. Schierse, María Heidy y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.444-2026/27, en Apéndice
+
+39 -DECLARACIÓN- EL 33.er ANIVERSARIO DEL TALLER DE FOLKLORE DEL INSTITUTO JESÚS NIÑO DE POSADAS
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70255/26, proyecto de declaración presentado por el señor diputado José Luis Pastori, declarando de Interés Provincial el 33.° Aniversario del Taller de Folklore del Instituto Jesús Niño de la ciudad de Posadas, a celebrarse el 21 de agosto de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el 33.er Aniversario del Taller de Folklore que, bajo el lema: 33 años sembrando cultura, identidad y tradición, se realizará en el Instituto Jesús Niño de la ciudad de Posadas, el 21 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al Instituto Jesús Niño de la ciudad de Posadas.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 81-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: de Interés Provincial el 33° aniversario del Taller de Folklore del Instituto Jesús Niño de la ciudad de Posadas, a celebrarse el día 21 de agosto, bajo el lema “33 años sembrando cultura, identidad y tradición”.
+SEGUNDO: Remitir copia al Poder Ejecutivo y al Instituto Jesús Niño de la ciudad de Posadas.
+Dip. Pastori, José Luis
+FUNDAMENTOS
+El Taller de Folklore del Instituto Jesús Niño de la ciudad de Posadas representa, desde hace 33 años, un espacio fundamental para la promoción, preservación y transmisión de nuestras expresiones culturales tradicionales. A través de la danza, la música y las costumbres populares argentinas, generaciones de alumnos y docentes han encontrado en este taller un ámbito de formación artística y humana que fortalece el sentido de pertenencia, la identidad cultural y el respeto por nuestras raíces.
+A lo largo de su trayectoria, el Taller de Folklore ha trascendido el ámbito escolar, convirtiéndose en un verdadero espacio de encuentro comunitario, donde alumnos, ex alumnos, familias y docentes comparten valores, experiencias y tradiciones que enriquecen el patrimonio cultural de nuestra provincia.
+La celebración del “33° Aniversario del Taller de Folklore”, bajo el lema “33 años sembrando cultura, identidad y tradición”, constituye una oportunidad significativa para reconocer el compromiso y la dedicación de quienes hicieron posible la continuidad de este proyecto cultural y educativo durante más de tres décadas.
+La Peña Folklórica oficia como un espacio para promover el intercambio artístico entre instituciones, grupos de danzas y conjuntos musicales invitados, fortaleciendo vínculos comunitarios y fomentando la participación activa de las nuevas generaciones en la preservación de las tradiciones populares.
+La actividad es organizada por el Equipo Directivo del Instituto Jesús Niño, Profesores actuales del Taller de Folklore y Plantel Docente de la Institución. Destinatarios: Alumnos de la institución - Ex alumnos del “Taller de Folklore” Docentes que formaron parte del “Taller de Folklore” a lo largo de los años – Familias - Comunidad educativa - Grupos de danzas, invitados de otras instituciones y grupos musicales.
+El Taller es fundamental en la tarea de fortalecer la identidad cultural y el sentido de pertenencia a la patria a través de la música, la danza y las tradiciones locales. El mencionado encuentro transforma la escuela en un espacio comunitario vivo, donde conviven el aprendizaje formal y la cultura popular.
+Por todo lo expuesto, solicito el acompañamiento de mis pares para la aprobación del presente proyecto.
+*Ver Declaración C.R./D.445-2026/27, en Apéndice
+
+40 -DECLARACIÓN- EL 70.º ANIVERSARIO DEL CENTRO SOCIAL Y CULTURAL GERMANO ARGENTINO DE JARDÍN AMÉRICA
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70259/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Carlos Horacio Martínez y Juan José Szychowski, expresando su beneplácito por el 70.° Aniversario del "Centro Social y Cultural Germano Argentino" de la ciudad de Jardín América, a celebrarse el 12 de agosto de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el 70.° Aniversario del Centro Social y Cultural Germano Argentino de la ciudad de Jardín América, a celebrarse el 12 de agosto de 2026.
+SEGUNDO: De Interés Provincial las actividades y celebraciones que, organizadas en el marco del 70.° Aniversario del Centro Social y Cultural Germano Argentino, se realizarán en la ciudad de Jardín América el 9 de agosto de 2026.
+TERCERO: Remitir copia al Poder Ejecutivo provincial y al Centro Social y Cultural Germano Argentino de Jardín América.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 82-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el 70° aniversario del Centro Social y Cultural “Germano Argentino” de la ciudad de Jardín América, a conmemorarse el día 12 de agosto de 2026, destacando su invaluable trayectoria social, cultural, deportiva y comunitaria en la Provincia de Misiones.
+SEGUNDO: De Interés Provincial las actividades y celebraciones organizadas en el marco del 70° aniversario de dicha institución, en reconocimiento a su permanente aporte al fortalecimiento de la identidad cultural, la integración social y el desarrollo comunitario de la localidad de Jardín América y de toda la región.
+TERCERO: Remitir copia de la presente Declaración a las autoridades del Centro Social 	y Cultural Germano Argentino de Jardín América.
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS
+Señor Presidente:
+El presente proyecto tiene por objeto expresar el beneplácito de esta Honorable Cámara por el 70° aniversario del Centro Social y Cultural “Germano Argentino” de la ciudad de Jardín América, institución emblemática fundada el 12 de agosto de 1956 y reconocida históricamente por su aporte al desarrollo social, cultural y deportivo de la comunidad misionera.
+El Centro Social y Cultural “Germano Argentino”, conocido tradicionalmente como “Club Alemán”, nació con el propósito de fomentar las relaciones sociales, culturales y deportivas entre sus asociados, inicialmente descendientes de inmigrantes alemanes radicados en la región. Su fundación representó un espacio de encuentro y preservación de tradiciones culturales, constituyéndose con el paso del tiempo en una institución abierta e integradora para toda la comunidad.
+La primera Comisión Directiva estuvo integrada por destacados vecinos pioneros de Jardín América, quienes impulsaron el crecimiento institucional con un fuerte compromiso comunitario. Posteriormente, el 20 de mayo de 1957, el Gobierno de la Provincia de Misiones autorizó su inscripción en el Registro de Entidades Privadas bajo el N° 220, consolidándose finalmente como Asociación Civil con Personería Jurídica el 30 de septiembre de 1977.
+A lo largo de siete décadas, el Centro Social y Cultural “Germano Argentino” ha sabido adaptarse a los cambios sociales y culturales de la provincia, integrando a vecinos de distintas colectividades y transformándose en un verdadero espacio de convivencia, integración y participación comunitaria.
+Actualmente, la institución desarrolla múltiples actividades deportivas y culturales, entre ellas la práctica y enseñanza de patín, hockey y danzas típicas alemanas, brasileras y argentinas, promoviendo valores de inclusión, compañerismo y formación para niños, jóvenes y adultos.
+Asimismo, la entidad mantiene viva una intensa actividad social y comunitaria mediante encuentros tradicionales, festividades, espectáculos musicales y eventos solidarios, colaborando además con distintas instituciones locales mediante la cesión de sus instalaciones para actividades de interés comunitario.
+La actual Comisión Directiva continúa trabajando con compromiso y visión de futuro, impulsando nuevos proyectos destinados al crecimiento institucional y al beneficio de sus asociados y de toda la comunidad jardinense.
+Por todo lo expuesto, y en reconocimiento a la trascendencia histórica, cultural y social del Centro Social y Cultural “Germano Argentino” de Jardín América, solicito a mis pares el acompañamiento en la aprobación del presente proyecto de declaración.
+Acompañantes: Dip. Martinez, Carlos Horacio y Dip. Soboczinski, Roque
+*Ver Declaración C.R./D.446-2026/27, en Apéndice
+
+41 -DECLARACIÓN- LA 4.a PEÑA FOLKLÓRICA, QUE SE REALIZARÁ EN LA CIUDAD DE SAN JAVIER.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70364/26, proyecto de declaración presentado por los señores diputados Waldovino Enio Lemes, Alejandro Fabián Arnhold, Aryhatne Nicold Bahr, Carlos Horacio Martínez y Arabela Azul María Soler, declarando de Interés Provincial la 4.° Gran Peña Folklórica, a realizarse en la localidad de San Javier, el 22 agosto de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 4.a Peña Folklórica, que se realizará en el Polideportivo Municipal Mario Alberto Reyes, de la localidad de San Javier, el 22 agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Academia Chamalambo de la localidad de San Javier y a la Academia Superior de Danzas Pasión Fronteriza de la localidad de San Javier.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 83-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 4ta Gran Peña Folklórica a realizarse en la localidad de San Javier el 22 agosto de 2026. 
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, y a la Academia Chamalambo y Pasión Fronteriza. 
+Dip. Lemes, Waldovino Enio
+FUNDAMENTOS
+En el mes de agosto del corriente año se llevará a cabo en la ciudad de San Javier la 4ta, Gran Peña Folklórica, un evento cultural que reunirá a las distintas sedes de las academias Chamalambo y Pasión Fronteriza provenientes de diversos municipios de la provincia, además de contar con la participación de destacados artistas y grupos folklóricos misioneros.
+Esta propuesta se ha consolidado como un espacio de encuentro, intercambio y fortalecimiento de nuestras tradiciones, promoviendo la participación de niños, jóvenes y adultos que encuentran en la danza y la música folklórica una herramienta de expresión artística, integración social y preservación de la identidad cultural argentina.
+En su edición anterior, realizada en el Polideportivo Municipal “Mario Alberto Reyes” de San Javier, el evento se transformó en un verdadero escenario de celebración de la cultura popular, convocando a una importante cantidad de vecinos y visitantes de distintas localidades. La peña contó con la participación de más de 200 bailarines pertenecientes a las academias organizadoras, quienes ofrecieron un espectáculo de gran nivel artístico y emotivo.
+Entre los momentos más destacados se encontraron las presentaciones de malambo, los impactantes cuadros de bombos, las danzas tradicionales argentinas y las coreografías grupales que reflejaron el trabajo, la dedicación y el talento de los profesores y alumnos. Asimismo, la participación de artistas invitados enriqueció la jornada, brindando un marco festivo que permitió poner en valor las expresiones culturales que forman parte del patrimonio inmaterial de nuestra provincia y del país.
+La realización de esta cuarta edición reafirma el compromiso de las academias Chamalambo y Pasión Fronteriza con la promoción y difusión del folklore argentino, fortaleciendo los lazos comunitarios y generando espacios que permiten transmitir nuestras costumbres y tradiciones a las nuevas generaciones. Por lo expuesto es que solicito el acompañamiento de mis pares en el presente Proyecto de Declaración.
+Contacto: Andrea (Profe) 3754454431
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Martinez, Carlos Horacio y Dip. Soler, Arabela Azul Maria
+*Ver Declaración C.R./D.447-2026/27, en Apéndice
+
+42 -DECLARACIÓN- LA 4.a FECHA DEL CAMPEONATO MISIONERO DE RALLY: EN LA CIUDAD DE LEANDRO N. ALEM
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70400/26, proyecto de declaración presentado por los señores diputados María Heidy Schierse, Alejandro Fabián Arnhold, Aryhatne Nicold Bahr, Waldovino Enio Lemes, Blanca Raquel Nuñez y Juan José Szychowski, declarando de Interés Provincial, Turístico, Deportivo y Social el "Rally Provincial de Misiones 2026", a realizarse en la ciudad de Leandro N. Alem, del 31 de julio al 2 de agosto y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la 4.a fecha del Campeonato Misionero de Rally: Rumbo al Centenario, que se realizará en la ciudad de Leandro N. Alem, los días 31 de julio y 1 y 2 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Asociación Misionera de Pilotos y Navegantes de Rally.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 84-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial, Turístico, Deportivo y Social la realización del “Rally Provincial de Misiones 2026”, a desarrollarse del 31 de julio al 2 de agosto del corriente año, en la ciudad de Leandro N. Alem
+SEGUNDO: Remitir copia al Poder Ejecutivo y a los organizadores.
+Dip. Schierse, María Heidy
+FUNDAMENTOS
+El presente proyecto tiene por finalidad declarar de Interés Provincial, Turístico, Deportivo y Social la realización del “Rally Provincial de Misiones 2026”, que se llevará a cabo del 31 de julio al 2 de agosto de 2026 en la ciudad de Leandro N. Alem.
+El Rally Provincial constituye una de las competencias automovilísticas más convocantes de la provincia, reuniendo a pilotos, equipos técnicos, organizadores y aficionados provenientes de distintos municipios misioneros y de provincias vecinas. Su desarrollo promueve la práctica deportiva, el espíritu de superación, la disciplina y el trabajo en equipo, valores fundamentales para la formación integral de las personas.
+La realización de este evento genera además un significativo movimiento turístico y económico, impulsando la actividad hotelera, gastronómica, comercial y de servicios de la ciudad anfitriona. La llegada de visitantes durante las jornadas de competencia contribuye al crecimiento de las economías locales y a la difusión de los atractivos turísticos de la región.
+Asimismo, el Rally Provincial representa una oportunidad para posicionar a Leandro N. Alem como sede de importantes acontecimientos deportivos, fortaleciendo su imagen institucional y consolidando su capacidad organizativa para la realización de eventos de gran magnitud.
+Desde una perspectiva social, la competencia convoca a familias, vecinos y visitantes en un ambiente de participación comunitaria, favoreciendo la integración y el sentido de pertenencia, al tiempo que promueve el deporte como herramienta de encuentro y desarrollo humano.
+Por todo lo expuesto, solicito a mis pares el acompañamiento del presente Proyecto de Declaración.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Lemes, Waldovino Enio y Dip. Nuñez, Blanca Raquel y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.448-2026/27, en Apéndice
+
+43 -DECLARACIÓN- ENCUENTRO INTERNACIONAL DE AUTOS CLÁSICOS. ANTIGUOS Y HOT RODS CLASSIC CLUB WEEKEND, EN LA CIUDAD DE LEANDRO N. ALEM
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70398/26, proyecto de declaración presentado por los señores diputados María Heidy Schierse, Alejandro Fabián Arnhold, Aryhatne Nicold Bahr, Waldovino Enio Lemes, Blanca Raquel Nuñez y Juan José Szychowski, declarando de Interés Provincial el Encuentro de Autos Antiguos 2026, a realizarse en la ciudad de Leandro N. Alem, los días 8 y 9 de agosto y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el Encuentro Internacional de Autos Clásicos. Antiguos y Hot Rods Classic Club Weekend, que se realizará en el Complejo Polideportivo Municipal Dr. Ricardo Balbín, de la ciudad de Leandro N. Alem, los días 7, 8 y 9 de agosto de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al Grupo Organizador Classics Club de la ciudad de Leandro N. Alem.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 85-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial, al “Encuentro de Autos Antiguos 2026”, a llevarse a cabo el 8 y 9 de agosto del corriente año, en la ciudad de Leandro N. Alem, por su contribución a la preservación del patrimonio automovilístico, la promoción del turismo y el fortalecimiento de los espacios de encuentro e integración comunitaria.
+SEGUNDO: Remitir copia al Poder Ejecutivo y a los organizadores.
+Dip. Schierse, María Heidy
+FUNDAMENTOS
+El presente proyecto tiene por finalidad declarar de Interés Provincial, Turístico, Cultural y Social la realización del “Encuentro de Autos Antiguos 2026”, que tendrá lugar los días 8 y 9 de agosto de 2026 en la ciudad de Leandro N. Alem.
+Este evento reúne a coleccionistas, restauradores, aficionados y público en general en torno a la exhibición de vehículos históricos que forman parte del patrimonio automovilístico y cultural de nuestro país. A través de estas exposiciones se promueve la valoración y conservación de piezas que representan distintas etapas del desarrollo tecnológico, industrial y social de la Argentina.
+La actividad constituye además un atractivo turístico de relevancia, convocando visitantes provenientes de distintos puntos de la provincia y de la región, generando un importante movimiento económico para los sectores hotelero, gastronómico, comercial y de servicios de la ciudad anfitriona.
+Asimismo, el encuentro fomenta el intercambio de conocimientos y experiencias entre expositores y asistentes, fortaleciendo los vínculos sociales y promoviendo espacios de recreación y participación familiar. Estas iniciativas contribuyen al enriquecimiento cultural de la comunidad y al fortalecimiento de la identidad local.
+La realización de eventos de estas características permite además posicionar a Leandro N. Alem como un destino capaz de albergar actividades de interés provincial y regional, impulsando el desarrollo turístico y cultural de la localidad.
+Por todo lo expuesto, solicito a mis pares el acompañamiento del presente Proyecto de Declaración.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Lemes, Waldovino Enio y Dip. Nuñez, Blanca Raquel y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.449-2026/27, en Apéndice
+
+44 -DECLARACIÓN- EL ENCUENTRO FEDERAL DE ALTAS CAPACIDADES.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70440/26, proyecto de declaración presentado por los señores diputados Paula Virginia Franco, Aryhatne Nicold Bahr, Roberto Hugo Benítez, Anazul Centeno y Waldovino Enio Lemes, declarando de Interés Provincial la Jornada "Altas Capacidades", realizado en la ciudad de Posadas, el 30 junio de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el Encuentro Federal de Altas Capacidades que, bajo el lema Altas Capacidades: Talento, Pasión y Desarrollo Integral, se realizó en el Salón de Las Dos Constituciones de esta Cámara, el 30 junio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo, Secretaría de Estado de Cultura de la Provincia y al Instituto Horacio Quiroga de la ciudad de Posadas.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 86-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Declarar de interés provincial a la “Jornada sobre Altas Capacidades” Fundación CEINESM que se llevará a cabo el próximo 30 de junio del corriente año, en el horario de 8:00 a 11:00 horas, en el Salón De Las 2 Constituciones, en el marco de las actividades conmemorativas por el Día Nacional de las Altas Capacidades, una actividad dentro del Programa Cultura Holística, impulsado desde esta Subsecretaría de Cultura de Misiones a cargo de Gabriela Amira Rojas y el Instituto Horacio Quiroga.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, a la Subsecretaría de Cultura a cargo de Gabriela Amira Rojas y al Instituto Horacio Quiroga de la ciudad de Posadas.
+Dip. Franco, Paula Virginia
+FUNDAMENTOS
+El presente proyecto de declaración tiene por objeto poner de relieve la trascendencia institucional y pedagógica de la "Jornada sobre Altas Capacidades", una iniciativa que se erige como un espacio innovador de concientización, acompañamiento y formación destinado de forma directa a la comunidad educativa de la provincia de Misiones.
+Este encuentro surge a partir de la propuesta presentada por el Instituto Horacio Quiroga, reconocido como la primera escuela holística de la provincia, y se encuadra dentro de las líneas de acción del Programa Cultura Holística. Dicho programa tiene como propósito fundamental promover el bienestar integral de la comunidad mediante actividades orientadas al desarrollo humano, la conciencia, el equilibrio y la convivencia armónica, consolidando una trayectoria que tuvo su hito inicial con la realización del Primer Coloquio Holístico de la Provincia el 30 de octubre de 2024.
+La relevancia de esta jornada se potencia al enmarcarse en la conmemoración del 25 de junio, instituido en la República Argentina como el "Día Nacional de las Altas Capacidades". Nuestra provincia, a la vanguardia de la agenda educativa inclusiva, ha consolidado este compromiso mediante la sanción de la Ley VI – Nº 343, la cual establece dicha fecha como el "Día Provincial de las Altas Capacidades" e incorpora la temática de manera efectiva al calendario escolar para el desarrollo de actividades obligatorias de visibilización y capacitación.
+El abordaje de las Altas Capacidades en el ámbito escolar resulta urgente y estratégico. El propósito central de esta fecha, y de la jornada que aquí se promueve, es desmitificar sesgos cognitivos e ideas erróneas instaladas en el imaginario social, tales como la falsa premisa de que estos estudiantes no requieren de asistencia técnico-pedagógica o acompañamiento emocional por parte de la institución. Por el contrario, se busca concientizar sobre la importancia crítica de la detección temprana y exigir el pleno cumplimiento de las políticas públicas orientadas a garantizar una educación verdaderamente inclusiva, flexible y adaptada a las singularidades de cada estudiante.
+El evento contará con un cuerpo de disertantes integrado por profesionales de la educación con una vasta preparación, compromiso y experiencia en la materia. Asimismo, el encuentro se enriquecerá de manera sustancial a través de la participación de los propios alumnos, quienes brindarán testimonios en primera persona sobre sus vivencias y trayectorias escolares, aportando una mirada empírica e indispensable para la comprensión del fenómeno.
+Atendiendo a que esta jornada representa un aporte significativo al fortalecimiento del paradigma de educación inclusiva que impulsa la provincia de Misiones, y entendiendo la necesidad de visibilizar las necesidades cognitivas y afectivas de los jóvenes.
+Por las razones expuestas, solicito a mis pares el acompañamiento en la aprobación del presente proyecto de declaración de interés.
+Acompañantes: Dip. Bahr, Aryhatne Nicold y Dip. Benitez, Roberto Hugo y Dip. Centeno, Anazul y Dip. Lemes, Waldovino Enio
+*Ver Declaración C.R./D.450-2026/27, en Apéndice
+
+45 -DECLARACIÓN- EL TORNEO PROVINCIAL DE TAEKWONDO WT, REALIZADO EN LA LOCALIDAD DE CAPIOVÍ.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70491/26, proyecto de declaración presentado por los señores diputados Alejandro Fabián Arnhold, Rudi Samuel Bundziak, Paula Virginia Franco y Juan José Szychowski, declarando de Interés Provincial, Deportivo, Social y Comunitario el "Torneo Provincial de Taekwondo WT", a realizarse en la localidad de Capioví, el 12 de julio de 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el Torneo Provincial de Taekwondo WT, que se realizará en el Polideportivo Municipal de la localidad de Capioví, el 12 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Municipalidad de Capioví y a la Federación Misionera de Taekwondo WT.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 87-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial, Deportivo, Social y Comunitario la realización del "Torneo Provincial de Taekwondo WT", organizado por la Federación Misionera de Taekwondo WT, a llevarse a cabo el día 12 de julio de 2026 en las instalaciones del Polideportivo Municipal de Capioví, provincia de Misiones.
+SEGUNDO: Remitir copia de la presente Declaración al Ejecutivo Provincial, a la Federación Misionera de Taekwondo WT, a las autoridades del Municipio de Capiovy y a los organizadores del evento.
+Dip. Arnhold, Alejandro Fabian
+FUNDAMENTOS
+Señor Presidente:
+El presente proyecto tiene por objeto declarar de Interés Provincial el Torneo Provincial de Taekwondo WT, organizado por la Federación Misionera de Taekwondo WT, entidad rectora de la disciplina en la Provincia, que se desarrollará el próximo 12 de julio de 2026 en el Polideportivo Municipal de Capioví.
+Este importante encuentro deportivo convocará aproximadamente a 200 competidores provenientes de distintos municipios de Misiones y contará además con la participación de delegaciones invitadas de las Provincias de Corrientes, Chaco y Formosa, consolidándose como un espacio de integración regional, intercambio deportivo y fortalecimiento de los vínculos entre instituciones.
+La competencia comprenderá las modalidades de Kyorugui (combate) y Poomsae (formas), permitiendo la participación de niños, adolescentes, jóvenes y adultos en diversas categorías, promoviendo la práctica deportiva desde edades tempranas y fomentando la participación inclusiva.
+El taekwondo, como disciplina olímpica, constituye una herramienta de formación integral que promueve valores esenciales como la disciplina, el respeto, la perseverancia, la responsabilidad, la solidaridad y el autocontrol, contribuyendo al desarrollo físico, emocional y social de quienes lo practican.
+Asimismo, la realización de este torneo representa un significativo aporte para la comunidad anfitriona, generando movimiento turístico, gastronómico y comercial, favoreciendo la economía local mediante la llegada de deportistas, entrenadores, familias y público en general.
+Resulta oportuno destacar el permanente trabajo que desarrolla la Federación Misionera de Taekwondo WT en la promoción del deporte, la formación de atletas y la organización de competencias oficiales que fortalecen el crecimiento de esta disciplina en toda la Provincia.
+No esta demás decir que la presente Declaración de Interés Provincial constituye un valioso reconocimiento al esfuerzo conjunto de deportistas, familias, instructores, entrenadores e instituciones deportivas que trabajan por el desarrollo y la difusión del Taekwondo en toda la Provincia.
+Por todo lo expuesto, y considerando la trascendencia deportiva, educativa, social y económica del evento, solicito a mis pares el acompañamiento para la aprobación del presente proyecto de declaración.
+Acompañantes: Dip. Bundziak, Rudi Samuel y Dip. Franco, Paula Virginia y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.451-2026/27, en Apéndice
+
+46 -DECLARACIÓN- LAS ACTIVIDADES QUE REALIZA EL OBSERVATORIO ASTRONÓMICO DE LAS MISIONES
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70125/26, proyecto de declaración presentado por los señores diputados Blanca Raquel Nuñez, Alejandro Fabián Arnhold y Waldovino Enio Lemes, declarando de Interés Provincial las actividades que realiza el Observatorio Astronómico de las Misiones durante el 2026 y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial las actividades educativas que realiza el Observatorio Astronómico de las Misiones a las escuelas de la Provincia durante el año 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Sociedad del Conocimiento SAPEM y al Observatorio Astronómico de las Misiones.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 88-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De interés provincial las actividades que realiza el Observatorio Astronómico de las Misiones (OAM) para las escuelas de grado primario, secundario y superior, las cuales se llevarán a cabo durante todo el año 2026.-
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial, al Observatorio Astronómico de las Misiones (OAM) y al Parque del Conocimiento.
+Dip. Nuñez, Blanca Raquel
+FUNDAMENTOS
+El Observatorio Astronómico de las Misiones (OAM) ubicado en el Parque del Conocimiento, invita a escuelas públicas y privadas de nivel primario, secundario y superior a participar de esta experiencia educativa centrada en la astronomía. Durante la visita, estudiantes y docentes pueden recorrer el espacio y acceder a la cúpula que alberga el telescopio CDK de 24 pulgadas (600 mm de diámetro), un equipo de última generación que permite realizar observaciones y capturas del cielo profundo.
+Las actividades buscan acercar contenidos científicos de manera accesible, promoviendo no sólo el conocimiento astronómico sino también una mirada reflexiva sobre el planeta y el universo. Cada uno de los encuentros tiene una duración aproximada de 90 minutos y buscan facilitar el acceso a conceptos astronómicos mediante una metodología didáctica, e incluye una instancia de charla y recorrido guiado. Las visitas están sujetas a la disponibilidad del calendario del Observatorio. Para coordinar, las instituciones deberán enviar los siguientes datos: nombre de la institución, docente responsable, teléfono de contacto, curso o año y cantidad de estudiantes, al mail observatorio.escuela@gmail.com.
+Se destaca estas actividades brindadas por el Gobierno Provincial, con el objetivo de promover e inspirar a los jóvenes a profundizar, no solo en la astronomía sino en cualquiera de sus ramas, con el fin de preparar a los futuros científicos de esta Provincia.
+Por estas breves consideraciones, solicito el acompañamiento de mis pares en el siguiente proyecto.-
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Lemes, Waldovino Enio
+*Ver Declaración C.R./D.452-2026/27, en Apéndice
+
+47 -DECLARACIÓN-  LA 4.a EDICIÓN DE SAMBA MAGIA
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70283/26, proyecto de declaración presentado por los señores diputados Alicia Beatriz Zalesak, Alejandro Fabián Arnhold, Roberto Hugo Benitez, Rudi Samuel Bundziak, José Luis Pastori y Juan José Szychowski, declarando de Interés Provincial la 4.° Edición de "Samba Magia 2026", a realizarse en la ciudad de Posadas, el 6 de junio y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la 4.a Edición de Samba Magia, que se realizó en el Salón Ñandutí Eventos & Convenciones de la ciudad de Garupá, el 6 de junio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al Instituto Superior de Formación en Danza, Idioma y Cultura Brasileña Bora Brasil.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 89-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De interés provincial la realización de la cuarta edición del evento “Samba Magia 2026”, a llevarse a cabo el día 6 de junio de 2026 en el salón Ñandutí Eventos & Convenciones de la ciudad de Posadas, organizado por el Instituto Superior de Formación en Danza, Idioma y Cultura Brasileña BORA BRASIL.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial y al Instituto Superior de Formación en Danza, Idioma y Cultura Brasileña BORA BRASIL.
+Dip. Zalesak, Alicia Beatriz
+FUNDAMENTOS
+El presente proyecto tiene como objetivo declarar de interés provincial la cuarta edición del evento “Samba Magia 2026”, que se desarrollará el próximo 6 de junio de 2026 en la ciudad de Posadas.
+Esta propuesta, organizada por el Instituto Superior de Formación en Danza, Idioma y Cultura Brasileña BORA BRASIL, bajo la dirección de la Lic. Mariana Elizabeth Verón, se ha consolidado a lo largo de sus sucesivas ediciones como uno de los encuentros más importantes de la región dedicados a la difusión de la cultura del samba y del carnaval brasileño, constituyéndose en un espacio de formación, intercambio y enriquecimiento cultural entre Argentina y Brasil.
+La provincia de Misiones posee una identidad profundamente vinculada a la integración regional. Su ubicación estratégica y su permanente relación histórica, social y cultural con el Brasil favorecen el desarrollo de iniciativas que fortalecen los lazos de hermandad entre ambos pueblos. En este contexto, “Samba Magia” representa una verdadera plataforma de intercambio cultural que trasciende el espectáculo artístico para transformarse en una experiencia educativa y de integración comunitaria.
+El evento contempla una jornada integral con capacitaciones, workshops de “Samba no Pé”, espectáculos en vivo y una gran roda de samba, convocando a bailarines, músicos, docentes, estudiantes y referentes culturales de distintos puntos del país y del extranjero. Asimismo, contará con la participación de reconocidas figuras del ambiente artístico y carnavalero brasileño, lo que otorga al encuentro una destacada jerarquía cultural y formativa.
+Resulta especialmente valioso el aporte que esta iniciativa realiza a la capacitación de artistas locales, brindando oportunidades de aprendizaje directo con referentes internacionales y promoviendo la profesionalización de las disciplinas vinculadas a la danza, la música y las expresiones populares latinoamericanas. De esta manera, se fortalece la escena cultural misionera y se generan nuevas oportunidades para el desarrollo artístico de jóvenes y adultos.
+Asimismo, la realización de este tipo de acontecimientos contribuye al crecimiento del turismo cultural en la provincia, dinamizando la actividad económica local mediante la llegada de participantes y visitantes provenientes de distintos puntos del país y de países vecinos. El impacto positivo alcanza a los sectores gastronómicos, hoteleros, comerciales y de servicios, consolidando a Posadas como una ciudad sede de eventos de relevancia regional.
+Debe destacarse también el rol que cumple el Instituto Superior de Formación en Danza, Idioma y Cultura Brasileña BORA BRASIL en la promoción de valores como la inclusión, la diversidad cultural, el respeto por las identidades de los pueblos y la construcción de puentes de integración a través del arte. Estas acciones se encuentran plenamente alineadas con los principios de cooperación regional, desarrollo humano y fortalecimiento cultural que promueve la Provincia de Misiones.
+Por todo lo expuesto, considerando la relevancia cultural, educativa, artística, turística y social del evento, y el significativo aporte que realiza al fortalecimiento de la integración regional y al enriquecimiento de la vida cultural de nuestra provincia, solicito a mis pares el acompañamiento para la aprobación del presente Proyecto de Declaración.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Benitez, Roberto Hugo y Dip. Bundziak, Rudi Samuel y Dip. Pastori, José Luis y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.453-2026/27, en Apéndice
+
+48 -DECLARACIÓN- RECONOCIMIENTO AL FUTBOLISTA LORENZO ULLÓN DE LA CIUDAD DE SAN JAVIER
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70406/26, proyecto de declaración presentado por los señores diputados Waldovino Enio Lemes, Alejandro Fabián Arnhold, Anazul Centeno, José Luis Pastori y Alicia Beatriz Zalesak, expresando su reconocimiento al futbolista Lorenzo Ullón, de la localidad de San Javier, por haber sido seleccionado para participar de un campus intensivo de entrenamiento en la provincia de La Pampa y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su reconocimiento al futbolista Lorenzo Martín Ullón, de la localidad de San Javier, por su participación en el Campus Intensivo de Entrenamiento de la Asociación Civil Club Deportivo Mac Allister, de la provincia de La Pampa, del 11 al 17 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo, Ministerio de Deportes de la Provincia y al futbolista Lorenzo Martín Ullón.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 90-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito y reconocimiento al futbolista misionero Lorenzo Ullón, oriundo de la ciudad de San Javier, por haber sido seleccionado para participar de un campus intensivo de entrenamiento en la provincia de La Pampa, instancia que forma parte del proceso de evaluación para integrar una delegación deportiva que viajará a España el próximo 16 de agosto, donde tendrá la oportunidad de entrenar y disputar encuentros frente a jugadores vinculados a las divisiones formativas del Real Madrid y del Atlético de Madrid, constituyendo un importante reconocimiento a su talento, esfuerzo, dedicación y proyección deportiva.
+SEGUNDO: Remitir copia al Poder Ejecutivo, Ministerio de Deporte y al futbolista Lorenzo Ullón.
+Dip. Lemes, Waldovino Enio
+FUNDAMENTOS
+Lorenzo Ullón, joven futbolista oriundo de la ciudad de San Javier, atraviesa uno de los momentos más significativos de su trayectoria deportiva al haber sido seleccionado para participar de un campus intensivo de entrenamiento que se desarrollará entre los días 11 y 17 de julio en la provincia de La Pampa, instancia que forma parte de un proceso de evaluación para integrar una delegación deportiva que viajará a España durante el mes de agosto.
+Este importante logro constituye el resultado de años de esfuerzo, dedicación y compromiso con la práctica deportiva, reflejando además el potencial y la calidad de los jóvenes talentos que se forman en los clubes y academias de la provincia de Misiones. Formado en las divisiones inferiores del Club Iguazú y del Club Atlético Yaguareté, Lorenzo ha demostrado, a lo largo de su proceso de formación, destacadas condiciones futbolísticas y una marcada vocación de superación, cualidades que le han permitido acceder a esta valiosa oportunidad de proyección nacional e internacional.
+La convocatoria generó una profunda alegría en la comunidad de San Javier, despertando el orgullo de familiares, amigos, entrenadores, compañeros y vecinos que han acompañado de cerca su crecimiento deportivo. Su participación en esta instancia de evaluación representa no solo un reconocimiento a su desempeño individual, sino también un motivo de satisfacción para toda la provincia.
+La actividad es impulsada conjuntamente con el Deportivo Mac Allister e incluye un proceso de tecnificación y evaluación en el Centro de Alto Rendimiento de dicha institución.
+De superar satisfactoriamente las distintas etapas previstas, Lorenzo podría integrar una delegación que viajará a la ciudad de Madrid el próximo 16 de agosto. Durante esa experiencia, tendrá la posibilidad de entrenar y medirse con jugadores vinculados a las divisiones formativas del Real Madrid y del Atlético de Madrid, adquiriendo experiencias deportivas y personales de enorme valor para su crecimiento integral.
+La historia de Lorenzo Ullón representa el esfuerzo silencioso de tantos jóvenes del interior de nuestra provincia que, con perseverancia, disciplina y dedicación, persiguen sus sueños a través del deporte. Su selección para esta instancia de evaluación y su posibilidad de acceder a una experiencia internacional constituyen un ejemplo inspirador para las nuevas generaciones y un motivo de orgullo para todos los misioneros.
+Por las razones expuestas, solicito a mis pares el acompañamiento para la aprobación del presente Proyecto de Declaración.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Centeno, Anazul y Dip. Pastori, José Luis y Dip. Zalesak, Alicia Beatriz
+*Ver Declaración C.R./D.454-2026/27, en Apéndice
+
+49 -DECLARACIÓN- EL 11.er TORNEO NACIONAL DE VÓLEY: CRECIENDO JUNTOS
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70514/26, proyecto de declaración presentado por los señores diputados María Heidy Schierse, Alejandro Fabián Arnhold, Aryhatne Nicold Bahr, Waldovino Enio Lemes, Blanca Raquel Nuñez y Juan José Szychowski, declarando de Interés Provincial el Torneo Nacional de Vóley 2026, a realizarse en la ciudad de Leandro N. Alem, los días 4, 5 y 6 de septiembre y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el 11.er Torneo Nacional de Vóley: Creciendo Juntos – Copa Centenario de Leandro N. Alem, que se realizará los días 4, 5 y 6 de septiembre de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y a la Subcomisión de Vóley del Centro Cultural Germano Argentino de la ciudad de Leandro N. Alem.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 91-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial, “Torneo Nacional de Vóley 2026”, a desarrollarse los días 4, 5 y 6 de septiembre del corriente año, por su contribución al fortalecimiento del deporte, la promoción de hábitos saludables y la integración de deportistas provenientes de distintas regiones del país, en la ciudad de Leandro N. Alem
+SEGUNDO: Remitir copia al Poder Ejecutivo y a los organizadores.
+Dip. Schierse, María Heidy
+FUNDAMENTOS
+El presente proyecto tiene por finalidad declarar de Interés Provincial, Deportivo, Turístico y Social la realización del “Torneo Nacional de Vóley 2026”, que tendrá lugar los días 4, 5 y 6 de septiembre de 2026 en la ciudad de Leandro N. Alem.
+Este importante evento deportivo reúne a equipos, entrenadores y deportistas de diferentes provincias argentinas, promoviendo la práctica del vóley como disciplina que fomenta valores fundamentales como el trabajo en equipo, la responsabilidad, el respeto, la perseverancia y la solidaridad.
+La realización de competencias de carácter nacional constituye una valiosa oportunidad para el crecimiento y desarrollo de los atletas, favoreciendo el intercambio de experiencias y fortaleciendo los vínculos entre instituciones deportivas de distintas jurisdicciones. Asimismo, permite visibilizar el esfuerzo de clubes, dirigentes y familias que acompañan permanentemente la formación deportiva de niños, jóvenes y adultos.
+Desde el punto de vista social, el torneo genera espacios de encuentro e integración comunitaria, incentivando la participación ciudadana y promoviendo estilos de vida saludables mediante la práctica regular de actividades físicas y deportivas.
+Asimismo, la presencia de delegaciones y visitantes provenientes de distintos puntos del país genera un impacto positivo en la actividad turística, hotelera, gastronómica y comercial de la ciudad anfitriona, contribuyendo al desarrollo económico local y a la promoción de los atractivos de Leandro N. Alem.
+Por su relevancia deportiva, social y turística, resulta oportuno reconocer y acompañar institucionalmente la realización de este importante acontecimiento.
+Por todo lo expuesto, solicito a mis pares el acompañamiento del presente Proyecto de Declaración. 
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Lemes, Waldovino Enio y Dip. Nuñez, Blanca Raquel y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.455-2026/27, en Apéndice
+
+50 -DECLARACIÓN- RECONOCIMIENTO AL INGENIERO EN SISTEMAS ESPACIALES LUIS SANTIAGO LÓPEZ
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70520/26, proyecto de declaración presentado por los señores diputados Blanca Raquel Nuñez, Alejandro Fabián Arnhold y Waldovino Enio Lemes, declarando de Interés Provincial el Título de Ingeniero Espacial obtenido por el obereño Luis López, quien se convirtió en el primer profesional de Misiones y el quinto del País en alcanzar esa formación y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su reconocimiento al Ingeniero en Sistemas Espaciales Luis Santiago López, por haberse convertido en el primer profesional de la Provincia y el quinto a nivel nacional en alcanzar dicha formación académica.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Municipalidad de Oberá y al Ingeniero Luis Santiago López.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 92-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el título de ingeniero espacial obtenido por el obereño Luis López, quien se convirtió en el primer profesional de Misiones y el quinto del país en alcanzar esa formación.
+SEGUNDO: Remitir copia al Poder Ejecutivo Provincial y a la municipalidad de Oberá.
+Dip. Nuñez, Blanca Raquel
+FUNDAMENTOS
+Luis López, oriundo de Oberá, se recibió de ingeniero espacial y se convirtió en el primer profesional de Misiones y el quinto de Argentina en obtener ese título. Tras finalizar su trabajo de carrera, continuará en la Comisión Nacional de Actividades Espaciales (CONAE), donde trabaja desde 2022 en proyectos satelitales y misiones espaciales.
+Su recorrido universitario comenzó en la Facultad de Ingeniería de Oberá, donde inició Ingeniería Civil. En 2016 decidió cambiar de rumbo y encontró la carrera de Ingeniería Espacial en la Universidad Nacional de San Martín, en Buenos Aires.
+Con el apoyo de su familia, se mudó a Buenos Aires y comenzó a cursar en 2017. La carrera, actualmente denominada Sistemas Espaciales, está orientada al desarrollo de misiones satelitales y a sus diferentes componentes técnicos.
+Luego de realizar pasantías en 2021, ingresó a la CONAE (Comisión Nacional de Actividades Espaciales) al año siguiente. Mientras trabajaba, terminó de desarrollar la tesis que le permitió completar la carrera.
+López destacó que gran parte de sus docentes trabajaban en organismos y empresas vinculadas con el sector espacial. “Todos los profesores de la carrera son profesionales. Muchos de empresas relacionadas con lo satelital y muchos de CONAE.
+La ingeniería espacial tiene como campo principal el diseño, fabricación y operación de satélites. Los profesionales pueden participar desde la planificación de una misión hasta la utilización de los datos obtenidos luego del lanzamiento.
+En los últimos dos años, López integró el proyecto Atenea, una misión argentina vinculada con el programa Artemis de la NASA. Dentro de ese equipo trabajó como ingeniero de sistemas, articulando tareas entre distintos grupos técnicos e instituciones.
+También formó parte de una delegación de la CONAE que viajó a la NASA durante la etapa de integración final del satélite. Esa experiencia quedó reflejada en su trabajo final de carrera, a partir de una falla detectada en una antena del sistema.
+El obereño continuará en la CONAE en proyectos vinculados con futuras misiones nacionales.
+A pesar de trabajar fuera de la provincia, López remarcó que mantiene una relación permanente con Oberá y Misiones y, que tiene a su ciudad natal y su provincia siempre presente.
+Destacar el avance, la capacitación, el estudio, los logros de cada misionero es necesario y es un merecido reconocimiento. Es por ello que solicito el acompañamiento de mis pares para la aprobación de este proyecto de declaración.
+FUENTE:https://misionesonline.net/2026/07/01/primer-ingeniero-espacial-de-misiones/?fbclid=IwdGRzaASydVBjbGNrBLJ1BmV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHqXsMRWMJJX6ELLPwdxvDNMF4R4VMIJBkxy6Aw-ozMUr_whTgaw-Dg8kFhBX_aem_tAEX15artkf_AJi16vWlyg&sfnsn=scwspwa
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Lemes, Waldovino Enio
+*Ver Declaración C.R./D.456-2026/27, en Apéndice
+
+51 -DECLARACIÓN- EL XXVII ENCUENTRO NACIONAL DE LA FEDERACIÓN ARGENTINA DE UNIDADES ACADÉMICAS DE TRABAJO SOCIAL
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70210/26, proyecto de declaración presentado por los señores diputados Carlos Horacio Martínez, Alejandro Fabián Arnhold, Aryhatne Nicold Bahr y Juan José Szychowski, declarando de Interés Provincial el XXVII Encuentro Nacional Federación Argentina de Unidades Académicas de Trabajo Social 2026 que, bajo el lema: "Trabajo Social en la contemporaneidad: lo social, lo público y la formación en disputa. Debates, desafíos y horizontes", se realizará en la ciudad de Posadas, los días 10 y 11 de septiembre y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el XXVII Encuentro Nacional de la Federación Argentina de Unidades Académicas de Trabajo Social que, bajo el lema: Trabajo Social en la Contemporaneidad; lo Social, lo Público y la Formación en Disputa. Debates, Desafíos y Horizontes, se realizará en la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones, los días 10 y 11 de septiembre de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial, Federación Argentina de Unidades Académicas de Trabajo Social y a la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 93-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial la realización del XXVII Encuentro Nacional FAUATS 2026, bajo el lema: “Trabajo Social en la contemporaneidad: lo social, lo público y la formación en disputa. Debates, desafíos y horizontes”, a llevarse a cabo los días 10 y 11 de septiembre del corriente año, en la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones.
+SEGUNDO:  Remitir copia al Poder Ejecutivo Provincial, a la Federación Argentina de Unidades Académicas de Trabajo Social (FAUATS) y a la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones.
+Dip. Martinez, Carlos Horacio
+FUNDAMENTOS
+La ciudad de Posadas será sede del XXVII Encuentro Nacional FAUATS 2026, bajo el lema “Trabajo Social en la contemporaneidad: lo social, lo público y la formación en disputa. Debates, desafíos y horizontes” que se desarrollará los días 10 y 11 de septiembre del corriente año, en la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones.
+Cabe destacar la importancia académica, científica, social e institucional del encuentro, organizado por la Federación Argentina de Unidades Académicas de Trabajo Social (FAUATS), en conjunto con la carrera Licenciatura en Trabajo Social de la Facultad de Humanidades y Ciencias Sociales de la Universidad Nacional de Misiones, generando espacios de debate académico y reflexión colectiva en torno a la formación profesional, la investigación, la extensión universitaria y la intervención social.
+La propuesta surge en un contexto atravesado por profundas transformaciones sociales, económicas e institucionales que impactan directamente sobre las políticas públicas, el sistema universitario y las condiciones de vida de amplios sectores de la población. En este marco, el encuentro se propone generar instancias de análisis crítico respecto de las reconfiguraciones del Estado, las políticas sociales, las tensiones en torno a la educación pública y los desafíos contemporáneos que enfrenta el Trabajo Social tanto en el ámbito profesional como en los procesos de formación académica.
+Asimismo, el encuentro abordará temáticas vinculadas a las transformaciones del Estado y de la institucionalidad social, las disputas en torno a la formación profesional, las complejidades y precarización de la vida contemporánea, la investigación, el posgrado y la extensión universitaria, promoviendo espacios de intercambio entre docentes, investigadores, estudiantes y profesionales de distintas unidades académicas del país.
+En este sentido, resulta especialmente relevante reconocer el valor de este espacio federal de reflexión, debate e intercambio de conocimientos sobre los desafíos contemporáneos del Trabajo Social, las políticas públicas, la formación académica, la investigación y las transformaciones sociales que atraviesan el contexto actual, contribuyendo al fortalecimiento de redes académicas y a la construcción colectiva de conocimientos críticos comprometidos con la realidad social.
+La realización de este encuentro en la Provincia de Misiones representa además una oportunidad para fortalecer el ámbito universitario regional y consolidar a la provincia como sede de actividades académicas y científicas de alcance nacional, promoviendo instancias de participación e intercambio orientadas al análisis de problemáticas sociales contemporáneas y al fortalecimiento de la educación pública y del compromiso social universitario. 
+Por todo lo expuesto, y considerando la relevancia institucional, académica y social del evento, solicito a mis pares el acompañamiento para la aprobación del presente proyecto de Declaración.
+Contacto: -Daniel Rivas, teléfono: 3764-676376  daniel.rivas@unam.edu.ar; 
+-Emilia Gil Navarro, teléfono: 3764-524209  maria.gilnavarro@fhycs.unam.edu.ar.
+Ambos docentes de la carrera Lic. en Trabajo Social de la Facultad de Humanidades y Ciencias Sociales de la UNaM.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Bahr, Aryhatne Nicold y Dip. Szychowski, Juan José
+*Ver Declaración C.R./D.457-2026/27, en Apéndice
+
+52 -DECLARACIÓN- INTERÉS PROVINCIAL EL CENTRO NUMISMÁTICO Y FILATÉLICO MISIONES.
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de EDUCACIÓN, CULTURA, INNOVACIÓN TECNOLÓGICA Y DEPORTE, ha considerado el Expediente D-70540/26, proyecto de declaración presentado por el señor diputado Ramón Oscar Amarilla, declarando de Interés Provincial el Centro Numismático y Filatélico de Misiones y, por las razones que oportunamente dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial el Centro Numismático y Filatélico Misiones.
+SEGUNDO: Remitir copia al Poder Ejecutivo, Secretaría de Estado de Cultura de la Provincia y al Centro Numismático y Filatélico Misiones.
+Sala de Comisión, Posadas, 11 de agosto de 2026.
+Dictamen N.º 94-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Declara de Interés Provincial al Centro Numismático y Filatélico de Misiones (CeNuFiM) que reúne desde el año 2017 a más de 100 coleccionistas de toda la provincia de Misiones y nordeste de Corrientes.
+SEGUNDO: Remitir copia a la Secretaría de Estado de Cultura de la Provincia de Misiones y al Centro Numismático y Filatélico de Misiones (CeNuFiM).
+Dip. Amarilla, Ramón Oscar
+FUNDAMENTOS
+El presente proyecto de declaración tiene por objeto declarar de Interés Provincial al Centro Numismático y Filatélico de Misiones (CeNuFiM), una institución civil sin fines de lucro que desde su fundación en el año 2017 viene desarrollando una destacada labor cultural, educativa e histórica en nuestra región.
+La numismática y la filatelia no son solamente pasatiempos de colección; constituyen verdaderas disciplinas auxiliares de la historia y las ciencias sociales. A través del estudio y preservación de monedas, billetes, medallas, estampillas y documentos postales, se rescata la memoria política, económica, artística y social de los pueblos. En ese sentido, el CeNuFiM cumple un rol fundamental como custodio del patrimonio histórico tangible de nuestra provincia y del nordeste argentino.
+Actualmente, este centro nuclea a más de 100 coleccionistas y estudiosos distribuidos a lo largo y ancho de la provincia de Misiones y el nordeste de Corrientes, propiciando un espacio federal de intercambio de conocimientos, investigación y camaradería. Su constante esfuerzo se traduce en la organización de exposiciones, charlas didácticas en instituciones educativas y encuentros que ponen al alcance de toda la ciudadanía piezas de incalculable valor histórico.
+Asimismo, esta iniciativa se alinea perfectamente con los valores promovidos en este año, instituido como el "Año de la concientización y abordaje de las enfermedades poco frecuentes, de la prevención de consumos problemáticos y adicciones, del uso responsable de la tecnología, de la innovación en la chacra y de las democracias inteligentes", entendiendo que el fortalecimiento de los lazos comunitarios, el apoyo a la cultura y la promoción del conocimiento científico e histórico son pilares fundamentales para la consolidación de una sociedad más integrada y una democracia verdaderamente inteligente.
+Por los motivos expuestos, y reconociendo el valioso aporte cultural que el Centro Numismático y Filatélico de Misiones realiza desde hace casi una década para la región del NEA, solicito a mis pares el acompañamiento en la aprobación del presente proyecto de declaración.
+*Ver Declaración C.R./D.458-2026/27, en Apéndice
+
+53 -DECLARACIÓN- 210.º ANIVERSARIO DE LA INDEPENDENCIA ARGENTINA
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de PODERES, PETICIONES, REGLAMENTO, ACUERDOS y BIBLIOTECA, ha considerado el Expediente D-70390/26, proyecto de declaración presentado por los señores diputados Roberto Hugo Benítez Alejandro Fabián Arnhold, Waldovino Enio Lemes, José Luis Pastori y María Heidy Schierse, declarando de Interés Provincial los actos conmemorativos por el 210.° Aniversario de la Independencia Argentina, a realizarse el 9 de julio de 2026 y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial los actos conmemorativos por el 210.° Aniversario de la Independencia Argentina, a celebrarse el 9 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial.
+Sala de Comisión, Posadas, 8 de julio de 2026
+Dictamen N.° 34-2026/27
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: De Interés Provincial a los actos conmemorativos a realizarse por el 210.° Aniversario de la Independencia Argentina se conmemora el 9 de julio de 2026.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial.
+Dip. Benítez, Roberto Hugo
+FUNDAMENTOS
+El próximo 9 de julio del corriente, se estará conmemorando el 210° aniversario de la Independencia Argentina, en esta fecha patria fundamental, se celebra el Congreso de Tucumán de 1816, donde los representantes de las Provincias Unidas del Río de la Plata declararon formalmente la ruptura de los vínculos de dependencia política con la monarquía española.
+Cuando en 1815 el gobierno interino de Buenos Aires convocó a las provincias a un Congreso a celebrarse en Tucumán, la señora Francisca Bazán y Esteves de Laguna cedió su propiedad como sede dándose allí la Independencia de las Provincias Unidas del Río de la Plata, luego el Congreso se trasladó a Buenos Aires en 1817.
+La decisión de independizarse fue tomada por el Congreso de Tucumán, que escogió a la ciudad de San Miguel de Tucumán de las Provincias Unidas del Río de la Plata, el cual proclamó la independencia política del país respecto de la Monarquía Española y también renunció a toda dominación extranjera.
+Luego de la firma de la declaración de Independencia, y según cuenta el general Lamadrid, se propuso realizar una fiesta para celebrar el acontecimiento; esta tendría lugar la noche del día siguiente, 10 de julio, en el patio de la misma casa de la anfitriona, doña Francisca Bazán de Laguna. No obstante ello, sería el 9 de julio de 1816 cuando el pueblo de San Miguel de Tucumán festejó con algarabía el acontecimiento en las afueras de la ciudad, a donde asistieron más de cinco mil personas.
+Como todos los años y a lo largo de toda la provincia se estarán realizando actos patrios que incluirán actividades artísticas, culturales y gastronómicas en homenaje al legado de la Independencia.
+Acompañantes: Dip. Arnhold, Alejandro Fabian y Dip. Lemes, Waldovino Enio y Dip. Pastori, José Luis y Dip. Schierse, María Heidy
+*Ver Declaración C.R./D.459-2026/27, en Apéndice
+
+54 -DECLARACIÓN- DÍA DEL HISTORIADOR MISIONER
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de TRABAJO Y RÉGIMEN DEL EMPLEADO PÚBLICO, ha considerado el Expediente D-70495/26, proyecto de declaración presentado por el señor diputado José Luis Pastori, expresando su beneplácito por el Día del Historiador Misionero, que se celebra el 1.° de julio de cada año y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el Día del Historiador Misionero, que se celebra el 1.° de julio de cada año.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al Centro Académico Especializado en Metodología de Investigación – Sede Posadas.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 34 -2026/27.
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el Día del Historiador Misionero a celebrarse el día 1 de julio de cada año.
+SEGUNDO: Remitir copia al Poder Ejecutivo y al Centro Académico Especializado en 	Metodología de Investigación (CAEMI).
+Dip. Pastori, José Luis
+FUNDAMENTOS
+El 1 de julio se celebra el Día del Historiador en Argentina en conmemoración al decreto emitido por el Primer Triunvirato en 1812. Ese día, el gobierno ordenó escribir la primera historia oficial de la Revolución de Mayo para perpetuar la memoria de los héroes independentistas. 
+Esta fecha fue instituida formalmente en el año 2002 por el Congreso Nacional mediante la Ley 25.566, buscando homenajear a los investigadores, profesores y escritores dedicados al análisis del pasado. 	
+La provincia de Misiones adhirió a la celebración en la misma fecha, instituyendo el "Día del Historiador Misionero" bajo la Ley VI – Nº 107 (anteriormente Ley 4053).
+El “Centro Académico Especializado en Metodología de Investigación" promueve celebraciones por el “Mes del Historiador”, buscando contribuir a revalorizar el rol de los historiadores académicos y visibilizar el oficio de investigadores, profesores, archivistas e historiadores amateur comprometidos con la preservación y divulgación del patrimonio histórico y científico. Esta conmemoración resulta oportuna para comprender nuestro pasado y fortalecer la memoria colectiva de nuestra ciudadanía.
+Por estas consideraciones y las que expondré oportunamente es que solicito el voto afirmativo al presente como proyecto, reconociendo el compromiso a quienes dedican su labor al estudio, preservación y difusión de nuestra historia.
+*Ver Declaración C.R./D.460-2026/27, en Apéndice
+
+55 -DECLARACIÓN- EL DÍA DEL INGENIERO QUÍMICO,
+
+DICTAMEN DE COMISIÓN
+CÁMARA DE REPRESENTANTES:
+La COMISIÓN de TRABAJO Y RÉGIMEN DEL EMPLEADO PÚBLICO, ha considerado el Expediente D-70529/26, proyecto de declaración presentado por los señores diputados María del Carmen Méndez Asón y Alejandro Fabián Arnhold, declarando su beneplácito por el Día Nacional del Ingeniero Químico, que se celebra el 1.° de julio de cada año y, por las razones que dará el miembro informante, aconseja la aprobación del siguiente:
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por el Día del Ingeniero Químico, que se celebra el 1.° de julio de cada año.
+SEGUNDO: Remitir copia al Poder Ejecutivo provincial y al Consejo Profesional de Ingeniería de Misiones.
+Sala de Comisión, Posadas, 7 de julio de 2026.
+Dictamen N.º 35 -2026/27.
+PROYECTO DE DECLARACIÓN
+LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA
+DECLARA
+PRIMERO: Su beneplácito por la conmemoración del Día Nacional del Ingeniero Químico, celebrado el 1 de julio de cada año.
+SEGUNDO: Remitir copia al Poder Ejecutivo y al Consenso Provincial de Ingeniería de Misiones. 
+Dip. Mendez Ason, Maria del Carmen
+FUNDAMENTOS
+El presente proyecto tiene por objeto expresar el beneplácito de esta Honorable Cámara de Representantes con motivo de la conmemoración del Día Nacional del Ingeniero Químico, celebrado cada 1 de julio en la República Argentina, fecha que recuerda el inicio, en el año 1920, del dictado de clases de la carrera de Ingeniería Química en la entonces Facultad de Química Industrial y Agrícola de la Universidad Nacional del Litoral, primera institución de América del Sur en ofrecer esta formación académica. Este acontecimiento marcó un antes y un después en el desarrollo científico, tecnológico e industrial de nuestro país, consolidando una profesión estratégica para el crecimiento nacional.
+La Ingeniería Química constituye una de las disciplinas fundamentales para el desarrollo de las sociedades modernas. Su campo de acción abarca el diseño, desarrollo, optimización y control de procesos industriales mediante la aplicación de principios de la química, la física, la matemática y la ingeniería, permitiendo transformar materias primas en productos esenciales para la vida cotidiana de manera eficiente, segura y ambientalmente responsable. Desde la producción de alimentos, medicamentos, combustibles, papel, materiales, fertilizantes y productos de higiene, hasta el tratamiento de efluentes, la generación de energías alternativas y el aprovechamiento sustentable de los recursos naturales, el trabajo de estos profesionales resulta indispensable para el progreso de las comunidades.
+En una provincia como Misiones, caracterizada por una matriz productiva diversificada basada en la agroindustria, la forestoindustria, la producción yerbatera, tealera, la industria alimentaria y el creciente desarrollo de actividades vinculadas a la innovación y la economía del conocimiento, la labor de los ingenieros químicos adquiere una relevancia aún mayor. Su capacidad para optimizar procesos, incorporar nuevas tecnologías, mejorar la eficiencia energética, garantizar la calidad de los productos y promover prácticas sustentables constituye un aporte decisivo para fortalecer la competitividad de nuestras industrias y generar un desarrollo económico con responsabilidad ambiental.
+Asimismo, estos profesionales desempeñan un papel esencial en la protección del ambiente, uno de los principales desafíos del siglo XXI. La implementación de tecnologías limpias, el tratamiento adecuado de residuos industriales, la reducción de emisiones contaminantes, la reutilización de recursos y el desarrollo de procesos productivos más eficientes representan hoy herramientas indispensables para compatibilizar el crecimiento económico con la preservación de nuestro patrimonio natural. En este sentido, la Ingeniería Química aporta soluciones innovadoras que permiten avanzar hacia modelos productivos más sostenibles y respetuosos del entorno.
+La investigación científica y el desarrollo tecnológico también encuentran en la Ingeniería Química un aliado fundamental. Los avances en biotecnología, nanotecnología, nuevos materiales, energías renovables, economía circular y procesos industriales inteligentes requieren del conocimiento y la creatividad de profesionales altamente capacitados, capaces de responder a los desafíos que plantea un mundo en permanente transformación. Su formación integral les permite generar soluciones concretas frente a problemáticas complejas, impulsando la innovación y promoviendo una industria más competitiva, eficiente y comprometida con el bienestar social.
+Reconocer el Día Nacional del Ingeniero Químico significa valorar el esfuerzo, la dedicación y el compromiso de quienes, muchas veces desde ámbitos silenciosos como laboratorios, plantas industriales, centros de investigación o universidades, trabajan diariamente para mejorar la calidad de vida de la población. Su aporte trasciende los procesos productivos, ya que contribuyen al fortalecimiento de la salud pública, la seguridad alimentaria, la protección ambiental, el desarrollo energético y el crecimiento económico de nuestro país.
+Esta conmemoración constituye además una oportunidad para incentivar a las nuevas generaciones a elegir carreras científicas y tecnológicas, promoviendo la formación de profesionales que serán protagonistas del desarrollo futuro de la Argentina. Invertir en educación, ciencia e ingeniería significa apostar por un país con mayor capacidad de innovación, agregado de valor, empleo calificado y soberanía tecnológica.
+Por todo lo expuesto, y convencidos de que la Ingeniería Química representa una profesión indispensable para el desarrollo sostenible, la innovación y el progreso De nuestra provincia y de la Nación, solicito a mis pares el acompañamiento para la aprobación del presente Proyecto de Declaración.
+Acompañantes: Dip. Arnhold, Alejandro Fabian
+*Ver Declaración C.R./D.461-2026/27, en Apéndice
+

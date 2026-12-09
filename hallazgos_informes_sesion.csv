@@ -1,0 +1,121 @@
+﻿informe;fecha;diario;gravedad;codigo;parrafo;mensaje
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;INF_SIN_REMISION;142;D-66320/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 112-2024/25: falta '*Ver Declaración C.R./D. S/T. 112-2024/25, en Apéndice'
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;INF_SIN_REMISION;142;D-66319/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 113-2024/25: falta '*Ver Declaración C.R./D. S/T. 113-2024/25, en Apéndice'
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;REVISAR;INF_ILEGIBLE;;Informe p.9: la sanción de D-65824/24, D-66066/24 no se puede leer ('')
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;INF_AUTOR;;Informe p.1: autor 'VIALEY}' — en el padrón es 'VIALEY' (error del informe)
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;INF_AUTOR;;Informe p.3: autor 'VALEY' — en el padrón es 'VIALEY' (error del informe)
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;INF_AUTOR;;Informe p.10: autor 'HERRERA HAUAD' — en el padrón es 'HERRERA AHUAD' (error del informe)
+365;2024-10-10;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;AVISO;INF_AUTOR;;Informe p.10: autor 'HERRERA AHAUD' — en el padrón es 'HERRERA AHUAD' (error del informe)
+366;2024-10-17;XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;ERROR;INF_EXPTE_CRUZADO;1591;"La remisión a C.R./D. 1050-2024/25 está en '58 -DECLARACIÓN- DESTACADA TRAYECTORIA PROFESORA DANZAS MARINA I' (D-66122/24), pero el informe asigna C.R./D. 1050-2024/25 a D-66233/24; según el informe, D-66122/24 corresponde a C.R./D. 1052-2024/25 — debería decir '*Ver Declaración C.R./D. 1052-2024/25, en Apéndice'"
+366;2024-10-17;XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;REVISAR;INF_SIN_REMISION;340;D-66122/24 se trata en el cuerpo (p.340) y no tiene remisión a C.R./D. 1052-2024/25: falta '*Ver Declaración C.R./D. 1052-2024/25, en Apéndice'
+367;2024-10-24;XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;AVISO;INF_AUTOR;;Informe p.3: autor 'LEZACANO' — en el padrón es 'LEZCANO' (error del informe)
+367;2024-10-24;XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;AVISO;INF_AUTOR;;Informe p.5: autor 'ZSYCHOWSKI' — en el padrón es 'SZYCHOWSKI' (error del informe)
+368;2024-10-31;ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 53-2024/25 (D-66589-24 ROVIRA y OTROS MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 53-2024/25, en Apéndice' en el diario
+368;2024-10-31;ULTIMA ORDINARIA 31-10-2024.docx;REVISAR;INF_EXPTE_ANIO;3516;C.R./D. 1210-2024/25: el diario dice D-63771/23 y el informe D-63771/24 (mismo número, otro año: errata en uno de los dos)
+368;2024-10-31;ULTIMA ORDINARIA 31-10-2024.docx;AVISO;INF_AUTOR;;Informe p.9: autor 'FRANCO KORGE' — en el padrón es 'FRANCO JORGE' (error del informe)
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;INF_SESION;27;"Informe: II Sesión Especial; portada del diario: I Sesión Ordinaria"
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;ERROR;INF_SIN_SANCION;14386;El informe registra C.R./R. 1-2025/26 (MOCIÓN) y el Apéndice no la tiene
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 1-2025/26 (MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 1-2025/26, en Apéndice' en el diario
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;ERROR;INF_SIN_SANCION;14386;El informe registra C.R./R. 6-2025/26 (MOCIÓN) y el Apéndice no la tiene
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;REVISAR;INF_EXPTE_DISTINTO;251;"La remisión a C.R./D. S/T 3-2025/26 está en '15 -MOCIÓN DE SOBRE TABLAS DE LOS EXPEDIENTES D-67581/25 Y D-673', que nombra D-67336/25, D-67581/25; el informe asigna C.R./D. S/T 3-2025/26 a D-67643/25 (¿errata en el número de expediente?)"
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;AVISO;INF_TIPO;;Informe p.3: D-67598/25, D-67586/25 no dice SOBRE TABLAS y la sanción es C.R./D. S/T 8-2025/26 (error del informe)
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;ERROR;INF_SIN_SANCION;14386;El informe registra C.R./D. 15-2025/26 (D-66720/24) y el Apéndice no la tiene
+371;2025-05-08;I ORDINARIA 08-05-2025 FINAL.docx;AVISO;INF_AUTOR;;Informe p.6: autor 'BAETKEE' — en el padrón es 'BAETKE' (error del informe)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;311;C.R./D. S/T 12-2025/26: el diario dice D-66698/24 y el informe D-66698/25 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;2794;C.R./D. 60-2025/26: el diario dice D-66681/25 y el informe D-66681/24 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;2848;C.R./D. 62-2025/26: el diario dice D-66806/25 y el informe D-66806/24 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;ERROR;INF_EXPTE_CRUZADO;3742;"La remisión a C.R./D. 90-2025/26 está en '94 -DECLARACIÓN 57.°ANIVERSARIO DEL INSTITUTO POLITÉCNICO SAN AR' (D-67400/25), pero el informe asigna C.R./D. 90-2025/26 a D-67387/25; según el informe, D-67400/25 corresponde a C.R./D. 91-2025/26 — debería decir '*Ver Declaración C.R./D. 91-2025/26, en Apéndice'"
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;ERROR;INF_NATURALEZA;9757;C.R./D. 143-2025/26: el informe dice 'beneplácito' y la sanción declara 'reconocimiento' — cambia lo sancionado
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_TEMA;9757;C.R./D. 143-2025/26: el texto sancionado no se parece al tema del informe (coinciden 8% de las palabras): «Declarando su beneplácito por el reconocimiento a los ex Soldados Bajo Bandera Convocados y Movilizados, reali…»
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;5327;C.R./D. 144-2025/26: el diario dice D-66700/23 y el informe D-66700/24 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;5354;C.R./D. 145-2025/26: el diario dice D-66729/29 y el informe D-66729/24 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;5444;C.R./D. 148-2025/26: el diario dice D-66855/24 y el informe D-66855/25 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;5472;C.R./D. 149-2025/26: el diario dice D-66857/24 y el informe D-66857/25 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_DISTINTO;6410;"La remisión a C.R./D. 182-2025/26 está en '186 -DECLARACIÓN DÍA DEL TRABAJADOR DE PRENSA', que nombra D-64186/24; el informe asigna C.R./D. 182-2025/26 a D-67186/25 (¿errata en el número de expediente?)"
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;REVISAR;INF_EXPTE_ANIO;6594;C.R./D. 188-2025/26: el diario dice D-67473/25 y el informe D-67473/24 (mismo número, otro año: errata en uno de los dos)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;AVISO;INF_AUTOR;;Informe p.7: autor 'SZYCHOWSKY' — en el padrón es 'SZYCHOWSKI' (error del informe)
+372;2025-05-15;II ORDINARIA 15 MAYO 2025.docx;AVISO;INF_AUTOR;;Informe p.18: autor 'HERRERA AHUA' — en el padrón es 'HERRERA AHUAD' (error del informe)
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_SIN_SANCION;13765;El informe registra C.R./D. S/T 15-2025/26 (D-67974/25) y el Apéndice no la tiene
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_SIN_SANCION;13765;El informe registra C.R./D. S/T 16-2025/26 (D-67976/25, D-67794/25) y el Apéndice no la tiene
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_SIN_SANCION;13765;El informe registra C.R./D. S/T 17-2025/26 (D-67979/25) y el Apéndice no la tiene
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_SIN_SANCION;13765;El informe registra C.R./D. S/T 18-2025/26 (D-68017/25) y el Apéndice no la tiene
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_SIN_SANCION;13765;El informe registra C.R./D. S/T 19-2025/26 (D-67936/25) y el Apéndice no la tiene
+373;2025-06-26;Diario D 250626 final.docx;REVISAR;INF_EXPTE_ANIO;2836;C.R./D. 240-2025/26: el diario dice D-67648/25 y el informe D-67648/24 (mismo número, otro año: errata en uno de los dos)
+373;2025-06-26;Diario D 250626 final.docx;REVISAR;INF_EXPTE_ANIO;2874;C.R./D. 241-2025/26: el diario dice D-67664/25 y el informe D-67664/24 (mismo número, otro año: errata en uno de los dos)
+373;2025-06-26;Diario D 250626 final.docx;REVISAR;INF_EXPTE_ANIO;2937;C.R./D. 243-2025/26: el diario dice D-67630/25 y el informe D-67630/24 (mismo número, otro año: errata en uno de los dos)
+373;2025-06-26;Diario D 250626 final.docx;REVISAR;INF_EXPTE_ANIO;4067;C.R./D. 284-2025/26: el diario dice D-67616/25 y el informe D-67616/26 (mismo número, otro año: errata en uno de los dos)
+373;2025-06-26;Diario D 250626 final.docx;ERROR;INF_EXPTE_CRUZADO;7649;"La remisión a C.R./D. 396-2025/26 está en '235 -DECLARACIÓN VI JORNADA DE MEDICINA INTERNA Y V JORNADA DE IN' (D-67364/25), pero el informe asigna C.R./D. 396-2025/26 a D-67365/25; según el informe, D-67364/25 corresponde a C.R./D. 395-2025/26 — debería decir '*Ver Declaración C.R./D. 395-2025/26, en Apéndice'"
+373;2025-06-26;Diario D 250626 final.docx;REVISAR;INF_EXPTE_AUSENTE;1231;El diario remite a C.R./R. 13-2025/26 pero nunca nombra D-67945/25, que es el expediente según el informe
+373;2025-06-26;Diario D 250626 final.docx;AVISO;INF_AUTOR;;Informe p.2: autor 'RODRÍGUEZ JUAN  GONZÁLEZ' — en el padrón es 'RODRIGUEZ JUAN' (error del informe)
+373;2025-06-26;Diario D 250626 final.docx;AVISO;INF_AUTOR;;Informe p.6: autor 'HERRERA AHAUD' — en el padrón es 'HERRERA AHUAD' (error del informe)
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;INF_EXPTE_AUSENTE;52;El diario remite a C.R./R. 14-2025/26 pero nunca nombra PE-11199/25, PE-11200/25, que es el expediente según el informe
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;INF_EXPTE_ANIO;212;C.R./D. S/T 21-2025/26: el diario dice D-68101/25 y el informe D-68101/23 (mismo número, otro año: errata en uno de los dos)
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;INF_EXPTE_ANIO;234;C.R./D. S/T 22-2025/26: el diario dice D-67972/25 y el informe D-67972/23 (mismo número, otro año: errata en uno de los dos)
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;ERROR;INF_SIN_SANCION;6343;El informe registra Ley VI - N.° 352 (D-63131/23) y el Apéndice no la tiene
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;INF_EXPTE_ANIO;2203;C.R./D. 448-2025/26: el diario dice D-66678/25 y el informe D-66678/24 (mismo número, otro año: errata en uno de los dos)
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;REVISAR;INF_NO_INFORMADA;6353;Ley VII - N.° 352 está en el Apéndice y el informe de sesión no la registra
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;AVISO;INF_AUTOR;;Informe p.1: autor 'LEZCAN' — en el padrón es 'LEZCANO' (error del informe)
+374;2025-07-03;VI ORDINARIA VI REUNION 03 07 2025.docx;AVISO;INF_AUTOR;;Informe p.8: autor 'SZYCHWSKI' — en el padrón es 'SZYCHOWSKI' (error del informe)
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;INF_ILEGIBLE;;Informe p.11: la sanción de D-67881/25 no se puede leer ('')
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;INF_EXPTE_DISTINTO;3655;"La remisión a C.R./D. 591-2025/26 está en '120 -DECLARACIÓN JORNADAS DE HIPOACUSIA PARA FAMILIAS A REALIZARS', que nombra D-60109/22; el informe asigna C.R./D. 591-2025/26 a D-68109/25 (¿errata en el número de expediente?)"
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;INF_SIN_REMISION;559;D-67977/25 se trata en el cuerpo (p.559) y no tiene remisión a C.R./D. 619-2025/26: falta '*Ver Declaración C.R./D. 619-2025/26, en Apéndice'
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;REVISAR;INF_SIN_REMISION;560;D-67845/25 se trata en el cuerpo (p.560) y no tiene remisión a C.R./D. 620-2025/26: falta '*Ver Declaración C.R./D. 620-2025/26, en Apéndice'
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;INF_AUTOR;;Informe p.6: autor 'BUTVILOFSKI' — en el padrón es 'BUTVILOFSKY' (error del informe)
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;INF_AUTOR;;Informe p.10: autor 'CÁCERS' — en el padrón es 'CACERES' (error del informe)
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;INF_AUTOR;;Informe p.12: autor 'ZALEZAK' — en el padrón es 'ZALESAK' (error del informe)
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;INF_AUTOR;;Informe p.13: autor 'PARTORI' — en el padrón es 'PASTORI' (error del informe)
+375;2025-07-10;V ORDINARIA VII REUNION 10 JUL 2025.docx;AVISO;INF_AUTOR;;Informe p.18: autor 'ARNHOL' — en el padrón es 'ARNHOLD' (error del informe)
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;INF_SIN_REMISION;187;D-68514/25 se trata en el cuerpo (p.187) y no tiene remisión a C.R./D. S/T 35-2025/26: falta '*Ver Declaración C.R./D. S/T. 35-2025/26, en Apéndice'
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;INF_SIN_REMISION;88;D-68602/25 se trata en el cuerpo (p.88) y no tiene remisión a C.R./D. S/T 36-2025/26: falta '*Ver Declaración C.R./D. S/T. 36-2025/26, en Apéndice'
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;INF_SIN_REMISION;106;D-68336/25 se trata en el cuerpo (p.106) y no tiene remisión a C.R./D. S/T 37-2025/26: falta '*Ver Declaración C.R./D. S/T. 37-2025/26, en Apéndice'
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;INF_SIN_REMISION;106;D-68599/25 se trata en el cuerpo (p.106) y no tiene remisión a C.R./D. S/T 38-2025/26: falta '*Ver Declaración C.R./D. S/T. 38-2025/26, en Apéndice'
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;REVISAR;INF_SIN_REMISION;65;D-68550/25 se trata en el cuerpo (p.65) y no tiene remisión a C.R./D. S/T 39-2025/26: falta '*Ver Declaración C.R./D. S/T. 39-2025/26, en Apéndice'
+376;2025-08-21;Diario VT- 21-08-2025  COMPLETO.docx;AVISO;INF_AUTOR;;Informe p.1: autor 'VELÁZQUEZ LARRABURU  GONZÁLEZ  CESINO' — en el padrón es 'VELAZQUEZ LARRABURU ROXANA' (error del informe)
+377;2025-08-28;VII ORDINARIA 28 08 25.docx;AVISO;INF_AUTOR;;Informe p.2: autor 'PÁEZ' — en el padrón es 'BAEZ' (error del informe)
+377;2025-08-28;VII ORDINARIA 28 08 25.docx;AVISO;INF_AUTOR;;Informe p.9: autor 'TARTATGLINO' — en el padrón es 'TARTAGLINO' (error del informe)
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 47-2025/26 (D-68643/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 48-2025/26 (D-68806/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 49-2025/26 (D-68284/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 50-2025/26 (D-68813/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 51-2025/26 (D-68761/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 52-2025/26 (D-68807/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 53-2025/26 (D-68782/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 54-2025/26 (D-68756/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_SIN_SANCION;6857;El informe registra C.R./D. S/T 55-2025/26 (D-68767/25) y el Apéndice no la tiene
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;ERROR;INF_EXPTE_CRUZADO;3243;"La remisión a C.R./D. 825-2025/26 está en '106 -DECLARACIÓN PARTICIPACIÓN DEL EQUIPO DE FÚTBOL FEMENINO ATLE' (D-68334/25), pero el informe asigna C.R./D. 825-2025/26 a D-68400/25; según el informe, D-68334/25 corresponde a C.R./D. 824-2025/26 — debería decir '*Ver Declaración C.R./D. 824-2025/26, en Apéndice'"
+378;2025-09-04;VIII ORDINARIA 04 09 25.docx;AVISO;INF_AUTOR;;Informe p.15: autor 'ARNHOL' — en el padrón es 'ARNHOLD' (error del informe)
+379;2025-09-11;Diario D 250911 COMPLETO TERMINADO.docx;ERROR;INF_EXPTE_CRUZADO;1522;"La remisión a C.R./D. 908-2025/26 está en '45 -DECLARACIÓN LA 8.a EDICIÓN DE LA FIESTA PROVINCIAL DE LA YER' (D-68562/25), pero el informe asigna C.R./D. 908-2025/26 a D-68533/25; según el informe, D-68562/25 corresponde a C.R./D. 909-2025/26 — debería decir '*Ver Declaración C.R./D. 909-2025/26, en Apéndice'"
+379;2025-09-11;Diario D 250911 COMPLETO TERMINADO.docx;REVISAR;INF_ILEGIBLE;;Informe p.11: la sanción de D-68650/25 no se puede leer ('')
+380;2025-09-18;D 250918 COMPLETO TERMINADO.docx;REVISAR;INF_SIN_REMISION;334;D-63584/23 se trata en el cuerpo (p.334) y no tiene remisión a Ley VI - N.° 359: falta '*Ver Ley VI - N.° 359, en Apéndice'
+380;2025-09-18;D 250918 COMPLETO TERMINADO.docx;REVISAR;INF_EXPTE_ANIO;775;Ley XVI - N.° 184: el diario dice D-66325/24 y el informe D-66325/21 (mismo número, otro año: errata en uno de los dos)
+380;2025-09-18;D 250918 COMPLETO TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.9: autor 'TARTALINO' — en el padrón es 'TARTAGLINO' (error del informe)
+382;2025-10-02;Diario  251002 COMPLETO TERMINADO.docx;AVISO;INF_TIPO;;Informe p.1: D-69151/25 no dice SOBRE TABLAS y la sanción es C.R./D. S/T 86-2025/26 (error del informe)
+382;2025-10-02;Diario  251002 COMPLETO TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.1: autor 'CÁCEERS' — en el padrón es 'CACERES' (error del informe)
+382;2025-10-02;Diario  251002 COMPLETO TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.2: autor 'NILSSON' — en el padrón es 'OLSSON' (error del informe)
+383;2025-10-09;DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 31-2025/26 (MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 31-2025/26, en Apéndice' en el diario
+383;2025-10-09;DIARIO 251009 COMPLETO TERMINADO.docx;REVISAR;INF_SIN_REMISION;217;D-69300/25 se trata en el cuerpo (p.217) y no tiene remisión a C.R./D. S/T 93-2025/26: falta '*Ver Declaración C.R./D. S/T. 93-2025/26, en Apéndice'
+383;2025-10-09;DIARIO 251009 COMPLETO TERMINADO.docx;ERROR;INF_EXPTE_CRUZADO;4413;"La remisión a C.R./D. 1283-2025/26 está en '135 -DECLARACIÓN LANZAMIENTO DEL MES ROSA PARA LA PREVENCIÓN Y CO' (D-68977/25), pero el informe asigna C.R./D. 1283-2025/26 a D-68967/25; según el informe, D-68977/25 corresponde a C.R./D. 1281-2025/26 — debería decir '*Ver Declaración C.R./D. 1281-2025/26, en Apéndice'"
+383;2025-10-09;DIARIO 251009 COMPLETO TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.11: autor 'PEREYRA PIGEL' — en el padrón es 'PEREYRA PIGERL' (error del informe)
+384;2024-09-26;XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;REVISAR;INF_SIN_REMISION;46;D-66127/24 se trata en el cuerpo (p.46) y no tiene remisión a C.R./R. 45-2024/25: falta '*Ver Resolución C.R./R. 45-2024/25, en Apéndice'
+384;2024-09-26;XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;ERROR;INF_EXPTE_CRUZADO;2309;"La remisión a C.R./D. 837-2024/25 está en '56 -CIÓN-3a EDICIÓN DE LA FIESTA PROVINCIAL DE LA IDENTIDAD MISI' (D-65757/24), pero el informe asigna C.R./D. 837-2024/25 a D-65747/24, D-65771/24; según el informe, D-65757/24 corresponde a C.R./D. 850-2024/25 — debería decir '*Ver Declaración C.R./D. 850-2024/25, en Apéndice'"
+384;2024-09-26;XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;AVISO;INF_AUTOR;;Informe p.7: autor 'BUVILOFSKY' — en el padrón es 'BUTVILOFSKY' (error del informe)
+387;2026-05-07;07 MAY 2026 ORDINARIA.docx;REVISAR;INF_SESION;27;"Informe: II Sesión Especial; portada del diario: I Sesión Ordinaria"
+387;2026-05-07;07 MAY 2026 ORDINARIA.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 1-2026/27 (MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 1-2026/27, en Apéndice' en el diario
+387;2026-05-07;07 MAY 2026 ORDINARIA.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 3-2026/27 (MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 3-2026/27, en Apéndice' en el diario
+388;2026-05-14;IV ORDINARIA 14 MAY 2026.docx;REVISAR;INF_SIN_REMISION;312;D-69934/26 se trata en el cuerpo (p.312) y no tiene remisión a C.R./C. 1-2026/27: falta '*Ver Comunicación C.R./C. 1-2026/27, en Apéndice'
+389;2026-05-21;Diario  21-05-26 TERMINADO.docx;ERROR;INF_EXPTE_CRUZADO;249;"La remisión a C.R./D. S/T 9-2026/27 está en '8 -MOCIÓN DE SOBRE TABLAS DEL EXPEDIENTE D-70141/26' (D-70141/26), pero el informe asigna C.R./D. S/T 9-2026/27 a D-70198/26; según el informe, D-70141/26 corresponde a C.R./D. S/T 10-2026/27 — debería decir '*Ver Declaración C.R./D. S/T. 10-2026/27, en Apéndice'"
+389;2026-05-21;Diario  21-05-26 TERMINADO.docx;REVISAR;INF_SIN_REMISION;239;D-70141/26 se trata en el cuerpo (p.239) y no tiene remisión a C.R./D. S/T 10-2026/27: falta '*Ver Declaración C.R./D. S/T. 10-2026/27, en Apéndice'
+389;2026-05-21;Diario  21-05-26 TERMINADO.docx;REVISAR;INF_EXPTE_ANIO;3871;C.R./D. 162-2026/27: el diario dice D-69574/25 y el informe D-69574/26 (mismo número, otro año: errata en uno de los dos)
+391;2026-05-28;Diario 28-05-2026 TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.3: autor 'ZALEZAK' — en el padrón es 'ZALESAK' (error del informe)
+392;2026-06-04;Diario 04-06-2026 TERMINADO.docx;AVISO;INF_AUTOR;;Informe p.5: autor 'PERYRA PIGERL' — en el padrón es 'PEREYRA PIGERL' (error del informe)
+394;2026-06-18;DIARIO VT 18-06-2026.docx;ERROR;INF_EXPTE_CRUZADO;1356;"La remisión a C.R./D. 344-2026/27 está en '44 -DECLARACIÓN TORNEO NACIONAL DE LA ASOCIACIÓN INTEGRAL DE TAE' (D-70285/26), pero el informe asigna C.R./D. 344-2026/27 a D-70302/26; según el informe, D-70285/26 corresponde a C.R./D. 334-2026/27 — debería decir '*Ver Declaración C.R./D. 334-2026/27, en Apéndice'"
+394;2026-06-18;DIARIO VT 18-06-2026.docx;ERROR;INF_EXPTE_CRUZADO;1387;"La remisión a C.R./D. 345-2026/27 está en '45 -DECLARACIÓN LANZAMIENTO DE LOS JUEGOS DEPORTIVOS MISIONEROS' (D-70289/26), pero el informe asigna C.R./D. 345-2026/27 a D-70276/26; según el informe, D-70289/26 corresponde a C.R./D. 335-2026/27 — debería decir '*Ver Declaración C.R./D. 335-2026/27, en Apéndice'"
+394;2026-06-18;DIARIO VT 18-06-2026.docx;AVISO;INF_AUTOR;;Informe p.6: autor 'SOBOCZINKI' — en el padrón es 'SOBOCZINSKI' (error del informe)
+395;2026-06-25;DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;REVISAR;INF_EXPTE_AUSENTE;243;El diario remite a C.R./R. 19-2026/27 pero nunca nombra PE-11310/26, PE-11311/26, que es el expediente según el informe
+395;2026-06-25;DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;ERROR;INF_SIN_SANCION;3040;El informe registra C.R./C. 7-2026/27 (D-70349/26) y el Apéndice no la tiene
+395;2026-06-25;DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;REVISAR;INF_SIN_REMISION;417;D-70349/26 se trata en el cuerpo (p.417) y no tiene remisión a C.R./C. 7-2026/27: falta '*Ver Comunicación C.R./C. 7-2026/27, en Apéndice'
+397;2026-08-13;DIARIO 13 08 26 VT.docx;ERROR;INF_SIN_SANCION;6315;El informe registra C.R./R. 23-2026/27 (PUNTOS II AL VI DEL PLAN DE LABOR) y el Apéndice no la tiene
+398;2026-08-20;DIARIO 20 08 26 VT.docx;AVISO;INF_AUTOR;;Informe p.4: autor 'MÉMDEZ ASÓN' — en el padrón es 'MENDEZ ASON' (error del informe)
+399;2026-08-27;DIARIO 27 08 26 VT BAE LISTO.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 26-2026/27 (PUNTOS VI AL IX DEL PLAN DE LABOR): no hay remisión '*Ver Resolución C.R./R. 26-2026/27, en Apéndice' en el diario
+399;2026-08-27;DIARIO 27 08 26 VT BAE LISTO.docx;AVISO;INF_AUTOR;;Informe p.2: autor 'ZSYCHOWSKI' — en el padrón es 'SZYCHOWSKI' (error del informe)
+400;2026-09-03;XIII ORDINARIA 03 09 2026.docx;REVISAR;INF_SIN_REMISION;;C.R./R. 27-2026/27 (PUNTOS II AL V DEL PLAN DE LABOR): no hay remisión '*Ver Resolución C.R./R. 27-2026/27, en Apéndice' en el diario
