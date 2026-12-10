@@ -649,7 +649,7 @@ Ordenadas por relación beneficio / esfuerzo.
     la léxica como base explicable.
 21. **Integración con LEGIS-AI**: el padrón por mandato y la clave de sanción pueden reemplazar
     lógica duplicada allí.
-22. Renombrar `hallazgos_50_diarios.csv` (hoy son 53).
+22. Renombrar `hallazgos_50_diarios.csv` (hoy son 56).
 
 ---
 
@@ -668,7 +668,7 @@ Ordenadas por relación beneficio / esfuerzo.
 | `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
 | `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
 | `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`; `informes/` = caché de PDFs |
-| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 53 diarios |
+| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (regenerada el 10-12-2026; tiene dos falsos positivos conocidos, ver [DESARROLLO.md §8](DESARROLLO.md)) |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes |
 | `ESTRUCTURA_DIARIO.md` | **Qué** se controla: zonas, patrones, catálogo, cifras y errores reales |
 | `DESARROLLO.md` | **Cómo** está hecho: invariantes, decisiones, cómo agregar y verificar un control |

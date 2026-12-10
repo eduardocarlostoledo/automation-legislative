@@ -1,5 +1,22 @@
 # Cambios
 
+## 2026-12-10 — Corrida de referencia con 56 diarios
+
+- `hallazgos_50_diarios.csv` regenerada sobre los 56 diarios del corpus (antes 53): 846 hallazgos
+  (antes 812) y 42 diarios con ERROR (antes 40). En los 53 de antes no cambió ningún hallazgo; los
+  34 nuevos son de los 3 diarios sumados en oct-nov 2026: la III Sesión Especial del 07-12-2016 y
+  las reuniones de la Comisión Legislativa Permanente del 14-11-2024 y del 29-01-2025.
+- Los dos ERROR nuevos son falsos positivos del parser, documentados en DESARROLLO.md §8 (punto 11).
+  No se tocó el código.
+- La corrida de informes (`hallazgos_informes_sesion.csv`) no se regeneró.
+
+## 2026-12-09 — Repositorio
+
+- `README.md` general, `.gitignore` y versiones fijas en `requirements-revisor.txt` (streamlit
+  1.58.0, python-docx 1.2.0, pandas 3.0.2, pdfplumber 0.11.10), probadas con `probar.py`.
+- Copia del revisor que funcionaba en `respaldo/revisor_2026-12-09/` (etiqueta git
+  `revisor-2026-12-09`) y respaldo local de los diarios en `respaldo/diarios/`, fuera de git.
+
 ## 2026-09-28 — Padrón, expedientes del Boletín, informe de sesión
 
 ### Nuevo

@@ -461,6 +461,10 @@ Gravedad:
 **40 de los 53 diarios archivados tienen al menos un ERROR.** Los controles `INF_*` del cruce
 con el Informe de Sesión están en la sección 6.
 
+Las cifras de esta tabla son de la calibración sobre 53 diarios (28-09-2026). La corrida de
+referencia se regeneró el 10-12-2026 con 3 diarios más (56): da 42 con ERROR, pero los dos nuevos
+son falsos positivos del parser con formatos poco comunes (DESARROLLO.md §8, punto 11).
+
 ### Errores reales encontrados (verificados en el documento)
 
 | Diario | Qué dice | Qué debería decir |
@@ -658,8 +662,8 @@ La misma revisión sin la web:
 python estructura_diario.py "DIARIO.docx" --anotar      # escribe DIARIO_REVISADO.docx
 ```
 
-`hallazgos_50_diarios.csv` tiene la corrida sobre el archivo 2023-2026 (hoy 53 diarios; el nombre
-quedó) y `hallazgos_informes_sesion.csv` la del cruce con 31 informes: útiles para calibrar
+`hallazgos_50_diarios.csv` tiene la corrida sobre el archivo (desde el 10-12-2026, 56 diarios; el
+nombre quedó) y `hallazgos_informes_sesion.csv` la del cruce con 31 informes: útiles para calibrar
 umbrales o para ver ejemplos reales de cada control.
 
 ---

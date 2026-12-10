@@ -20,7 +20,7 @@ El corpus con que se calibró:
 
 | Qué | Dónde |
 |---|---|
-| 53 diarios (.docx), may-2023 a sep-2026 | `C:\Users\PC\Documents\LEGIS-AI\diarios\` |
+| 56 diarios (.docx): los 53 de la calibración (may-2023 a sep-2026) y 3 sumados en oct-nov 2026 (§6) | `C:\Users\PC\Documents\LEGIS-AI\diarios\` · copia verificada en `respaldo\diarios\` (fuera de git) |
 | 38 informes de sesión (PDF, n.° 365 a 402) | `herramientas\informes\` (caché; se rebajan de la intranet) |
 
 ---
@@ -35,7 +35,7 @@ El corpus con que se calibró:
 | `padron_diputados.json` | Mandatos de los diputados (desde/hasta). **Fuente curada a mano** | — |
 | `requirements-revisor.txt` | streamlit, python-docx, pandas, pdfplumber | — |
 | `ESTRUCTURA_DIARIO.md` | Reglas: zonas, patrones, controles, cifras medidas, errores reales | — |
-| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 53 diarios (el nombre quedó de cuando eran 50) | — |
+| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (el nombre quedó de cuando eran 50) | — |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes | — |
 | `herramientas/probar.py` | Pruebas de humo (asistencia fabricada, lectura del informe 402, web completa) | corpus + intranet o caché |
 | `herramientas/calibrar_informes.py` | Baja informes, los cruza con sus diarios por fecha, escribe la corrida | corpus |
@@ -155,8 +155,10 @@ Cada hallazgo que **desaparece** es un falso positivo corregido o un control rot
 cuál. Si el cambio es bueno, reemplazar las corridas de referencia por las nuevas y actualizar las
 cifras de ESTRUCTURA_DIARIO.md.
 
-Referencia al 28-09-2026: 53 diarios, 812 hallazgos, 40 diarios con al menos un ERROR · 31 sesiones
-cruzadas, 2.672 sanciones informadas, 2.591 (97%) sin observaciones.
+Referencia de diarios al 10-12-2026: 56 diarios, 846 hallazgos, 42 diarios con al menos un ERROR.
+Dos de esos 42 son falsos positivos conocidos del parser (§8, punto 11): sin ellos son 40, los mismos
+de la calibración sobre 53. Referencia de informes al 28-09-2026: 31 sesiones cruzadas, 2.672
+sanciones informadas, 2.591 (97%) sin observaciones.
 
 ### Trampas del entorno
 
@@ -206,7 +208,23 @@ Ordenado por lo que más rinde.
    y `app/legisladores.py` intentan inferir (quién es quién, con períodos reales). El parser de
    zonas y la clave de sanción podrían reemplazar lógica duplicada en `loaders.py` /
    `indexar_diarios.py`.
-10. Renombrar `hallazgos_50_diarios.csv` (hoy son 53) cuando no haya referencias al nombre viejo.
+10. Renombrar `hallazgos_50_diarios.csv` (hoy son 56) cuando no haya referencias al nombre viejo.
+11. **Falsos positivos en formatos poco comunes.** Aparecieron al sumar 3 diarios en oct-nov 2026 y
+    están en la corrida de referencia: al corregirlos, `comparar_corridas.py` los va a mostrar como
+    desaparecidos, que es lo esperado.
+    - **Asistencia con un nombre por párrafo** (III Sesión Especial, 07-12-2016). La lista termina en
+      el primer párrafo que no es "APELLIDO, Nombres", y la errata `petersen, Jorge Rubén` (apellido
+      en minúsculas, ésa sí real) la corta: se leen 26 de los 40 listados. Da un `QUORUM` ERROR falso
+      ("declara 37; la portada lista sólo 26"), `ASISTENCIA_TOTAL` y 24 `ORADOR_DESCONOCIDO`. Además,
+      el padrón empieza en 2021: en 2016 la asistencia sólo se controla por cantidad.
+    - **Encabezado del debate que empieza como el Boletín** (Comisión Legislativa Permanente,
+      14-11-2024). El punto 3, "BOLETÍN DE ASUNTOS ENTRADOS Y CUMPLIMIENTO DEL OBJETIVO DE LA SESIÓN"
+      (p.37), se toma como inicio del Boletín; el real es "BOLETÍN DE ASUNTOS ENTRADOS Nº 1" (p.40).
+      El cierre "- Era la hora 12 y 02." (p.39) queda afuera del debate y sale un `ZONA_CIERRE` ERROR
+      falso.
+    - **Numeración de la Comisión Permanente** (29-01-2025). `C.R./C.L.P.R. 01-2024/25` no se
+      reconoce como clave de sanción y da `VER_ILEGIBLE`. Falta confirmar si es la forma correcta de
+      numerar sus resoluciones; si lo es, agregarla a `_clave()`.
 
 ---
 
