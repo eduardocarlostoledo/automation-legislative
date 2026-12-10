@@ -1,14 +1,34 @@
 # Cambios
 
-## 2026-12-10 — Corrida de referencia con 56 diarios
+## 2026-12-10 — 56 diarios, cuatro falsos positivos corregidos, reporte por diario
 
-- `hallazgos_50_diarios.csv` regenerada sobre los 56 diarios del corpus (antes 53): 846 hallazgos
-  (antes 812) y 42 diarios con ERROR (antes 40). En los 53 de antes no cambió ningún hallazgo; los
-  34 nuevos son de los 3 diarios sumados en oct-nov 2026: la III Sesión Especial del 07-12-2016 y
-  las reuniones de la Comisión Legislativa Permanente del 14-11-2024 y del 29-01-2025.
-- Los dos ERROR nuevos son falsos positivos del parser, documentados en DESARROLLO.md §8 (punto 11).
-  No se tocó el código.
-- La corrida de informes (`hallazgos_informes_sesion.csv`) no se regeneró.
+### Corrida de referencia
+
+- `hallazgos_50_diarios.csv` regenerada sobre los 56 diarios del corpus (antes 53). Los 3 diarios
+  sumados en oct-nov 2026 (III Sesión Especial del 07-12-2016; Comisión Legislativa Permanente del
+  14-11-2024 y del 29-01-2025) mostraron falsos positivos del parser con formatos poco comunes. Con
+  las correcciones de abajo, la corrida queda en **829 hallazgos y 40 diarios con ERROR**: los mismos
+  40 de la calibración. En los 53 diarios anteriores sólo desapareció un `VER_ILEGIBLE` falso.
+- `hallazgos_informes_sesion.csv`: recalibrada; idéntica, sin ningún cambio.
+
+### Corregido
+
+- **Asistencia de un nombre por párrafo** (07-12-2016): la errata `petersen, Jorge Rubén` cortaba la
+  lista (se leían 26 de 40) y daba un `QUORUM` ERROR falso, un `ASISTENCIA_TOTAL` y 15
+  `ORADOR_DESCONOCIDO` de más. Ahora se lee y se avisa con el control nuevo `ASISTENCIA_FORMATO`.
+- **Un punto del debate tomado como el Boletín** (14-11-2024): "BOLETÍN DE ASUNTOS ENTRADOS Y
+  CUMPLIMIENTO DEL OBJETIVO DE LA SESIÓN" dejaba el cierre afuera y daba un `ZONA_CIERRE` falso.
+- **`C.R./C.L.P.R.`** (resolución de la Comisión Permanente) no se leía ni en el Apéndice ni en su
+  remisión: `VER_ILEGIBLE` falso en las dos versiones del diario del 29-01-2025.
+- **Sumario que nombra a la Comisión Permanente** (07-12-2016): la sesión se tomaba como de la Comisión.
+
+### Nuevo
+
+- Control `ASISTENCIA_FORMATO` (AVISO). Son 48 controles del diario y 13 del cruce: 61 en total.
+- `herramientas/probar.py`, sección 4: 7 pruebas de los formatos corregidos (fallan con el código
+  anterior).
+- `herramientas/reporte_errores.py` y `reportes/errores_diarios.md`: los errores de cada diario, por
+  fecha y con el nombre del archivo, para corregirlos o informarlos.
 
 ## 2026-12-09 — Repositorio
 

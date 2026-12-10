@@ -189,7 +189,8 @@ def remision(clave):
         return ""
     if clave[0] == "LEY":
         return f"*Ver Ley {clave[1]} - N.° {clave[2]}, en Apéndice"
-    tipo = {"D": "Declaración", "R": "Resolución", "C": "Comunicación"}[clave[0]]
+    tipo = {"D": "Declaración", "R": "Resolución", "C": "Comunicación",
+            "C.L.P.R": "Resolución"}[clave[0]]
     st = " S/T." if clave[1] else ""
     return f"*Ver {tipo} C.R./{clave[0]}.{st} {clave[2]}-{clave[3]}, en Apéndice"
 

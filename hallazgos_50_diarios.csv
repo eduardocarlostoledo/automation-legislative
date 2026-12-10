@@ -4,12 +4,10 @@
 07 MAY 2026 ORDINARIA.docx;REVISAR;VER_ILEGIBLE;175;Remisión sin número reconocible: '*Ver Resolución C.R./03 -2026/27, en Apéndice.'
 07 MAY 2026 ORDINARIA.docx;REVISAR;SANCION_HUERFANA;22581;C.R./R. 1-2026/27 está en el Apéndice y nada remite a ella
 07 MAY 2026 ORDINARIA.docx;REVISAR;SANCION_HUERFANA;22591;C.R./R. 3-2026/27 está en el Apéndice y nada remite a ella
-CLP 1 SESION 1 REUNION 14 NOV 2024.docx;ERROR;ZONA_CIERRE;;No se encontró el cierre: ni '- Era la hora ...' ni 'se levanta la sesión'
 CLP 1 SESION 1 REUNION 14 NOV 2024.docx;REVISAR;EXPTE_NIVEL;103;D-66610/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 CLP II REUNION II SESION 29-01-2025.docx;REVISAR;EXPTE_NIVEL;620;D-66738/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 CLP II REUNION II SESION 29-01-2025.docx;REVISAR;EXPTE_NIVEL;841;D-66840/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 CLP II REUNION II SESION 29-01-2025.docx;REVISAR;EXPTE_NIVEL;911;D-66756/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
-CLP II REUNION II SESION 29-01-2025.docx;REVISAR;VER_ILEGIBLE;43;Remisión sin número reconocible: '*Ver Resolución C.R./C.L.P.R. 01-2024/25, en Apéndice'
 D 250918 COMPLETO TERMINADO.docx;REVISAR;QUORUM;27;Quórum de apertura 38, la portada lista 40 (¿llegaron 2 después?)
 D 250918 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4336;D-69003/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 D 250918 COMPLETO TERMINADO.docx;REVISAR;EXPTE_NIVEL;4475;D-68995/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
@@ -116,23 +114,9 @@ DIARIO 05-10-2023.docx;REVISAR;TEXTO_SANCION;12744;C.R./D. 930-2023/24 difiere d
 DIARIO 05-10-2023.docx;REVISAR;SANCION_SALTO;;C.R./D.  salta de 890 a 901-2023/24
 DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ZONA_BOLETIN;;El diario no incluye 'BOLETÍN DE ASUNTOS ENTRADOS'
 DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;CIERRE_MULTIPLE;144;3 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ASISTENCIA_TOTAL;;Presentes 26 + ausentes 0 = 26, la Cámara tiene 40 bancas
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;ERROR;QUORUM;70;"El presidente declara 37 presentes; la portada lista sólo 26"
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;88;'Sr. Chas Roubineau' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;282;'Sr. Petersen' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;285;'Sra. Pezoa' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;293;'Sr. Pietrowski' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;298;'Sr. Ramírez' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;301;'Sr. Ratier Berrondo' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;307;'Sr. Rebollo' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;313;'Sr. Rodríguez' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;316;'Sra. Rojas' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;324;'Sr. Rovira' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;326;'Sr. Schiavoni' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;330;'Sr. Sereno' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;337;'Sr. Velázquez' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;340;'Sr. Vogel' no está en la lista de asistencia (¿errata o invitado?)
-DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;345;'Sr. Wipplinger' no está en la lista de asistencia (¿errata o invitado?)
+DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;AVISO;ASISTENCIA_FORMATO;24;'CHAS ROuBINEAU, Roberto Agustín' en Presentes: el apellido va en mayúsculas ('CHAS ROUBINEAU, Roberto Agustín')
+DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;AVISO;ASISTENCIA_FORMATO;44;'petersen, Jorge Rubén' en Presentes: el apellido va en mayúsculas ('PETERSEN, Jorge Rubén')
+DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;QUORUM;70;Quórum de apertura 37, la portada lista 40 (¿llegaron 3 después?)
 DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;438;'Sr. Manitto' no está en la lista de asistencia (¿errata o invitado?)
 DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;442;'Sr. Cáceres' no está en la lista de asistencia (¿errata o invitado?)
 DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx;REVISAR;ORADOR_DESCONOCIDO;446;'Sra. López' no está en la lista de asistencia (¿errata o invitado?)
@@ -320,7 +304,6 @@ Diario 28-05-2026 TERMINADO.docx;ERROR;VER_PERIODO;1152;31 remisiones dicen per�
 Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;619;D-66738/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;840;D-66840/25 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
 Diario 29-01-2025 completo con resolución.docx;REVISAR;EXPTE_NIVEL;910;D-66756/24 está en 'Normal' (texto normal), no en Título 3: no sale en el nivel 3 del índice ni en los marcadores del PDF
-Diario 29-01-2025 completo con resolución.docx;REVISAR;VER_ILEGIBLE;42;Remisión sin número reconocible: '*Ver Resolución C.R./C.L.P.R. 01-2024/25, en Apéndice'
 DIARIO 31-08-2023 COMPLETO.docx;REVISAR;CIERRE_MULTIPLE;986;2 acotaciones 'Era la hora' en el debate (¿cuarto intermedio?)
 DIARIO 31-08-2023 COMPLETO.docx;ERROR;PERIODO;26;"Portada: período 50; apertura: período 51"
 DIARIO 31-08-2023 COMPLETO.docx;REVISAR;QUORUM;26;Quórum de apertura 37, la portada lista 39 (¿llegaron 2 después?)

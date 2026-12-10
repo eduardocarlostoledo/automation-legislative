@@ -12,6 +12,9 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
 3. La web completa (streamlit AppTest) con el diario del 18-06-2026 y el informe 394: sin
    excepciones, 3 errores sin informe y 5 con informe (los dos INF_EXPTE_CRUZADO de los
    puntos 44 y 45).
+4. Formatos poco comunes que daban falsos positivos: asistencia de un nombre por párrafo con un
+   apellido en minúsculas (07-12-2016), un punto del debate que empieza como el Boletín y la
+   numeración C.R./C.L.P.R. de la Comisión Legislativa Permanente (14-11-2024, 29-01-2025).
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
 Las pruebas 2 y 3 necesitan la intranet (parlamentario.crm) o el PDF en herramientas/informes/.
@@ -78,6 +81,34 @@ def lectura_informe():
              "fila partida KURTZ/FONSECA unida")
 
 
+def formatos_poco_comunes():
+    """Falsos positivos corregidos el 10-12-2026 (DESARROLLO.md §8, punto 11)."""
+    print("4. Formatos poco comunes")
+
+    def correr(nombre):
+        d = ed.parsear(ed.leer_parrafos(DIARIOS / nombre))
+        return d, ed.controlar(d)
+
+    d, hs = correr("DIARIO 07-12-2016 III SESION ESPECIAL (intranet 249).docx")
+    chequear(sum(x.presente for x in d.portada.diputados) == 40,
+             "07-12-2016: 40 presentes de a uno por párrafo, aunque 'petersen' esté en minúsculas")
+    chequear(sum(h.codigo == "ASISTENCIA_FORMATO" for h in hs) == 2,
+             "07-12-2016: 'petersen' y 'CHAS ROuBINEAU' -> ASISTENCIA_FORMATO")
+    chequear(not any(h.codigo == "QUORUM" and h.gravedad == "ERROR" for h in hs),
+             "07-12-2016: quórum 37 con 40 listados es REVISAR, no ERROR")
+    chequear(not d.portada.comision_permanente,
+             "07-12-2016: nombrar a la Comisión Permanente en el sumario no la vuelve sesión de la Comisión")
+    d, _ = correr("CLP II REUNION II SESION 29-01-2025.docx")
+    chequear(d.portada.comision_permanente, "29-01-2025: la reunión de la Comisión Permanente se sigue reconociendo")
+    d, hs = correr("CLP 1 SESION 1 REUNION 14 NOV 2024.docx")
+    chequear(d.fin_debate == 39 and d.inicio_boletin == 40 and not any(h.codigo == "ZONA_CIERRE" for h in hs),
+             "14-11-2024: 'BOLETÍN … Y CUMPLIMIENTO DEL OBJETIVO' es un punto del debate, no el Boletín")
+    d, hs = correr("CLP II REUNION II SESION 29-01-2025.docx")
+    chequear([s.clave for s in d.sanciones] == [("C.L.P.R", "", 1, "2024/25")]
+             and not any(h.codigo == "VER_ILEGIBLE" for h in hs),
+             "29-01-2025: la resolución C.R./C.L.P.R. 01-2024/25 se lee en el Apéndice y en su remisión")
+
+
 def web():
     print("3. Web completa (AppTest)")
     try:
@@ -113,5 +144,6 @@ if __name__ == "__main__":
     asistencia()
     lectura_informe()
     web()
+    formatos_poco_comunes()
     print(f"\n{'TODO OK' if not fallas else f'{len(fallas)} FALLA(S)'}")
     sys.exit(1 if fallas else 0)

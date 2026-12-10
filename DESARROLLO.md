@@ -40,6 +40,7 @@ El corpus con que se calibró:
 | `herramientas/probar.py` | Pruebas de humo (asistencia fabricada, lectura del informe 402, web completa) | corpus + intranet o caché |
 | `herramientas/calibrar_informes.py` | Baja informes, los cruza con sus diarios por fecha, escribe la corrida | corpus |
 | `herramientas/comparar_corridas.py` | Diferencias entre dos corridas CSV, hallazgo por hallazgo | — |
+| `herramientas/reporte_errores.py` | Escribe `reportes/errores_diarios.md`: los errores de cada diario, por fecha, desde las dos corridas de referencia | corpus (fecha y nombre de cada sesión) |
 | `herramientas/proponer_padron.py` | Propone el padrón desde las portadas y lo compara con el actual (no lo sobrescribe) | corpus |
 | `app.py`, `appV2.py`, `vt.py`, `vtV2.py` | Scripts anteriores (copete vs proyecto, título vs dictamen). No se tocaron. Ver ESTRUCTURA_DIARIO.md §7 | — |
 
@@ -80,7 +81,8 @@ anotar_docx(origen, hallazgos) ──▶ .docx con un comentario de Word por pá
   automático (`ps`), pero `d.parrafos` es la lista completa (`todos`), donde `d.parrafos[i].i == i`.
   Cortar `ps[:fin]` con un `fin` que es un `Parrafo.i` fue el bug de los 42 presentes: siempre
   filtrar por `p.i < fin`.
-- **Clave de una sanción**: `("D"|"R"|"C", "S/T"|"", número, "2026/27")` o `("LEY", "VIII", 121)`.
+- **Clave de una sanción**: `("D"|"R"|"C"|"C.L.P.R", "S/T"|"", número, "2026/27")` o `("LEY", "VIII", 121)`.
+  `C.L.P.R` es una resolución de la Comisión Legislativa Permanente (`C.R./C.L.P.R. 01-2024/25`).
   Remisiones, Apéndice e informe se comparan por esta clave (`_clave()`), nunca por texto.
 - **Expediente canónico**: `"D-70923/26"` (`expte()`), sin ceros a la izquierda en el número.
 - **`d.fecha_sesion()`** decide qué padrón aplica y con qué informe se empareja: moda de "Dada en
@@ -115,6 +117,10 @@ Cada una salió de medir el corpus. Antes de cambiarlas, volver a medir.
 | Naturaleza de la declaración = **conjunto** tomado del encabezado de la frase; alerta sólo si no comparten ninguna | "beneplácito y reconocimiento" frente a "reconocimiento" está bien |
 | Umbral de tema `INF_TEMA` = 45% de palabras del informe presentes en la sanción | En las sanciones correctas el mínimo medido es 82% |
 | Autores del informe: un segmento que se puede cortar en nombres del padrón está bien | Los saltos de línea se pierden ("MÉNDEZ ASÓN VAIDER"); "FIEGE / WUTZKE" es un apellido |
+| En una lista de asistencia de **un nombre por párrafo**, un apellido mal escrito no corta la lista: se lee y se avisa (`ASISTENCIA_FORMATO`). Sólo en ese formato: en el de un párrafo con todos los nombres, el corte sigue igual | 07-12-2016: `petersen, Jorge Rubén` cortaba la lista y se leían 26 de 40; daba un `QUORUM` ERROR falso y 15 `ORADOR_DESCONOCIDO` de más |
+| El Boletín empieza **después del cierre**: un encabezado "BOLETÍN DE ASUNTOS ENTRADOS…" seguido de un "Era la hora" es un punto del debate | Comisión Permanente, 14-11-2024: "BOLETÍN DE ASUNTOS ENTRADOS Y CUMPLIMIENTO DEL OBJETIVO DE LA SESIÓN" dejaba el cierre afuera (`ZONA_CIERRE` falso) |
+| `C.R./C.L.P.R.` es un tipo de sanción propio (resolución de la Comisión Permanente), no se lee como C.R./R. | 29-01-2025: no se leía la sanción del Apéndice ni su remisión (`VER_ILEGIBLE` falso). Como C.R./R. chocaría con la Resolución 1 de la Cámara del mismo período |
+| Nombrar a la Comisión Permanente en un **sumario** ("…Pág. 38") no hace que la sesión sea de la Comisión | 07-12-2016: la "Integración Comisión Legislativa Permanente" del sumario la hacía pasar por sesión de la Comisión |
 
 ---
 
@@ -155,10 +161,9 @@ Cada hallazgo que **desaparece** es un falso positivo corregido o un control rot
 cuál. Si el cambio es bueno, reemplazar las corridas de referencia por las nuevas y actualizar las
 cifras de ESTRUCTURA_DIARIO.md.
 
-Referencia de diarios al 10-12-2026: 56 diarios, 846 hallazgos, 42 diarios con al menos un ERROR.
-Dos de esos 42 son falsos positivos conocidos del parser (§8, punto 11): sin ellos son 40, los mismos
-de la calibración sobre 53. Referencia de informes al 28-09-2026: 31 sesiones cruzadas, 2.672
-sanciones informadas, 2.591 (97%) sin observaciones.
+Referencia al 10-12-2026: 56 diarios, 829 hallazgos, 40 diarios con al menos un ERROR · 31 sesiones
+cruzadas, 2.672 sanciones informadas, 2.591 (97%) sin observaciones. Después de reemplazar las
+corridas de referencia, regenerar el reporte por diario: `python herramientas\reporte_errores.py`.
 
 ### Trampas del entorno
 
@@ -181,7 +186,7 @@ sanciones informadas, 2.591 (97%) sin observaciones.
 | Se confirma la fecha real de un reemplazo | Corregirla en el padrón (hoy están inferidas entre dos sesiones: ESTRUCTURA_DIARIO.md §10) |
 | Cambia el formato del diario (nuevo estilo, nuevo encabezado) | Correr la corrida completa sobre el diario nuevo y mirar `ZONA_*`, `ESTILO`, `EXPTE_NIVEL`, `PUNTO_SALTO`: son los primeros en delatar un cambio de formato |
 | Cambia el formato del informe de sesión | `python informe_sesion.py <N>` lista las filas leídas: comparar con el PDF |
-| Cada tanto | Sumar los diarios nuevos al corpus y regenerar las corridas de referencia |
+| Cada tanto | Sumar los diarios nuevos al corpus, regenerar las corridas de referencia y el reporte (`reporte_errores.py`). Revisar a mano los ERROR de los diarios nuevos: un formato poco común puede dar falsos positivos (así aparecieron los de §4 del 10-12-2026) |
 
 ---
 
@@ -209,22 +214,10 @@ Ordenado por lo que más rinde.
    zonas y la clave de sanción podrían reemplazar lógica duplicada en `loaders.py` /
    `indexar_diarios.py`.
 10. Renombrar `hallazgos_50_diarios.csv` (hoy son 56) cuando no haya referencias al nombre viejo.
-11. **Falsos positivos en formatos poco comunes.** Aparecieron al sumar 3 diarios en oct-nov 2026 y
-    están en la corrida de referencia: al corregirlos, `comparar_corridas.py` los va a mostrar como
-    desaparecidos, que es lo esperado.
-    - **Asistencia con un nombre por párrafo** (III Sesión Especial, 07-12-2016). La lista termina en
-      el primer párrafo que no es "APELLIDO, Nombres", y la errata `petersen, Jorge Rubén` (apellido
-      en minúsculas, ésa sí real) la corta: se leen 26 de los 40 listados. Da un `QUORUM` ERROR falso
-      ("declara 37; la portada lista sólo 26"), `ASISTENCIA_TOTAL` y 24 `ORADOR_DESCONOCIDO`. Además,
-      el padrón empieza en 2021: en 2016 la asistencia sólo se controla por cantidad.
-    - **Encabezado del debate que empieza como el Boletín** (Comisión Legislativa Permanente,
-      14-11-2024). El punto 3, "BOLETÍN DE ASUNTOS ENTRADOS Y CUMPLIMIENTO DEL OBJETIVO DE LA SESIÓN"
-      (p.37), se toma como inicio del Boletín; el real es "BOLETÍN DE ASUNTOS ENTRADOS Nº 1" (p.40).
-      El cierre "- Era la hora 12 y 02." (p.39) queda afuera del debate y sale un `ZONA_CIERRE` ERROR
-      falso.
-    - **Numeración de la Comisión Permanente** (29-01-2025). `C.R./C.L.P.R. 01-2024/25` no se
-      reconoce como clave de sanción y da `VER_ILEGIBLE`. Falta confirmar si es la forma correcta de
-      numerar sus resoluciones; si lo es, agregarla a `_clave()`.
+11. **Diarios anteriores a 2021.** El padrón empieza el 10-12-2021: en el diario del 07-12-2016 la
+    asistencia sólo se controla por cantidad, y su portada ("24ta Reunión · 3ra Sesión Especial") no
+    se lee, así que no se controla el número de sesión. Si se suman más diarios viejos, extender el
+    padrón y `RE_PORT_SESION`.
 
 ---
 

@@ -429,6 +429,7 @@ Gravedad:
 | `DIPUTADO_REPETIDO` | ERROR | nadie figura dos veces en la misma lista (identificado contra el padrón, no por el texto exacto) | 0 |
 | `ASISTENCIA_AJENO` | ERROR | todos los listados están en funciones ese día; si el mandato ya venció, lo dice (plantilla vieja) | 0 |
 | `ASISTENCIA_NOMBRE` | ERROR / AVISO | apellido mal escrito ("ZALEZAK") → ERROR; nombres incompletos ("RÍOS, Walter") → AVISO | 1 / 1 |
+| `ASISTENCIA_FORMATO` | AVISO | en una lista de un nombre por párrafo, el apellido no está en mayúsculas ("petersen, Jorge Rubén"): se lee igual y se avisa | 0 (2 en el diario del 07-12-2016, sumado después) |
 | `ASISTENCIA_TOTAL` | AVISO (REVISAR sin padrón) | hay bancas vacantes ese día según el padrón; sin padrón, presentes + ausentes ≠ 40 | 5 (la vacante de 2024) |
 | `PRESIDENTE` | REVISAR | quien preside figura entre las autoridades de la portada | 1 |
 | `ORADOR_AUSENTE` | ERROR | habla alguien listado como ausente | 4 en 3 diarios |
@@ -461,9 +462,10 @@ Gravedad:
 **40 de los 53 diarios archivados tienen al menos un ERROR.** Los controles `INF_*` del cruce
 con el Informe de Sesión están en la sección 6.
 
-Las cifras de esta tabla son de la calibración sobre 53 diarios (28-09-2026). La corrida de
-referencia se regeneró el 10-12-2026 con 3 diarios más (56): da 42 con ERROR, pero los dos nuevos
-son falsos positivos del parser con formatos poco comunes (DESARROLLO.md §8, punto 11).
+Las cifras de esta tabla son de la calibración sobre 53 diarios (28-09-2026). El 10-12-2026 se
+sumaron 3 diarios (56) y se corrigió el parser para sus formatos (DESARROLLO.md §4): siguen siendo
+40 con ERROR. El detalle diario por diario está en
+[reportes/errores_diarios.md](reportes/errores_diarios.md).
 
 ### Errores reales encontrados (verificados en el documento)
 

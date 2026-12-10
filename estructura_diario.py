@@ -255,6 +255,9 @@ RE_PORT_PERIODO = re.compile(r"^(?P<num>[IVXLC]+)\s+Per[ií]odo\s+Legislativo", 
 RE_PORT_FECHA = re.compile(r"^(?P<d>\d{1,2})\s*(?:de)?\s+(?P<m>[a-záéíóú]+)\s+de\s+(?P<a>\d{4})\s*$", re.I)
 RE_PORT_CARGO = re.compile(r"^(?P<cargo>Presidencia|Vicepresidente\s+\w+)\s*:\s*(?P<nombre>[^.]+)", re.I)
 RE_COMISION_PERMANENTE = re.compile(r"Comisi[oó]n\s+Legislativa\s+Permanente", re.I)
+# Entrada de un sumario de portada: "8.- Integración Comisión Legislativa Permanente. ……Pág. 38"
+# (07-12-2016). Nombra a la Comision sin que la sesion sea de la Comision.
+RE_ENTRADA_SUMARIO = re.compile(r"P[áa]g\s*\.|\.{4,}|…{2,}", re.I)
 RE_PRESENTES = re.compile(r"^\s*Diputad[oa]s\s+Presentes\s*:?\s*$", re.I)
 RE_AUSENTES = re.compile(r"^\s*Diputad[oa]s\s+Ausentes\s*:?\s*$", re.I)
 # "ALVEZ, Blanca Ester" — apellido en mayuscula sostenida, nombres capitalizados
@@ -262,6 +265,12 @@ RE_AUSENTES = re.compile(r"^\s*Diputad[oa]s\s+Ausentes\s*:?\s*$", re.I)
 RE_PERSONA = re.compile(
     r"(?P<apellido>[A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ'\s]{1,40}?)\s*,\s*"
     r"(?P<nombres>[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+(?:\s+(?:del?\s+)?[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+){0,3})")
+# Formato viejo, un nombre por parrafo (07-12-2016), con el apellido mal escrito: "petersen, Jorge
+# Rubén", "CHAS ROuBINEAU, Roberto Agustín". RE_PERSONA no lo reconoce y la lista se cortaba ahi:
+# se leian 26 de 40 presentes. Solo se usa dentro de una lista de un nombre por parrafo.
+RE_PERSONA_SOLA = re.compile(
+    r"^\s*(?P<apellido>[^\W\d_]+(?:[\s'][^\W\d_]+){0,3})\s*,\s*"
+    r"(?P<nombres>[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+(?:\s+(?:del?\s+)?[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+){0,3})\s*[.;]?\s*$")
 
 # Acotacion de apertura: "- En Posadas, a los cuatro días del mes de junio del año dos mil
 # veintiséis, siendo la hora 18, dice el:"
@@ -307,8 +316,9 @@ RE_ERA_LA_HORA = re.compile(r"^\s*-?\s*Era\s+la\s+hora\s+(?P<h>\d{1,2})(?:\s*(?:
 # "*Ver en Apéndice C.R./D. S/T. 121-2024/25" "*Ver LEY VII - N.° 104, en Apéndice."
 # "VER RESOLUCÍON C.R./R. 08-2026/27, en apéndice"
 RE_VER = re.compile(r"\bver\b.{0,60}?ap[ée]ndice|\bver\b\s+(?:ley|declaraci|resoluci|resoluc|c\.\s*r\.)", re.I)
+# "C.R./C.L.P.R. 01-2024/25": resolucion de la Comision Legislativa Permanente (29-01-2025)
 RE_CLAVE_CR = re.compile(
-    r"c\.?\s*r\.?\s*/\s*(?P<tipo>[DRC])\s*[.\-]?\s*(?P<st>S\s*/\s*T\.?)?\s*(?P<num>\d{1,4})\s*[-–/]\s*(?P<per>\d{4}\s*/\s*(?:\d{2})?\d{2})", re.I)
+    r"c\.?\s*r\.?\s*/\s*(?P<tipo>C\.?\s*L\.?\s*P\.?\s*R|[DRC])\s*[.\-]?\s*(?P<st>S\s*/\s*T\.?)?\s*(?P<num>\d{1,4})\s*[-–/]\s*(?P<per>\d{4}\s*/\s*(?:\d{2})?\d{2})", re.I)
 # "LEY VII - N.° 104" / "Ley NºVIII-121" / "Ley N° XXIV N° 87" / "LEY VI - N.°358"
 RE_CLAVE_LEY = re.compile(
     r"\bley\s+(?:N\s*[.°º]*\s*)?(?P<rama>[IVXLC]{1,6})\s*[-–]?\s*(?:N\s*[.°º]*\s*°?\s*)?(?P<num>\d{1,4})", re.I)
@@ -359,6 +369,7 @@ class Persona:
     nombres: str
     presente: bool
     i: int | None = None                # parrafo de la lista donde figura
+    formato_ok: bool = True             # False: apellido mal escrito ("petersen, Jorge Rubén")
 
 
 @dataclass
@@ -494,7 +505,10 @@ def _periodo(per):
 def _clave(texto):
     m = RE_CLAVE_CR.search(texto)
     if m:
-        return (m.group("tipo").upper(), "S/T" if m.group("st") else "",
+        tipo = m.group("tipo").upper()
+        if len(tipo) > 1:                   # "C.L.P.R" escrito con o sin puntos y espacios
+            tipo = "C.L.P.R"
+        return (tipo, "S/T" if m.group("st") else "",
                 int(m.group("num")), _periodo(m.group("per")))
     m = RE_CLAVE_LEY.search(texto)
     if m:
@@ -512,11 +526,12 @@ def _es_lista_personas(t):
 def _portada(ps, fin):
     p = Portada()
     estado = None
+    ultimo_solo = False                 # el parrafo anterior de la lista era un nombre solo
     # fin es un indice de parrafo (Parrafo.i), no una posicion en ps: ps viene sin el INDICE
     # automatico, y cortar por posicion leia cientos de parrafos del debate.
     for par in [x for x in ps if x.i < fin]:
         t = par.texto
-        if estado is None and RE_COMISION_PERMANENTE.search(t):
+        if estado is None and RE_COMISION_PERMANENTE.search(t) and not RE_ENTRADA_SUMARIO.search(t):
             p.comision_permanente = True
         if m := RE_PORT_SESION.match(t):
             p.sesion_num, p.sesion_clase = romano(m.group("num")), m.group("clase").capitalize()
@@ -529,13 +544,21 @@ def _portada(ps, fin):
         elif (m := RE_PORT_CARGO.match(t)) and not estado:
             p.autoridades[m.group("cargo").strip()] = m.group("nombre").strip()
         elif RE_PRESENTES.match(t):
-            estado = True
+            estado, ultimo_solo = True, False
         elif RE_AUSENTES.match(t):
-            estado = False
+            estado, ultimo_solo = False, False
         elif estado is not None:
+            # Lista de un nombre por parrafo: un apellido mal escrito no la corta (se avisa)
+            if (ultimo_solo and (ms := RE_PERSONA_SOLA.match(t))
+                    and not RE_PERSONA.fullmatch(t.strip(" .;"))):
+                p.diputados.append(Persona(" ".join(ms.group("apellido").upper().split()),
+                                           ms.group("nombres").strip(" ."), estado, par.i,
+                                           formato_ok=False))
+                continue
             if not _es_lista_personas(t):
                 estado = None               # termino la lista
                 continue
+            ultimo_solo = RE_PERSONA.fullmatch(t.strip(" .;")) is not None
             for m in RE_PERSONA.finditer(t):
                 p.diputados.append(Persona(" ".join(m.group("apellido").split()),
                                            m.group("nombres").strip(" ."), estado, par.i))
@@ -590,7 +613,15 @@ def parsear(ps: list[Parrafo]) -> Diario:
 
     # Hasta 160: desde ago-2026 el titulo trae la sesion ("BOLETÍN DE ASUNTOS ENTRADOS N° 10
     # X SESIÓN ORDINARIA - LIV PERÍODO LEGISLATIVO - XII REUNIÓN"), unos 95 caracteres.
-    inicio_boletin = next((p.i for p in desde(ini) if RE_BOLETIN.match(p.texto) and len(p.texto) < 160), None)
+    # El Boletin va despues del cierre: un encabezado "BOLETÍN DE ASUNTOS ENTRADOS…" seguido de un
+    # "- Era la hora" es un punto del debate ("BOLETÍN DE ASUNTOS ENTRADOS Y CUMPLIMIENTO DEL
+    # OBJETIVO DE LA SESIÓN", Comision Legislativa Permanente, 14-11-2024). Si todos lo son, el primero.
+    candidatos = [p.i for p in desde(ini) if RE_BOLETIN.match(p.texto) and len(p.texto) < 160]
+    inicio_boletin = next(
+        (c for k, c in enumerate(candidatos)
+         if not any(RE_ERA_LA_HORA.match(p.texto)
+                    for p in desde(c, candidatos[k + 1] if k + 1 < len(candidatos) else None))),
+        candidatos[0] if candidatos else None)
     inicio_sanciones = next((p.i for p in desde(inicio_boletin or ini)
                              if RE_SANCIONES.match(p.texto) and len(p.texto) < 90), None)
     tope = inicio_boletin or inicio_sanciones or len(todos)
@@ -877,6 +908,11 @@ def controlar(d: Diario, padron: list[Mandato] | None = None) -> list[Hallazgo]:
     # ── Asistencia ───────────────────────────────────────────────────────────────────────
     n_pres = sum(1 for x in P.diputados if x.presente)
     n_aus = sum(1 for x in P.diputados if not x.presente)
+    for x in P.diputados:
+        if not x.formato_ok:
+            add("ASISTENCIA_FORMATO", "AVISO", x.i, f"'{d.parrafos[x.i].texto.strip()}' en "
+                f"{'Presentes' if x.presente else 'Ausentes'}: el apellido va en mayúsculas "
+                f"('{x.apellido}, {x.nombres}')")
     asis = asistencia(d, padron) if P.diputados and padron else None
     if asis:
         # Checklist contra el padron: cada diputado en funciones figura UNA vez, presente o
@@ -1045,7 +1081,8 @@ def controlar(d: Diario, padron: list[Mandato] | None = None) -> list[Hallazgo]:
         if r.clave is None:
             add("VER_ILEGIBLE", "REVISAR", r.i, f"Remisión sin número reconocible: '{r.texto[:70]}'")
             continue
-        tipo_ok = {"LEY": "ley", "D": "declaraci", "R": "resoluc", "C": "comunicaci"}[r.clave[0]]
+        tipo_ok = {"LEY": "ley", "D": "declaraci", "R": "resoluc", "C": "comunicaci",
+                   "C.L.P.R": "resoluc"}[r.clave[0]]
         if r.tipo_dicho and not r.tipo_dicho.startswith(tipo_ok):
             add("VER_TIPO", "ERROR", r.i, f"Dice '{r.tipo_dicho}…' pero el número es de {_fmt(r.clave)}")
         if re.search(r"\d{4}\s*/\s*\d{4}", r.texto):
@@ -1241,6 +1278,7 @@ CATALOGO = {
     "ASISTENCIA_FALTA": "Un diputado en funciones (padrón) no figura ni en Presentes ni en Ausentes.",
     "ASISTENCIA_AJENO": "Figura en la asistencia alguien que no está en funciones en la fecha de la sesión (plantilla vieja, errata, persona equivocada).",
     "ASISTENCIA_NOMBRE": "Apellido o nombres escritos distinto que en el padrón (ERROR si es errata del apellido).",
+    "ASISTENCIA_FORMATO": "Un nombre de la asistencia no sigue el formato 'APELLIDO, Nombres': el apellido no está en mayúsculas.",
     "PRESENTE_Y_AUSENTE": "Un diputado figura a la vez en Presentes y en Ausentes.",
     "DIPUTADO_REPETIDO": "Un diputado figura dos veces en la misma lista de asistencia.",
     "EXPTE_NIVEL": "Un 'EXPTE. D-…' del Boletín no está en Título 3: no sale en el índice ni en los marcadores del PDF.",

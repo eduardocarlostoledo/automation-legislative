@@ -8,7 +8,7 @@ Parlamentarios (PDF o su número en la intranet). La herramienta:
 
 1. Reconoce la estructura del documento (portada, apertura, puntos, oradores, remisiones
    "*Ver", Boletín, Apéndice de sanciones).
-2. Corre **60 controles** de coherencia interna y externa (47 sobre el diario, 13 de cruce con el informe).
+2. Corre **61 controles** de coherencia interna y externa (48 sobre el diario, 13 de cruce con el informe).
 3. Da un **veredicto** ("listo / no listo para la firma"), la **lista numerada de hallazgos**
    con el párrafo donde está cada uno, un **CSV para Excel** y una **copia del .docx con cada
    hallazgo como comentario de Word al margen**. El texto del diario no se modifica.
@@ -147,6 +147,9 @@ python herramientas\comparar_corridas.py hallazgos_informes_sesion.csv $env:TEMP
 
 # Proponer un padrón desde las portadas (escribe padron_propuesto.json; NO pisa el padrón real)
 python herramientas\proponer_padron.py --diarios C:\ruta\diarios
+
+# Reporte de los errores de cada diario (reportes\errores_diarios.md), desde las dos corridas de referencia
+python herramientas\reporte_errores.py
 ```
 
 ---
@@ -203,7 +206,7 @@ sequenceDiagram
 |---|---|---|
 | 1 | [revisor_diario.py:32](revisor_diario.py#L32) | `st.set_page_config`: título, ícono y diseño ancho (tiene que ser la primera llamada a `st`) |
 | 2 | [revisor_diario.py:35-57](revisor_diario.py#L35-L57) | Define las tres funciones cacheadas: `informe_pdf`, `analizar`, `docx_anotado` |
-| 3 | [revisor_diario.py:68](revisor_diario.py#L68) | Barra lateral: el catálogo de los 60 controles, uno por expander |
+| 3 | [revisor_diario.py:68](revisor_diario.py#L68) | Barra lateral: el catálogo de los 61 controles, uno por expander |
 | 4 | [revisor_diario.py:80-85](revisor_diario.py#L80-L85) | Dos columnas: uploader del .docx · uploader del PDF + campo "número / URL" |
 | 5 | [revisor_diario.py:87-91](revisor_diario.py#L87-L91) | Sin diario: mensaje de ayuda y `st.stop()` (el resto del script no corre) |
 | 6 | [revisor_diario.py:93-100](revisor_diario.py#L93-L100) | Resuelve el informe: **PDF subido > número/URL**. Si la intranet falla, muestra el error y sigue sin informe |
@@ -450,14 +453,14 @@ lista para pegar: `falta '*Ver Comunicación C.R./C. 7-2026/27, en Apéndice'`.
 
 ## 6. Catálogo de controles (resumen)
 
-60 controles en total. La tabla completa, con la regla exacta y cuántas veces disparó en el
+61 controles en total. La tabla completa, con la regla exacta y cuántas veces disparó en el
 corpus, está en [ESTRUCTURA_DIARIO.md §5 y §6](ESTRUCTURA_DIARIO.md). También se ven en la barra
 lateral de la web.
 
 | Familia | Códigos | Qué responde |
 |---|---|---|
 | Identidad de la sesión | `FECHA`, `FECHA_SANCION`, `NUMERO_SESION`, `CLASE_SESION`, `PERIODO` | ¿Portada, apertura y sanciones hablan de la misma sesión? |
-| Asistencia y quórum | `QUORUM`, `ASISTENCIA_FALTA`, `ASISTENCIA_AJENO`, `ASISTENCIA_NOMBRE`, `ASISTENCIA_TOTAL`, `PRESENTE_Y_AUSENTE`, `DIPUTADO_REPETIDO` | ¿Cada diputado en funciones figura una sola vez y nadie de afuera? |
+| Asistencia y quórum | `QUORUM`, `ASISTENCIA_FALTA`, `ASISTENCIA_AJENO`, `ASISTENCIA_NOMBRE`, `ASISTENCIA_FORMATO`, `ASISTENCIA_TOTAL`, `PRESENTE_Y_AUSENTE`, `DIPUTADO_REPETIDO` | ¿Cada diputado en funciones figura una sola vez y nadie de afuera? |
 | Oradores | `PRESIDENTE`, `ORADOR_AUSENTE`, `ORADOR_DESCONOCIDO`, `ORADOR_FORMATO`, `PALABRA_OTRO`, `PALABRA_GENERO` | ¿Quien habla podía hablar, y es a quien se le dio la palabra? |
 | Numeración y estructura | `PUNTO_SALTO`, `PUNTO_REPETIDO`, `SUBPUNTO_SALTO`, `SUBPUNTO_CONTINUA`, `SEPARADOR`, `ESTILO`, `ZONA_*`, `CIERRE_*`, `HORA_CIERRE` | ¿El esqueleto del documento está completo y bien numerado? |
 | Índice y Boletín | `INDICE_FALTA`, `INDICE_SOBRA`, `INDICE_TITULO`, `EXPTE_NIVEL`, `EXPTE_INDICE` | ¿El índice automático refleja el cuerpo? |
@@ -474,8 +477,9 @@ Algunos errores reales que encontró en el archivo (verificados en los documento
   declaraciones distintas.
 - 21-08-2025: la asistencia lista 39 personas; falta una diputada en funciones desde mayo de 2025.
 
-**Resultado sobre el corpus: 40 de 53 diarios archivados tienen al menos un ERROR**; el 97% de las
-sanciones informadas coincide con el diario sin observaciones.
+**Resultado sobre el corpus: 40 de los 56 diarios archivados tienen al menos un ERROR**; el 97% de
+las sanciones informadas coincide con el diario sin observaciones. El detalle diario por diario, para
+corregirlos o informarlos, está en [reportes/errores_diarios.md](reportes/errores_diarios.md).
 
 ---
 
@@ -507,11 +511,11 @@ En la web, este diario da **"🟡 Sin errores bloqueantes — 2 puntos para revi
 
 | Componente | Líneas | Contenido |
 |---|---:|---|
-| `estructura_diario.py` | 1.370 | Lectura robusta del .docx, 15 dataclasses, parser de zonas, padrón, 47 controles, comentarios de Word, CLI |
-| `informe_sesion.py` | 484 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
+| `estructura_diario.py` | 1.408 | Lectura robusta del .docx, 15 dataclasses, parser de zonas, padrón, 48 controles, comentarios de Word, CLI |
+| `informe_sesion.py` | 485 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
 | `revisor_diario.py` | 319 | Web: veredicto, 5 pestañas, descargas |
-| `herramientas/*.py` | 372 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón |
-| **Total del revisor** | **≈ 2.550** | ~50 expresiones regulares compiladas, 60 códigos de control |
+| `herramientas/*.py` | 648 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reporte de errores |
+| **Total del revisor** | **≈ 2.860** | 52 expresiones regulares compiladas, 61 códigos de control |
 | Documentación | ≈ 950 | `ESTRUCTURA_DIARIO.md`, `DESARROLLO.md`, `CAMBIOS.md` |
 
 ### 8.2 Dónde estuvo lo difícil
@@ -544,7 +548,7 @@ Medido sobre el diario de muestra (3.385 párrafos, 4,3 MB):
 |---|---:|
 | `leer_parrafos` (abrir el .docx con python-docx/lxml) | 0,49 s |
 | `parsear` | 0,05 s |
-| `controlar` (47 controles) | 0,01 s |
+| `controlar` (48 controles) | 0,01 s |
 | `anotar_docx` (generar la copia con comentarios) | 0,66 s |
 | `leer_informe` (PDF del informe 402, 57 filas, pdfplumber) | **11,4 s** |
 
@@ -555,7 +559,7 @@ se paga la primera vez por cada informe.
 
 ## 9. Ventajas
 
-- **Detecta errores reales que pasaban a la firma.** 40 de 53 diarios archivados tenían al menos un
+- **Detecta errores reales que pasaban a la firma.** 40 de 56 diarios archivados tenían al menos un
   ERROR, varios de ellos de fondo (texto de otra sanción, sanciones faltantes, asistencia incompleta).
 - **Calibrado con datos, no con suposiciones.** Cada regla y cada umbral tiene detrás una cifra
   medida sobre el archivo; las corridas de referencia permiten ver el efecto de cualquier cambio.
@@ -667,8 +671,9 @@ Ordenadas por relación beneficio / esfuerzo.
 | `fase1-*.txt` | Análisis exploratorio (jul-2026) del diario del 15-06-2023 y su PDF: estilos, macroestructura, segmentos, oradores, mapa de páginas .docx → PDF y fuentes del PDF. Varios están en Windows-1252, no en UTF-8 |
 | `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
 | `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
-| `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`; `informes/` = caché de PDFs |
-| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (regenerada el 10-12-2026; tiene dos falsos positivos conocidos, ver [DESARROLLO.md §8](DESARROLLO.md)) |
+| `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`, `reporte_errores.py`; `informes/` = caché de PDFs |
+| `reportes/errores_diarios.md` | **Los errores de cada diario**, por fecha, para corregirlos o informarlos. Se regenera con `reporte_errores.py` |
+| `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (regenerada el 10-12-2026) |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes |
 | `ESTRUCTURA_DIARIO.md` | **Qué** se controla: zonas, patrones, catálogo, cifras y errores reales |
 | `DESARROLLO.md` | **Cómo** está hecho: invariantes, decisiones, cómo agregar y verificar un control |
