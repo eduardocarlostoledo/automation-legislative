@@ -1,0 +1,39 @@
+﻿informe;fecha;sesion;sanciones;diario;estado;coinciden;revisar;error
+365;2024-10-10;XVII Sesión Ordinaria;91;XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;cruzado;88;3;0
+366;2024-10-17;XVIII Sesión Ordinaria;64;XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;cruzado;62;1;1
+367;2024-10-24;XIX Sesión Ordinaria;81;XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;cruzado;81;0;0
+368;2024-10-31;XX Sesión Ordinaria;155;ULTIMA ORDINARIA 31-10-2024.docx;cruzado;153;2;0
+369;2024-12-10;III Sesión Especial;12;;no hay un diario de esa fecha en el corpus;;;
+370;;;1;;no se leyó la fecha del encabezado del informe;;;
+371;2025-05-08;II Sesión Especial;48;I ORDINARIA 08-05-2025 FINAL.docx;cruzado;43;2;3
+372;2025-05-15;II Sesión Ordinaria;178;II ORDINARIA 15 MAYO 2025.docx;cruzado;167;9;2
+373;2025-06-26;III Sesión Ordinaria;229;Diario D 250626 final.docx;cruzado;218;5;6
+374;2025-07-03;IV Sesión Ordinaria;109;VI ORDINARIA VI REUNION 03 07 2025.docx;cruzado;104;4;1
+375;2025-07-10;V Sesión Ordinaria;161;V ORDINARIA VII REUNION 10 JUL 2025.docx;cruzado;157;4;0
+376;2025-08-21;VI Sesión Ordinaria;35;Diario VT- 21-08-2025  COMPLETO.docx;cruzado;30;5;0
+377;2025-08-28;VII Sesión Ordinaria;89;VII ORDINARIA 28 08 25.docx;cruzado;89;0;0
+378;2025-09-04;VIII Sesión Ordinaria;158;VIII ORDINARIA 04 09 25.docx;cruzado;148;0;10
+379;2025-09-11;IX Sesión Ordinaria;90;Diario D 250911 COMPLETO TERMINADO.docx;cruzado;88;1;1
+380;2025-09-18;X Sesión Ordinaria;78;D 250918 COMPLETO TERMINADO.docx;cruzado;76;2;0
+381;2025-09-25;XI Sesión Ordinaria;85;D 250925 COMPLETO TERMINADO.docx;cruzado;85;0;0
+382;2025-10-02;XII Sesión Ordinaria;84;Diario  251002 COMPLETO TERMINADO.docx;cruzado;83;1;0
+383;2025-10-09;XIII Sesión Ordinaria;148;DIARIO 251009 COMPLETO TERMINADO.docx;cruzado;145;2;1
+384;2024-09-26;XV Sesión Ordinaria;71;XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;cruzado;69;1;1
+385;2025-12-10;III Sesión Especial;13;;no hay un diario de esa fecha en el corpus;;;
+386;;;1;;no se leyó la fecha del encabezado del informe;;;
+387;2026-05-07;II Sesión Especial;15;07 MAY 2026 ORDINARIA.docx;cruzado;13;2;0
+388;2026-05-14;II Sesión Ordinaria;78;IV ORDINARIA 14 MAY 2026.docx;cruzado;77;1;0
+389;2026-05-21;III Sesión Ordinaria;151;Diario  21-05-26 TERMINADO.docx;cruzado;148;2;1
+390;2026-05-14;II Sesión Ordinaria;78;;fecha repetida: ya se cruzó el informe 388;;;
+391;2026-05-28;IV Sesión Ordinaria;51;Diario 28-05-2026 TERMINADO.docx;cruzado;51;0;0
+392;2026-06-04;V Sesión Ordinaria;41;Diario 04-06-2026 TERMINADO.docx;cruzado;41;0;0
+393;2026-06-11;VI Sesión Ordinaria;49;Diario 110626 TERMINADO EDUARDO.docx;cruzado;49;0;0
+394;2026-06-18;VII Sesión Ordinaria;41;DIARIO VT 18-06-2026.docx;cruzado;39;0;2
+395;2026-06-25;VIII Sesión Ordinaria;37;DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;cruzado;35;1;1
+396;2026-07-02;IX Sesión Ordinaria;65;DIARIO 02-07-2026.docx;cruzado;65;0;0
+397;2026-08-13;X Sesión Ordinaria;34;DIARIO 13 08 26 VT.docx;cruzado;33;0;1
+398;2026-08-20;XI Sesión Ordinaria;42;DIARIO 20 08 26 VT.docx;cruzado;42;0;0
+399;2026-08-27;XII Sesión Ordinaria;69;DIARIO 27 08 26 VT BAE LISTO.docx;cruzado;68;1;0
+400;2026-09-03;XIII Sesión Ordinaria;45;XIII ORDINARIA 03 09 2026.docx;cruzado;44;1;0
+401;2026-09-10;XIV Sesión Ordinaria;61;;no hay un diario de esa fecha en el corpus;;;
+402;2026-09-17;XV Sesión Ordinaria;57;;no hay un diario de esa fecha en el corpus;;;

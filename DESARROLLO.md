@@ -37,10 +37,12 @@ El corpus con que se calibró:
 | `ESTRUCTURA_DIARIO.md` | Reglas: zonas, patrones, controles, cifras medidas, errores reales | — |
 | `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (el nombre quedó de cuando eran 50) | — |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes | — |
+| `hallazgos_informes_sesion.resumen.csv` | Resumen por informe de esa corrida (lo escribe `calibrar_informes.py`): sanciones, coincidencias, informes sin cruzar y por qué | — |
 | `herramientas/probar.py` | Pruebas de humo (asistencia fabricada, lectura del informe 402, web completa) | corpus + intranet o caché |
 | `herramientas/calibrar_informes.py` | Baja informes, los cruza con sus diarios por fecha, escribe la corrida | corpus |
 | `herramientas/comparar_corridas.py` | Diferencias entre dos corridas CSV, hallazgo por hallazgo | — |
-| `herramientas/reporte_errores.py` | Escribe `reportes/errores_diarios.md`: los errores de cada diario, por fecha, desde las dos corridas de referencia | corpus (fecha y nombre de cada sesión) |
+| `herramientas/reporte_errores.py` | Escribe `reportes/errores_diarios.md`: los errores de cada diario, por fecha, desde las dos corridas de referencia. Define `DEL_INFORME`: los hallazgos del cruce que son errores del propio informe, no del diario | corpus (fecha y nombre de cada sesión) |
+| `herramientas/reporte_informes.py` | Escribe `reportes/errores_informes.md`: el cruce de cada informe, los informes sin cruzar y la lista de errores de los informes para Asuntos Parlamentarios | las dos corridas de informes |
 | `herramientas/proponer_padron.py` | Propone el padrón desde las portadas y lo compara con el actual (no lo sobrescribe) | corpus |
 | `app.py`, `appV2.py`, `vt.py`, `vtV2.py` | Scripts anteriores (copete vs proyecto, título vs dictamen). No se tocaron. Ver ESTRUCTURA_DIARIO.md §7 | — |
 
@@ -163,7 +165,8 @@ cifras de ESTRUCTURA_DIARIO.md.
 
 Referencia al 10-12-2026: 56 diarios, 829 hallazgos, 40 diarios con al menos un ERROR · 31 sesiones
 cruzadas, 2.672 sanciones informadas, 2.591 (97%) sin observaciones. Después de reemplazar las
-corridas de referencia, regenerar el reporte por diario: `python herramientas\reporte_errores.py`.
+corridas de referencia, regenerar los dos reportes: `python herramientas\reporte_errores.py` y
+`python herramientas\reporte_informes.py`.
 
 ### Trampas del entorno
 
@@ -186,7 +189,7 @@ corridas de referencia, regenerar el reporte por diario: `python herramientas\re
 | Se confirma la fecha real de un reemplazo | Corregirla en el padrón (hoy están inferidas entre dos sesiones: ESTRUCTURA_DIARIO.md §10) |
 | Cambia el formato del diario (nuevo estilo, nuevo encabezado) | Correr la corrida completa sobre el diario nuevo y mirar `ZONA_*`, `ESTILO`, `EXPTE_NIVEL`, `PUNTO_SALTO`: son los primeros en delatar un cambio de formato |
 | Cambia el formato del informe de sesión | `python informe_sesion.py <N>` lista las filas leídas: comparar con el PDF |
-| Cada tanto | Sumar los diarios nuevos al corpus, regenerar las corridas de referencia y el reporte (`reporte_errores.py`). Revisar a mano los ERROR de los diarios nuevos: un formato poco común puede dar falsos positivos (así aparecieron los de §4 del 10-12-2026) |
+| Cada tanto | Sumar los diarios nuevos al corpus, regenerar las corridas de referencia y los dos reportes (`reporte_errores.py`, `reporte_informes.py`). Revisar a mano los ERROR de los diarios nuevos: un formato poco común puede dar falsos positivos (así aparecieron los de §4 del 10-12-2026) |
 
 ---
 
@@ -214,7 +217,12 @@ Ordenado por lo que más rinde.
    zonas y la clave de sanción podrían reemplazar lógica duplicada en `loaders.py` /
    `indexar_diarios.py`.
 10. Renombrar `hallazgos_50_diarios.csv` (hoy son 56) cuando no haya referencias al nombre viejo.
-11. **Diarios anteriores a 2021.** El padrón empieza el 10-12-2021: en el diario del 07-12-2016 la
+11. **Informes de la Comisión Legislativa Permanente** (n.° 370 y 386). Su encabezado ("II SESIÓN DE
+    LA COMISIÓN LEGISLATIVA PERMANENTE" y en otra línea "DÍA 7 DE ENERO DE 2026") no lo lee
+    `RE_ENC_SESION`, que espera "SESIÓN ORDINARIA - DÍA …": quedan sin fecha y no se cruzan con sus
+    diarios (29-01-2025 y 07-01-2026), que sí están en el corpus. Al corregirlo, recalibrar y revisar a
+    mano los hallazgos de esas dos sesiones.
+12. **Diarios anteriores a 2021.** El padrón empieza el 10-12-2021: en el diario del 07-12-2016 la
     asistencia sólo se controla por cantidad, y su portada ("24ta Reunión · 3ra Sesión Especial") no
     se lee, así que no se controla el número de sesión. Si se suman más diarios viejos, extender el
     padrón y `RE_PORT_SESION`.

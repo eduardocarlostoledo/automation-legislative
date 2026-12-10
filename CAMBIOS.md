@@ -29,6 +29,12 @@
   anterior).
 - `herramientas/reporte_errores.py` y `reportes/errores_diarios.md`: los errores de cada diario, por
   fecha y con el nombre del archivo, para corregirlos o informarlos.
+- `herramientas/reporte_informes.py` y `reportes/errores_informes.md`: el cruce de cada informe de
+  sesión con su diario, los informes sin cruzar (y por qué) y la lista de errores de los propios
+  informes para informar a Asuntos Parlamentarios. `calibrar_informes.py` escribe además
+  `hallazgos_informes_sesion.resumen.csv`; la corrida de hallazgos no cambia.
+- Los dos reportes separan los errores **del propio informe** (`INF_AUTOR`, `INF_TIPO`,
+  `INF_ILEGIBLE`) de las observaciones sobre el diario.
 - Etiqueta git `revisor-2026-12-10`. El respaldo del revisor pasa a esta versión:
   `respaldo/revisor_2026-12-10/` reemplaza a `respaldo/revisor_2026-12-09/`, que queda en la
   etiqueta `revisor-2026-12-09`.

@@ -30,6 +30,10 @@ DIARIOS = Path(r"C:\Users\PC\Documents\LEGIS-AI\diarios")
 ORDEN = {"ERROR": 0, "REVISAR": 1, "AVISO": 2}
 ICONO = {"ERROR": "🔴", "REVISAR": "🟡", "AVISO": "⚪"}
 CATALOGO = {**ed.CATALOGO, **isn.CATALOGO}
+# Errores del PDF del informe, no del diario ("Informe p.N: …"): autor mal escrito, SOBRE TABLAS
+# contradictorio, celda de la sanción vacía. Se informan a Asuntos Parlamentarios, no se corrigen
+# en el diario.
+DEL_INFORME = {"INF_AUTOR", "INF_TIPO", "INF_ILEGIBLE"}
 
 
 def leer(ruta):
@@ -112,7 +116,8 @@ def main():
             misma_fecha[info[f][0]].append(f)
 
     g = {f: Counter(r["gravedad"] for r in hall[f]) for f in archivos}
-    gc = {f: Counter(r["gravedad"] for r in cruce[f]) for f in archivos}
+    gc = {f: Counter(r["gravedad"] for r in cruce[f] if r["codigo"] not in DEL_INFORME) for f in archivos}
+    n_del_informe = sum(r["codigo"] in DEL_INFORME for f in archivos for r in cruce[f])
     con_error = [f for f in archivos if g[f]["ERROR"]]
     con_error_total = [f for f in archivos if g[f]["ERROR"] or gc[f]["ERROR"]]
     informes = sorted({int(r["informe"]) for rs in cruce.values() for r in rs})
@@ -134,7 +139,9 @@ def main():
       "ubicarlos en Word, subir el diario al revisor (`streamlit run revisor_diario.py`) y descargar \"Diario "
       "con los hallazgos como comentarios de Word\": cada uno queda al margen de su párrafo.")
     w("- El **cruce con el informe de sesión** compara el diario con la lista oficial de sanciones de la "
-      "Dirección de Asuntos Parlamentarios. Sus avisos son errores **del informe**, no del diario.")
+      "Dirección de Asuntos Parlamentarios. Los errores **del propio informe** (autores mal escritos, SOBRE "
+      "TABLAS contradictorio, sanciones ilegibles) no son del diario: se cuentan aparte y se listan en "
+      "[errores_informes.md](errores_informes.md).")
     w("- Algunas sesiones tienen más de un archivo (borrador y versión final): se listan todos; corregir el que "
       "va a la firma.")
     w("- Las reglas de cada control están en [ESTRUCTURA_DIARIO.md](../ESTRUCTURA_DIARIO.md) §5 y §6.")
@@ -150,8 +157,12 @@ def main():
     w("|---|---:|---:|---:|")
     w(f"| Controles del diario | {tot['ERROR']} | {tot['REVISAR']} | {tot['AVISO']} |")
     if informes:
-        w(f"| Cruce con el informe de sesión | {totc['ERROR']} | {totc['REVISAR']} | {totc['AVISO']} |")
+        w(f"| Cruce con el informe de sesión (sobre el diario) | {totc['ERROR']} | {totc['REVISAR']} | — |")
     w("")
+    if n_del_informe:
+        w(f"Además, los informes de sesión tienen **{n_del_informe} errores propios**, que no son del diario: ver "
+          "[errores_informes.md](errores_informes.md).")
+        w("")
     w(f"**{len(con_error)} de {len(archivos)} diarios tienen al menos un ERROR** en sus controles"
       + (f" ({len(con_error_total)} contando también el cruce con el informe)." if informes else "."))
     w("")
@@ -164,7 +175,7 @@ def main():
     cuenta = Counter()
     for f in archivos:
         for r in hall[f] + cruce[f]:
-            if r["gravedad"] != "AVISO":
+            if r["gravedad"] != "AVISO" and r["codigo"] not in DEL_INFORME:
                 grupos[(r["codigo"], r["gravedad"])].add(f)
                 cuenta[(r["codigo"], r["gravedad"])] += 1
     for (cod, grav), n in sorted(cuenta.items(), key=lambda x: (ORDEN[x[0][1]], -x[1], x[0][0])):
@@ -177,7 +188,7 @@ def main():
     w("|---|---|---|---:|---:|---:|---|")
     for f in orden:
         c, cc = g[f], gc[f]
-        cruce_txt = f"{cc['ERROR']} / {cc['REVISAR']}" if cruce[f] else ""
+        cruce_txt = f"{cc['ERROR']} / {cc['REVISAR']}" if cc["ERROR"] or cc["REVISAR"] else ""
         w(f"| {fecha_es(info[f][0])} | [{celda(f)}](#{ancla[f]}) | {celda(info[f][1])} | {c['ERROR'] or ''} | "
           f"{c['REVISAR'] or ''} | {c['AVISO'] or ''} | {cruce_txt} |")
     w("")
@@ -222,7 +233,7 @@ def main():
         if cruce[f]:
             nums = sorted({r["informe"] for r in cruce[f]}, key=int)
             fc = sorted(cruce[f], key=lambda r: (ORDEN[r["gravedad"]], por_parrafo(r)))
-            importantes = [r for r in fc if r["gravedad"] != "AVISO"]
+            importantes = [r for r in fc if r["codigo"] not in DEL_INFORME]
             w(f"**Cruce con el Informe de Sesión N.° {', '.join(nums)}**")
             w("")
             if importantes:
@@ -233,7 +244,11 @@ def main():
                     p = f"p.{r['parrafo']}" if r["parrafo"] else "todo el diario"
                     w(f"| {numero} | {ICONO[r['gravedad']]} | {p} | `{r['codigo']}` | {celda(r['mensaje'])} |")
                 w("")
-            avisos(w, [r for r in fc if r["gravedad"] == "AVISO"], "Errores del propio informe (no del diario)")
+            avisos(w, [r for r in fc if r["codigo"] in DEL_INFORME],
+                   "Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md))")
+            if not importantes:
+                w("Sin observaciones sobre el diario.")
+                w("")
 
     a.salida.parent.mkdir(parents=True, exist_ok=True)
     a.salida.write_text("\n".join(L) + "\n", encoding="utf-8")

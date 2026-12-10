@@ -6,7 +6,7 @@ Generado el 10-12-2026 con `herramientas/reporte_errores.py` a partir de las cor
 
 - 🔴 **ERROR**: hay que corregir. 🟡 **REVISAR**: casi siempre es un error, pero tiene excepciones legítimas. ⚪ **AVISO**: formato; acá sólo se cuentan.
 - **p.N** es el número de párrafo contando sólo los párrafos con texto (los vacíos no cuentan). Para ubicarlos en Word, subir el diario al revisor (`streamlit run revisor_diario.py`) y descargar "Diario con los hallazgos como comentarios de Word": cada uno queda al margen de su párrafo.
-- El **cruce con el informe de sesión** compara el diario con la lista oficial de sanciones de la Dirección de Asuntos Parlamentarios. Sus avisos son errores **del informe**, no del diario.
+- El **cruce con el informe de sesión** compara el diario con la lista oficial de sanciones de la Dirección de Asuntos Parlamentarios. Los errores **del propio informe** (autores mal escritos, SOBRE TABLAS contradictorio, sanciones ilegibles) no son del diario: se cuentan aparte y se listan en [errores_informes.md](errores_informes.md).
 - Algunas sesiones tienen más de un archivo (borrador y versión final): se listan todos; corregir el que va a la firma.
 - Las reglas de cada control están en [ESTRUCTURA_DIARIO.md](../ESTRUCTURA_DIARIO.md) §5 y §6.
 
@@ -17,7 +17,9 @@ Generado el 10-12-2026 con `herramientas/reporte_errores.py` a partir de las cor
 | | 🔴 ERROR | 🟡 REVISAR | ⚪ AVISO |
 |---|---:|---:|---:|
 | Controles del diario | 153 | 461 | 215 |
-| Cruce con el informe de sesión | 31 | 54 | 35 |
+| Cruce con el informe de sesión (sobre el diario) | 31 | 51 | — |
+
+Además, los informes de sesión tienen **38 errores propios**, que no son del diario: ver [errores_informes.md](errores_informes.md).
 
 **40 de 56 diarios tienen al menos un ERROR** en sus controles (41 contando también el cruce con el informe).
 
@@ -60,7 +62,6 @@ Generado el 10-12-2026 con `herramientas/reporte_errores.py` a partir de las cor
 | `SANCION_SALTO` | 🟡 REVISAR | 8 | 6 | La serie de sanciones del Apéndice salta un número. |
 | `INF_EXPTE_AUSENTE` | 🟡 REVISAR | 3 | 3 | El informe dice que el expediente se sancionó en esta sesión y el diario no lo nombra. |
 | `INF_EXPTE_DISTINTO` | 🟡 REVISAR | 3 | 3 | La remisión está en un punto que nombra otro expediente, que no figura en el informe: probable errata del número. |
-| `INF_ILEGIBLE` | 🟡 REVISAR | 3 | 3 | No se pudo leer la sanción de una fila del informe. |
 | `INF_SESION` | 🟡 REVISAR | 2 | 2 | El informe de sesión es de otra fecha, número de sesión o período que el diario. |
 | `PALABRA_GENERO` | 🟡 REVISAR | 2 | 2 | 'Tiene la palabra la diputada…' seguido de 'Sr.' (o al revés). |
 | `PALABRA_OTRO` | 🟡 REVISAR | 2 | 2 | Se da la palabra a un diputado y la intervención siguiente es de otro. |
@@ -96,9 +97,9 @@ Generado el 10-12-2026 con `herramientas/reporte_errores.py` a partir de las cor
 | 12-09-2024 | [XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx](#d19) | XIV Sesión Ordinaria |  | 4 |  |  |
 | 26-09-2024 | [XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx](#d20) | XV Sesión Ordinaria | 5 | 9 | 5 | 1 / 1 |
 | 03-10-2024 | [XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx](#d21) | XVI Sesión Ordinaria | 6 | 4 | 2 |  |
-| 10-10-2024 | [XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx](#d22) | XVII Sesión Ordinaria | 1 | 8 | 2 | 0 / 3 |
+| 10-10-2024 | [XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx](#d22) | XVII Sesión Ordinaria | 1 | 8 | 2 | 0 / 2 |
 | 17-10-2024 | [XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx](#d23) | XVIII Sesión Ordinaria | 3 | 7 | 2 | 1 / 1 |
-| 24-10-2024 | [XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx](#d24) | XIX Sesión Ordinaria | 1 | 6 | 1 | 0 / 0 |
+| 24-10-2024 | [XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx](#d24) | XIX Sesión Ordinaria | 1 | 6 | 1 |  |
 | 31-10-2024 | [ULTIMA ORDINARIA 31-10-2024.docx](#d25) | XX Sesión Ordinaria | 6 | 11 | 1 | 0 / 2 |
 | 14-11-2024 | [CLP 1 SESION 1 REUNION 14 NOV 2024.docx](#d26) | Comisión Legislativa Permanente |  | 1 |  |  |
 | 29-01-2025 | [CLP II REUNION II SESION 29-01-2025.docx](#d27) | Comisión Legislativa Permanente |  | 3 |  |  |
@@ -107,28 +108,28 @@ Generado el 10-12-2026 con `herramientas/reporte_errores.py` a partir de las cor
 | 15-05-2025 | [II ORDINARIA 15 MAYO 2025.docx](#d30) | II Sesión Ordinaria | 4 | 8 | 3 | 2 / 10 |
 | 26-06-2025 | [Diario D 250626 final.docx](#d31) | III Sesión Ordinaria | 10 | 3 | 2 | 6 / 5 |
 | 03-07-2025 | [VI ORDINARIA VI REUNION 03 07 2025.docx](#d32) | IV Sesión Ordinaria | 4 | 8 | 1 | 1 / 5 |
-| 10-07-2025 | [V ORDINARIA VII REUNION 10 JUL 2025.docx](#d33) | V Sesión Ordinaria | 8 | 9 | 2 | 0 / 4 |
+| 10-07-2025 | [V ORDINARIA VII REUNION 10 JUL 2025.docx](#d33) | V Sesión Ordinaria | 8 | 9 | 2 | 0 / 3 |
 | 21-08-2025 | [Diario VT- 21-08-2025 COMPLETO.docx](#d34) |  | 6 | 16 | 1 | 0 / 5 |
-| 28-08-2025 | [VII ORDINARIA 28 08 25.docx](#d35) | VII Sesión Ordinaria | 1 | 5 | 2 | 0 / 0 |
+| 28-08-2025 | [VII ORDINARIA 28 08 25.docx](#d35) | VII Sesión Ordinaria | 1 | 5 | 2 |  |
 | 04-09-2025 | [VIII ORDINARIA 04 09 25.docx](#d36) | VIII Sesión Ordinaria | 11 | 10 | 3 | 10 / 0 |
-| 11-09-2025 | [Diario D 250911 COMPLETO TERMINADO.docx](#d37) | IX Sesión Ordinaria | 1 | 4 | 1 | 1 / 1 |
+| 11-09-2025 | [Diario D 250911 COMPLETO TERMINADO.docx](#d37) | IX Sesión Ordinaria | 1 | 4 | 1 | 1 / 0 |
 | 18-09-2025 | [D 250918 COMPLETO TERMINADO.docx](#d38) | X Sesión Ordinaria | 1 | 11 |  | 0 / 2 |
 | 25-09-2025 | [D 250925 COMPLETO TERMINADO.docx](#d39) | XI Sesión Ordinaria |  | 12 | 1 |  |
-| 02-10-2025 | [Diario 251002 COMPLETO TERMINADO.docx](#d40) | XII Sesión Ordinaria | 1 | 3 | 1 | 0 / 0 |
+| 02-10-2025 | [Diario 251002 COMPLETO TERMINADO.docx](#d40) | XII Sesión Ordinaria | 1 | 3 | 1 |  |
 | 09-10-2025 | [DIARIO 251009 COMPLETO TERMINADO.docx](#d41) | XIII Sesión Ordinaria | 2 | 10 | 2 | 1 / 2 |
 | 07-01-2026 | [Sesion 07-01-26(1).docx](#d42) | I Sesión Comisión · Comisión Legislativa Permanente |  | 3 | 1 |  |
 | 07-05-2026 | [07 MAY 2026 ORDINARIA.docx](#d43) | I Sesión Ordinaria |  | 4 | 1 | 0 / 3 |
 | 14-05-2026 | [IV ORDINARIA 14 MAY 2026.docx](#d44) | II Sesión Ordinaria | 1 | 1 | 1 | 0 / 1 |
 | 21-05-2026 | [Diario 21-05-26 TERMINADO.docx](#d45) | III Sesión Ordinaria | 4 | 4 | 1 | 1 / 2 |
 | 28-05-2026 | [DIARIO 28-05-2026 FALTA INCORP.docx](#d46) | IV Sesión Ordinaria | 5 | 1 | 1 |  |
-| 28-05-2026 | [Diario 28-05-2026 TERMINADO.docx](#d47) | IV Sesión Ordinaria | 1 | 1 | 1 | 0 / 0 |
-| 04-06-2026 | [Diario 04-06-2026 TERMINADO.docx](#d48) | V Sesión Ordinaria |  | 4 | 5 | 0 / 0 |
+| 28-05-2026 | [Diario 28-05-2026 TERMINADO.docx](#d47) | IV Sesión Ordinaria | 1 | 1 | 1 |  |
+| 04-06-2026 | [Diario 04-06-2026 TERMINADO.docx](#d48) | V Sesión Ordinaria |  | 4 | 5 |  |
 | 11-06-2026 | [Diario 110626 TERMINADO EDUARDO.docx](#d49) | VI Sesión Ordinaria | 2 | 3 |  |  |
 | 18-06-2026 | [DIARIO VT 18-06-2026.docx](#d50) | VII Sesión Ordinaria | 3 | 3 | 1 | 2 / 0 |
 | 25-06-2026 | [DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx](#d51) | VIII Sesión Ordinaria |  |  | 2 | 1 / 2 |
 | 02-07-2026 | [DIARIO 02-07-2026.docx](#d52) | IX Sesión Ordinaria |  | 3 | 11 |  |
 | 13-08-2026 | [DIARIO 13 08 26 VT.docx](#d53) | X Sesión Ordinaria | 1 | 6 | 1 | 1 / 0 |
-| 20-08-2026 | [DIARIO 20 08 26 VT.docx](#d54) | XI Sesión Ordinaria |  | 4 | 2 | 0 / 0 |
+| 20-08-2026 | [DIARIO 20 08 26 VT.docx](#d54) | XI Sesión Ordinaria |  | 4 | 2 |  |
 | 27-08-2026 | [DIARIO 27 08 26 VT BAE LISTO.docx](#d55) | XII Sesión Ordinaria | 1 | 9 | 1 | 0 / 1 |
 | 03-09-2026 | [XIII ORDINARIA 03 09 2026.docx](#d56) | XIII Sesión Ordinaria |  | 11 | 1 | 0 / 1 |
 
@@ -787,7 +788,7 @@ XV Sesión Ordinaria · 🔴 5 · 🟡 9 · ⚪ 5 · [↑ resumen](#resumen)
 | 15 | 🔴 | p.2309 | `INF_EXPTE_CRUZADO` | La remisión a C.R./D. 837-2024/25 está en '56 -CIÓN-3a EDICIÓN DE LA FIESTA PROVINCIAL DE LA IDENTIDAD MISI' (D-65757/24), pero el informe asigna C.R./D. 837-2024/25 a D-65747/24, D-65771/24; según el informe, D-65757/24 corresponde a C.R./D. 850-2024/25 — debería decir '*Ver Declaración C.R./D. 850-2024/25, en Apéndice' |
 | 16 | 🟡 | p.46 | `INF_SIN_REMISION` | D-66127/24 se trata en el cuerpo (p.46) y no tiene remisión a C.R./R. 45-2024/25: falta '*Ver Resolución C.R./R. 45-2024/25, en Apéndice' |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d21"></a>
 
@@ -848,11 +849,10 @@ XVII Sesión Ordinaria · 🔴 1 · 🟡 8 · ⚪ 2 · [↑ resumen](#resumen)
 
 | # | Gravedad | Párrafo | Control | Detalle |
 |---:|---|---|---|---|
-| 10 | 🟡 | todo el diario | `INF_ILEGIBLE` | Informe p.9: la sanción de D-65824/24, D-66066/24 no se puede leer ('') |
-| 11 | 🟡 | p.142 | `INF_SIN_REMISION` | D-66320/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 112-2024/25: falta '*Ver Declaración C.R./D. S/T. 112-2024/25, en Apéndice' |
-| 12 | 🟡 | p.142 | `INF_SIN_REMISION` | D-66319/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 113-2024/25: falta '*Ver Declaración C.R./D. S/T. 113-2024/25, en Apéndice' |
+| 10 | 🟡 | p.142 | `INF_SIN_REMISION` | D-66320/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 112-2024/25: falta '*Ver Declaración C.R./D. S/T. 112-2024/25, en Apéndice' |
+| 11 | 🟡 | p.142 | `INF_SIN_REMISION` | D-66319/24 se trata en el cuerpo (p.142) y no tiene remisión a C.R./D. S/T 113-2024/25: falta '*Ver Declaración C.R./D. S/T. 113-2024/25, en Apéndice' |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×4
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×4 · `INF_ILEGIBLE` ×1
 
 <a id="d23"></a>
 
@@ -916,7 +916,9 @@ XIX Sesión Ordinaria · 🔴 1 · 🟡 6 · ⚪ 1 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 367**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2
+
+Sin observaciones sobre el diario.
 
 <a id="d25"></a>
 
@@ -960,7 +962,7 @@ XX Sesión Ordinaria · 🔴 6 · 🟡 11 · ⚪ 1 · [↑ resumen](#resumen)
 | 18 | 🟡 | todo el diario | `INF_SIN_REMISION` | C.R./R. 53-2024/25 (D-66589-24 ROVIRA y OTROS MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 53-2024/25, en Apéndice' en el diario |
 | 19 | 🟡 | p.3516 | `INF_EXPTE_ANIO` | C.R./D. 1210-2024/25: el diario dice D-63771/23 y el informe D-63771/24 (mismo número, otro año: errata en uno de los dos) |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d26"></a>
 
@@ -1051,7 +1053,7 @@ I Sesión Ordinaria · 🔴 2 · 🟡 14 · ⚪ 1 · [↑ resumen](#resumen)
 | 21 | 🟡 | p.27 | `INF_SESION` | Informe: II Sesión Especial; portada del diario: I Sesión Ordinaria |
 | 22 | 🟡 | p.251 | `INF_EXPTE_DISTINTO` | La remisión a C.R./D. S/T 3-2025/26 está en '15 -MOCIÓN DE SOBRE TABLAS DE LOS EXPEDIENTES D-67581/25 Y D-673', que nombra D-67336/25, D-67581/25; el informe asigna C.R./D. S/T 3-2025/26 a D-67643/25 (¿errata en el número de expediente?) |
 
-Errores del propio informe (no del diario): `INF_TIPO` ×1 · `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_TIPO` ×1 · `INF_AUTOR` ×1
 
 <a id="d30"></a>
 
@@ -1100,7 +1102,7 @@ II Sesión Ordinaria · 🔴 4 · 🟡 8 · ⚪ 3 · [↑ resumen](#resumen)
 | 23 | 🟡 | p.6594 | `INF_EXPTE_ANIO` | C.R./D. 188-2025/26: el diario dice D-67473/25 y el informe D-67473/24 (mismo número, otro año: errata en uno de los dos) |
 | 24 | 🟡 | p.9757 | `INF_TEMA` | C.R./D. 143-2025/26: el texto sancionado no se parece al tema del informe (coinciden 8% de las palabras): «Declarando su beneplácito por el reconocimiento a los ex Soldados Bajo Bandera Convocados y Movilizados, reali…» |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2
 
 <a id="d31"></a>
 
@@ -1149,7 +1151,7 @@ III Sesión Ordinaria · 🔴 10 · 🟡 3 · ⚪ 2 · [↑ resumen](#resumen)
 | 23 | 🟡 | p.2937 | `INF_EXPTE_ANIO` | C.R./D. 243-2025/26: el diario dice D-67630/25 y el informe D-67630/24 (mismo número, otro año: errata en uno de los dos) |
 | 24 | 🟡 | p.4067 | `INF_EXPTE_ANIO` | C.R./D. 284-2025/26: el diario dice D-67616/25 y el informe D-67616/26 (mismo número, otro año: errata en uno de los dos) |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2
 
 <a id="d32"></a>
 
@@ -1192,7 +1194,7 @@ IV Sesión Ordinaria · 🔴 4 · 🟡 8 · ⚪ 1 · [↑ resumen](#resumen)
 | 17 | 🟡 | p.2203 | `INF_EXPTE_ANIO` | C.R./D. 448-2025/26: el diario dice D-66678/25 y el informe D-66678/24 (mismo número, otro año: errata en uno de los dos) |
 | 18 | 🟡 | p.6353 | `INF_NO_INFORMADA` | Ley VII - N.° 352 está en el Apéndice y el informe de sesión no la registra |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2
 
 <a id="d33"></a>
 
@@ -1233,12 +1235,11 @@ V Sesión Ordinaria · 🔴 8 · 🟡 9 · ⚪ 2 · [↑ resumen](#resumen)
 
 | # | Gravedad | Párrafo | Control | Detalle |
 |---:|---|---|---|---|
-| 18 | 🟡 | todo el diario | `INF_ILEGIBLE` | Informe p.11: la sanción de D-67881/25 no se puede leer ('') |
-| 19 | 🟡 | p.559 | `INF_SIN_REMISION` | D-67977/25 se trata en el cuerpo (p.559) y no tiene remisión a C.R./D. 619-2025/26: falta '*Ver Declaración C.R./D. 619-2025/26, en Apéndice' |
-| 20 | 🟡 | p.560 | `INF_SIN_REMISION` | D-67845/25 se trata en el cuerpo (p.560) y no tiene remisión a C.R./D. 620-2025/26: falta '*Ver Declaración C.R./D. 620-2025/26, en Apéndice' |
-| 21 | 🟡 | p.3655 | `INF_EXPTE_DISTINTO` | La remisión a C.R./D. 591-2025/26 está en '120 -DECLARACIÓN JORNADAS DE HIPOACUSIA PARA FAMILIAS A REALIZARS', que nombra D-60109/22; el informe asigna C.R./D. 591-2025/26 a D-68109/25 (¿errata en el número de expediente?) |
+| 18 | 🟡 | p.559 | `INF_SIN_REMISION` | D-67977/25 se trata en el cuerpo (p.559) y no tiene remisión a C.R./D. 619-2025/26: falta '*Ver Declaración C.R./D. 619-2025/26, en Apéndice' |
+| 19 | 🟡 | p.560 | `INF_SIN_REMISION` | D-67845/25 se trata en el cuerpo (p.560) y no tiene remisión a C.R./D. 620-2025/26: falta '*Ver Declaración C.R./D. 620-2025/26, en Apéndice' |
+| 20 | 🟡 | p.3655 | `INF_EXPTE_DISTINTO` | La remisión a C.R./D. 591-2025/26 está en '120 -DECLARACIÓN JORNADAS DE HIPOACUSIA PARA FAMILIAS A REALIZARS', que nombra D-60109/22; el informe asigna C.R./D. 591-2025/26 a D-68109/25 (¿errata en el número de expediente?) |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×5
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×5 · `INF_ILEGIBLE` ×1
 
 <a id="d34"></a>
 
@@ -1290,7 +1291,7 @@ Errores del propio informe (no del diario): `INF_AUTOR` ×5
 | 26 | 🟡 | p.106 | `INF_SIN_REMISION` | D-68599/25 se trata en el cuerpo (p.106) y no tiene remisión a C.R./D. S/T 38-2025/26: falta '*Ver Declaración C.R./D. S/T. 38-2025/26, en Apéndice' |
 | 27 | 🟡 | p.187 | `INF_SIN_REMISION` | D-68514/25 se trata en el cuerpo (p.187) y no tiene remisión a C.R./D. S/T 35-2025/26: falta '*Ver Declaración C.R./D. S/T. 35-2025/26, en Apéndice' |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d35"></a>
 
@@ -1318,7 +1319,9 @@ VII Sesión Ordinaria · 🔴 1 · 🟡 5 · ⚪ 2 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 377**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2
+
+Sin observaciones sobre el diario.
 
 <a id="d36"></a>
 
@@ -1374,7 +1377,7 @@ VIII Sesión Ordinaria · 🔴 11 · 🟡 10 · ⚪ 3 · [↑ resumen](#resumen)
 | 30 | 🔴 | p.6857 | `INF_SIN_SANCION` | El informe registra C.R./D. S/T 54-2025/26 (D-68756/25) y el Apéndice no la tiene |
 | 31 | 🔴 | p.6857 | `INF_SIN_SANCION` | El informe registra C.R./D. S/T 55-2025/26 (D-68767/25) y el Apéndice no la tiene |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d37"></a>
 
@@ -1404,7 +1407,8 @@ IX Sesión Ordinaria · 🔴 1 · 🟡 4 · ⚪ 1 · [↑ resumen](#resumen)
 | # | Gravedad | Párrafo | Control | Detalle |
 |---:|---|---|---|---|
 | 6 | 🔴 | p.1522 | `INF_EXPTE_CRUZADO` | La remisión a C.R./D. 908-2025/26 está en '45 -DECLARACIÓN LA 8.a EDICIÓN DE LA FIESTA PROVINCIAL DE LA YER' (D-68562/25), pero el informe asigna C.R./D. 908-2025/26 a D-68533/25; según el informe, D-68562/25 corresponde a C.R./D. 909-2025/26 — debería decir '*Ver Declaración C.R./D. 909-2025/26, en Apéndice' |
-| 7 | 🟡 | todo el diario | `INF_ILEGIBLE` | Informe p.11: la sanción de D-68650/25 no se puede leer ('') |
+
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_ILEGIBLE` ×1
 
 <a id="d38"></a>
 
@@ -1441,7 +1445,7 @@ X Sesión Ordinaria · 🔴 1 · 🟡 11 · ⚪ 0 · [↑ resumen](#resumen)
 | 13 | 🟡 | p.334 | `INF_SIN_REMISION` | D-63584/23 se trata en el cuerpo (p.334) y no tiene remisión a Ley VI - N.° 359: falta '*Ver Ley VI - N.° 359, en Apéndice' |
 | 14 | 🟡 | p.775 | `INF_EXPTE_ANIO` | Ley XVI - N.° 184: el diario dice D-66325/24 y el informe D-66325/21 (mismo número, otro año: errata en uno de los dos) |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d39"></a>
 
@@ -1492,7 +1496,9 @@ XII Sesión Ordinaria · 🔴 1 · 🟡 3 · ⚪ 1 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 382**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×2 · `INF_TIPO` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×2 · `INF_TIPO` ×1
+
+Sin observaciones sobre el diario.
 
 <a id="d41"></a>
 
@@ -1532,7 +1538,7 @@ XIII Sesión Ordinaria · 🔴 2 · 🟡 10 · ⚪ 2 · [↑ resumen](#resumen)
 | 14 | 🟡 | todo el diario | `INF_SIN_REMISION` | C.R./R. 31-2025/26 (MOCIÓN): no hay remisión '*Ver Resolución C.R./R. 31-2025/26, en Apéndice' en el diario |
 | 15 | 🟡 | p.217 | `INF_SIN_REMISION` | D-69300/25 se trata en el cuerpo (p.217) y no tiene remisión a C.R./D. S/T 93-2025/26: falta '*Ver Declaración C.R./D. S/T. 93-2025/26, en Apéndice' |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d42"></a>
 
@@ -1685,7 +1691,9 @@ IV Sesión Ordinaria · 🔴 1 · 🟡 1 · ⚪ 1 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 391**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
+
+Sin observaciones sobre el diario.
 
 <a id="d48"></a>
 
@@ -1706,7 +1714,9 @@ V Sesión Ordinaria · 🔴 0 · 🟡 4 · ⚪ 5 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 392**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
+
+Sin observaciones sobre el diario.
 
 <a id="d49"></a>
 
@@ -1760,7 +1770,7 @@ VII Sesión Ordinaria · 🔴 3 · 🟡 3 · ⚪ 1 · [↑ resumen](#resumen)
 | 7 | 🔴 | p.1356 | `INF_EXPTE_CRUZADO` | La remisión a C.R./D. 344-2026/27 está en '44 -DECLARACIÓN TORNEO NACIONAL DE LA ASOCIACIÓN INTEGRAL DE TAE' (D-70285/26), pero el informe asigna C.R./D. 344-2026/27 a D-70302/26; según el informe, D-70285/26 corresponde a C.R./D. 334-2026/27 — debería decir '*Ver Declaración C.R./D. 334-2026/27, en Apéndice' |
 | 8 | 🔴 | p.1387 | `INF_EXPTE_CRUZADO` | La remisión a C.R./D. 345-2026/27 está en '45 -DECLARACIÓN LANZAMIENTO DE LOS JUEGOS DEPORTIVOS MISIONEROS' (D-70289/26), pero el informe asigna C.R./D. 345-2026/27 a D-70276/26; según el informe, D-70289/26 corresponde a C.R./D. 335-2026/27 — debería decir '*Ver Declaración C.R./D. 335-2026/27, en Apéndice' |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d51"></a>
 
@@ -1844,7 +1854,9 @@ XI Sesión Ordinaria · 🔴 0 · 🟡 4 · ⚪ 2 · [↑ resumen](#resumen)
 
 **Cruce con el Informe de Sesión N.° 398**
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
+
+Sin observaciones sobre el diario.
 
 <a id="d55"></a>
 
@@ -1880,7 +1892,7 @@ XII Sesión Ordinaria · 🔴 1 · 🟡 9 · ⚪ 1 · [↑ resumen](#resumen)
 |---:|---|---|---|---|
 | 11 | 🟡 | todo el diario | `INF_SIN_REMISION` | C.R./R. 26-2026/27 (PUNTOS VI AL IX DEL PLAN DE LABOR): no hay remisión '*Ver Resolución C.R./R. 26-2026/27, en Apéndice' en el diario |
 
-Errores del propio informe (no del diario): `INF_AUTOR` ×1
+Errores del propio informe (no del diario; detalle en [errores_informes.md](errores_informes.md)): `INF_AUTOR` ×1
 
 <a id="d56"></a>
 

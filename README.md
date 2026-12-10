@@ -148,8 +148,9 @@ python herramientas\comparar_corridas.py hallazgos_informes_sesion.csv $env:TEMP
 # Proponer un padrón desde las portadas (escribe padron_propuesto.json; NO pisa el padrón real)
 python herramientas\proponer_padron.py --diarios C:\ruta\diarios
 
-# Reporte de los errores de cada diario (reportes\errores_diarios.md), desde las dos corridas de referencia
-python herramientas\reporte_errores.py
+# Reportes en Markdown, desde las corridas de referencia (regenerarlos después de cada corrida)
+python herramientas\reporte_errores.py      # reportes\errores_diarios.md: los errores de cada diario
+python herramientas\reporte_informes.py     # reportes\errores_informes.md: el cruce de cada informe de sesión
 ```
 
 ---
@@ -514,8 +515,8 @@ En la web, este diario da **"🟡 Sin errores bloqueantes — 2 puntos para revi
 | `estructura_diario.py` | 1.408 | Lectura robusta del .docx, 15 dataclasses, parser de zonas, padrón, 48 controles, comentarios de Word, CLI |
 | `informe_sesion.py` | 485 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
 | `revisor_diario.py` | 319 | Web: veredicto, 5 pestañas, descargas |
-| `herramientas/*.py` | 648 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reporte de errores |
-| **Total del revisor** | **≈ 2.860** | 52 expresiones regulares compiladas, 61 códigos de control |
+| `herramientas/*.py` | 855 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reportes de diarios y de informes |
+| **Total del revisor** | **≈ 3.070** | 52 expresiones regulares compiladas, 61 códigos de control |
 | Documentación | ≈ 950 | `ESTRUCTURA_DIARIO.md`, `DESARROLLO.md`, `CAMBIOS.md` |
 
 ### 8.2 Dónde estuvo lo difícil
@@ -671,10 +672,12 @@ Ordenadas por relación beneficio / esfuerzo.
 | `fase1-*.txt` | Análisis exploratorio (jul-2026) del diario del 15-06-2023 y su PDF: estilos, macroestructura, segmentos, oradores, mapa de páginas .docx → PDF y fuentes del PDF. Varios están en Windows-1252, no en UTF-8 |
 | `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
 | `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
-| `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`, `reporte_errores.py`; `informes/` = caché de PDFs |
+| `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`, `reporte_errores.py`, `reporte_informes.py`; `informes/` = caché de PDFs |
 | `reportes/errores_diarios.md` | **Los errores de cada diario**, por fecha, para corregirlos o informarlos. Se regenera con `reporte_errores.py` |
+| `reportes/errores_informes.md` | **El cruce de cada informe de sesión** con su diario, y los errores de los propios informes para informar a Asuntos Parlamentarios. Se regenera con `reporte_informes.py` |
 | `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (regenerada el 10-12-2026) |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes |
+| `hallazgos_informes_sesion.resumen.csv` | Resumen por informe de esa corrida: sanciones, coincidencias y los informes que no se cruzaron, con el motivo |
 | `ESTRUCTURA_DIARIO.md` | **Qué** se controla: zonas, patrones, catálogo, cifras y errores reales |
 | `DESARROLLO.md` | **Cómo** está hecho: invariantes, decisiones, cómo agregar y verificar un control |
 | `CAMBIOS.md` | Historial de cambios fechado |
