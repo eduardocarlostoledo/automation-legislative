@@ -1,7 +1,7 @@
 # Versiones probadas el 2026-12-09 con Python 3.13.1: herramientas/probar.py da TODO OK.
 # Para actualizar una: cambiarla, correr herramientas/probar.py y la comparación de corridas
 # (DESARROLLO.md §6), y dejarla sólo si no cambia ningún hallazgo sin explicación.
-# La versión anterior (sin fijar) está en respaldo/revisor_2026-12-09/.
+# La versión anterior (sin fijar) está en la etiqueta git revisor-2026-12-09.
 streamlit==1.58.0       # st.dataframe(width="stretch") necesita una versión reciente
 python-docx==1.2.0      # desde 1.2: add_comment, para los comentarios de Word
 pandas==3.0.2

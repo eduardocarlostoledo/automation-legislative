@@ -29,6 +29,9 @@
   anterior).
 - `herramientas/reporte_errores.py` y `reportes/errores_diarios.md`: los errores de cada diario, por
   fecha y con el nombre del archivo, para corregirlos o informarlos.
+- Etiqueta git `revisor-2026-12-10`. El respaldo del revisor pasa a esta versión:
+  `respaldo/revisor_2026-12-10/` reemplaza a `respaldo/revisor_2026-12-09/`, que queda en la
+  etiqueta `revisor-2026-12-09`.
 
 ## 2026-12-09 — Repositorio
 
