@@ -34,6 +34,7 @@ from ..nucleo.lectura import Parrafo
 from ..nucleo.texto import norm, romano, romano_a_texto
 from . import boletin
 from . import diario as ed
+from . import dictamen
 
 RE_TITULO_VT = re.compile(r"VERSI[ÓO]N\s+TAQUIGR[ÁA]FICA", re.I)
 # "- 1 -", "- 5 –" (25 de 1.110 marcas cierran con guion largo), "-5-", "- ii -"
@@ -133,6 +134,7 @@ def controlar(vt: VersionTaquigrafica, padron=None) -> list[Hallazgo]:
 
     # Lista de dictámenes del plan de labor (cada "I - Dictamen…" empieza una lista nueva)
     H += boletin.controlar_dictamenes(vt.dictamenes, "VT", "plan de labor", nueva_lista_en_i=True)
+    H += dictamen.controlar_lista(vt.dictamenes, "VT", "plan de labor")
     return H
 
 
@@ -309,6 +311,7 @@ CATALOGO = {
     "VT_DICTAMEN_SALTO": "La numeración de los dictámenes del plan de labor salta un número.",
     "VT_DICTAMEN_FORMATO": "Falta el guion entre el número del dictamen y el texto.",
     **{k: v for k, v in ed.CATALOGO.items() if k in CONTROLES_DEL_DIARIO},
+    **dictamen.catalogo_lista("VT", "plan de labor"),
 }
 
 

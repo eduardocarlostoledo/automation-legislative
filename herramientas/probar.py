@@ -25,6 +25,10 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
 7. Versión taquigráfica: detección, lectura (asistencia en singular, puntos, dictámenes), la
    Comisión Permanente sin Boletín, y el cruce con el diario (asistencia contradictoria, palabra
    agregada, puntos agregados, convenciones de edición que no son errores). Necesita corpus/vt/.
+8. Dictámenes de comisión: catálogo de comisiones, período, expedientes, una pieza fabricada con
+   los errores medidos (fecha, tipo, período, apellido), el cruce Despacho ↔ plan de labor, el
+   Despacho con el expediente o el número en su propio párrafo (corpus/bae/) y las piezas
+   duplicadas del diario del 15-06-2023.
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
 Las pruebas 2 y 3 necesitan la intranet (parlamentario.crm) o el PDF en herramientas/informes/.
@@ -290,6 +294,87 @@ exec(compile(open({str(RAIZ / "revisor_diario.py")!r}, encoding="utf-8").read(),
     chequear(any("5 error" in e.value for e in at.error), "veredicto con informe 394: 5 errores")
 
 
+def dictamenes():
+    """Dictámenes de comisión: piezas, listas y el cruce Despacho ↔ plan de labor (ESTRUCTURA_DICTAMEN.md)."""
+    print("8. Dictámenes de comisión")
+    import revisor
+    from revisor.documentos import boletin as bo
+    from revisor.documentos import dictamen as dc
+    from revisor.nucleo.lectura import Parrafo, leer_documento
+
+    # Comisiones: el catálogo del art. 47, sin contar la puntuación; los nombres viejos sólo con fecha vieja
+    c = dc.comisiones("de EDUCACIÓN, CULTURA, INNOVACIÓN ECNOLÓGICA Y DEPORTE")
+    chequear(not c.ok and c.sugerido.startswith("Educación, Cultura, Innovación Tecnológica") and c.similitud >= dc.UMBRAL_NOMBRE,
+             "'INNOVACIÓN ECNOLÓGICA' es una errata del nombre de la Comisión de Educación")
+    chequear(dc.comisiones("de Salud y Seguridad Social; de Educación, Cultura,Innovación Tecnológica y Deporte y de "
+                           "Legislación General, Justicia y Comunicaciones").nombres.__len__() == 3,
+             "tres comisiones juntas, con una coma de menos, se reconocen")
+    chequear(dc.comisiones("de EDUCACIÓN, CULTURA Y DEPORTE", "2020-06-09").ok
+             and not dc.comisiones("de EDUCACIÓN, CULTURA Y DEPORTE", "2024-06-09").ok,
+             "el nombre anterior a 2022/23 vale en un dictamen de 2020, no en uno de 2024")
+    chequear(dc.comisiones("Especial de Investigación y Evaluación de la Conducta del Diputado X").ok,
+             "las comisiones especiales no tienen catálogo")
+    chequear(dc.periodo("2025-09-30") == "2025/26" and dc.periodo("2026-03-10") == "2025/26",
+             "el período legislativo empieza el 1 de mayo")
+    chequear(dc.expedientes("EXPTE. C.O. 6526/26 y ExpedienteD-63103/23, P.E.-11334/26")
+             == ["CO-6526/26", "D-63103/23", "PE-11334/26"], "expedientes con puntos, pegados y del Poder Ejecutivo")
+
+    # Una pieza fabricada con cuatro errores medidos en el corpus
+    textos = ["DICTAMEN DE COMISIÓN", "CÁMARA DE REPRESENTANTES:",
+              "La COMISIÓN de SALUD y SEGURIDAD SOCIAL, ha considerado el Expediente D-68628/25, proyecto de declaración "
+              "presentado por la diputada Sara Carolina Butvilofski, declarando de Interés Provincial las Jornadas, y por "
+              "las razones que dará su miembro informante aconseja la aprobación del siguiente:",
+              "PROYECTO DE CIÓN", "LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA", "DECLARA:",
+              "PRIMERO: De Interés Provincial las Jornadas.", "SEGUNDO: Regístrese.",
+              "Sala de Comisión, Posadas, 18 de septiembre de 2025.", "Dictamen N.º 140-2024/25",
+              "PROYECTO DE COMUNICACIÓN", "LA CÁMARA DE REPRESENTANTES DE LA PROVINCIA", "PRIMERO: Las Jornadas.",
+              "Dip. Butvilofsky, Sara Carolina", "FUNDAMENTOS", "Texto."]
+    ps = [Parrafo(k, "Normal", t) for k, t in enumerate(textos)]
+    tipo, puntajes = revisor.detectar(ps)
+    chequear(tipo is not None and tipo.clave == "dictamen", f"un dictamen suelto se reconoce como dictamen {puntajes}")
+    P = dc.piezas(ps)
+    hs = {h.codigo: h for h in dc.controlar_piezas(P, "2025-09-11")}
+    chequear(len(P) == 1 and P[0].expedientes == ["D-68628/25"] and P[0].sala == (8, "2025-09-18"),
+             "la pieza: expediente y fecha de la Sala de Comisión")
+    chequear("DICT_FECHA" in hs and "DICT_PERIODO" not in hs and "DICT_TIPO" in hs and "DICT_TIPO_ORIGINAL" in hs,
+             f"firmado después de la sesión, 'PROYECTO DE CIÓN' y un original de otro tipo {sorted(hs)}")
+    chequear("DICT_AUTOR" in hs and hs["DICT_AUTOR"].gravedad == "AVISO" and "butvilofski" in hs["DICT_AUTOR"].mensaje,
+             "'Butvilofski' en el cuerpo y 'Butvilofsky' en la firma: el mismo apellido mal escrito")
+    hs = {h.codigo for h in dc.controlar_piezas(dc.piezas(ps), "2025-09-25")}
+    chequear("DICT_PERIODO" in hs and "DICT_FECHA" not in hs, "N.º 140-2024/25 con la sala de septiembre de 2025: otro período")
+
+    # El cruce: el plan de labor reordena el Despacho; un expediente cambiado se ve por el texto
+    class L:
+        def __init__(s, i, n, rot, t):
+            s.i, s.numero, s.rotulo, s.texto = i, n, rot, t
+    despacho = [L(1, 1, "I", "Dictamen de la Comisión de Salud y Seguridad Social, en el proyecto de la diputada Kurtz, "
+                  "declarando su beneplácito por el Día Mundial del Corazón. EXPTE. D-71001/26."),
+                L(2, 2, "II", "Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, en el proyecto del diputado "
+                  "Benítez y otros, declarando su reconocimiento al equipo de la represa. EXPTE. D-70876/26.")]
+    plan = [L(10, 1, "I", "Dictamen de la Comisión de Obras, Transporte y Servicios Públicos, en el proyecto del diputado "
+              "Ramón Benítez y otros, declarando su reconocimiento al equipo de la represa. Expediente D-70876/26."),
+            L(11, 2, "II", "Dictamen de la Comisión de Salud y Seguridad Social, en el proyecto de la diputada Ana Kurtz, "
+              "declarando su beneplácito por el Día Mundial del Corazón. Expediente D-71010/26.")]
+    hs = dc.cruzar_listas(despacho, plan)
+    chequear([h.codigo for h in hs] == ["DPL_EXPEDIENTE"] and hs[0].parrafo == 11,
+             f"reordenado y con nombres completos no es error; el expediente cambiado sí {[h.codigo for h in hs]}")
+
+    bae = RAIZ / "corpus" / "bae"
+    if bae.exists():
+        b = bo.parsear(leer_documento(bae / "2026-09-24 BAE.docx"))
+        chequear(len(b.dictamenes) == 53 and not any(p.seccion == "DESPACHO" for p in b.proyectos),
+                 "24-09-2026: 'EXPTE. D-71019/26.' en su propio párrafo es la cola del dictamen, no un proyecto (53 dictámenes)")
+        b = bo.parsear(leer_documento(bae / "2025-05-08 BAE (2).docx"))
+        hs = bo.controlar(b)
+        chequear(len(b.dictamenes) == 38 and sum(h.codigo == "BAE_DICTAMEN_SIN_NUMERO" for h in hs) == 1
+                 and not any(h.codigo == "BAE_COPETE_FORMATO" for h in hs),
+                 "08-05-2025 (copia): número en su propio párrafo, un dictamen sin número y ningún copete falso")
+    f = DIARIOS / "DIARIO 15-06-2023 COMPLETO.docx"
+    if f.exists():
+        hs = [h for h in ed.controlar(ed.parsear(leer_documento(f))) if h.codigo == "DICT_DUPLICADO"]
+        chequear(len(hs) == 11, f"15-06-2023: once puntos con la pieza de otros ({len(hs)} DICT_DUPLICADO)")
+
+
 if __name__ == "__main__":
     asistencia()
     lectura_informe()
@@ -298,5 +383,6 @@ if __name__ == "__main__":
     nucleo_y_registro()
     boletin()
     version_taquigrafica()
+    dictamenes()
     print(f"\n{'TODO OK' if not fallas else f'{len(fallas)} FALLA(S)'}")
     sys.exit(1 if fallas else 0)

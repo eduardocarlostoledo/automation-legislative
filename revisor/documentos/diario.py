@@ -48,6 +48,7 @@ from ..nucleo.lectura import Parrafo, leer_parrafos
 from ..nucleo.padron import RUTA_PADRON, UMBRAL_ERRATA, Mandato, _identificar, cargar_padron, en_funciones  # noqa: F401
 from ..nucleo.texto import MESES, _mes, cardinal, es_mayuscula, norm, ordinal, romano, romano_a_texto, sin_acentos  # noqa: F401
 from ..nucleo.word import anotar_docx  # noqa: F401
+from . import dictamen as dc
 
 # ─────────────────────────────────────────────────────────────────────────────────────────
 # Patrones (todos verificados contra el archivo; ver ESTRUCTURA_DIARIO.md)
@@ -801,6 +802,10 @@ def controlar(d: Diario, padron: list[Mandato] | None = None) -> list[Hallazgo]:
     # ── Texto aprobado vs texto sancionado ───────────────────────────────────────────────
     H += _controlar_textos(d)
 
+    # ── Dictámenes de comisión: las piezas leídas en el debate y las de los textos aprobados ──
+    piezas = dc.piezas(d.parrafos, d.fin_debate, d.inicio_boletin or d.inicio_sanciones, [p.i for p in d.puntos])
+    H += dc.controlar_piezas(piezas, d.fecha_sesion(), padron)
+
     for s in d.sanciones:
         if s.clave_interna:
             add("SANCION_NUMERO", "ERROR", s.i, f"La sanción se titula {_fmt(s.clave)} y más abajo se renumera "
@@ -998,6 +1003,7 @@ CATALOGO = {
     "SANCION_REPETIDA":"Un número de sanción está dos veces en el Apéndice.",
     "SANCION_SALTO": "La serie de sanciones del Apéndice salta un número.",
     "TEXTO_SANCION": "El texto sancionado en el Apéndice difiere del texto aprobado (dictamen de comisión).",
+    **dc.CATALOGO_PIEZA,
 }
 
 

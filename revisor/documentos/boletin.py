@@ -33,6 +33,7 @@ from ..nucleo.claves import expte
 from ..nucleo.hallazgos import Hallazgo
 from ..nucleo.lectura import Parrafo
 from ..nucleo.texto import norm, romano, romano_a_texto, sin_acentos
+from . import dictamen
 
 # ─────────────────────────────────────────────────────────────────────────────────────────
 # Patrones
@@ -79,6 +80,10 @@ RE_ORDEN_DIA = re.compile(r"ORDEN\s+DEL\s+DIA\s*N\s*[°º.]*\s*(?P<num>\d+)\s*[-
 RE_DICTAMEN = re.compile(r"^\s*(?P<n>[IVXLC]{1,9})(?:\s*(?P<sep>[-–.]+)\s*(?P<t1>\S.*)|\s*(?P<t2>Dictamen\b.*))$")
 # Artículo propio del proyecto (no los citados entre comillas en una sustitución). Admite erratas
 # para poder nombrarlas: "ARTUCULO 7" (07-09-2023), "ARTÍCULO O1" con la letra O (09-10-2025).
+# Lo que puede seguir a "EXPTE. D-66826/25" cuando es la cola de un dictamen: más expedientes, "y otros"
+RE_COLA_EXPTE = re.compile(r"^(?:[\s.,;\-–]|\by\b|\botros\b|(?:[A-Z]\.?){1,2}\s*[-–]?\s*\d{3,6}\s*/\s*\d{2})*$", re.I)
+RE_ROMANO_SOLO = re.compile(r"^\s*(?P<n>[IVXLC]{1,9})\s*[-–.]?\s*$")
+RE_DICTAMEN_SIN_NUMERO = re.compile(r"^\s*Dictamen\s+(?:EN\s+\w+\s+)?de\s+la", re.I)
 RE_ARTICULO = re.compile(r"^\s*(?P<palabra>ART[A-ZÁÉÍÓÚ]{3,6}O|ART\.)\s*(?P<n>[\dO]{0,2}\d[\dO]{0,2})\s*[°º]?"
                          r"(?P<sufijo>\s*(?:BIS|TER|QUATER|QUINQUIES|SEXIES|SEPTIES|OCTIES|NONIES|DECIES)\b)?", re.I)
 RE_CITA = re.compile(r"^\s*[\"“«'‘]")
@@ -207,11 +212,26 @@ def parsear(ps: list[Parrafo]) -> Boletin:
     zona = [p for p in ps if inicio is not None and inicio <= p.i < fin]
 
     secciones, proyectos, dictamenes, orden_dia = [], [], [], None
-    seccion, actual, desde_copete = None, None, 99
+    seccion, actual, desde_copete, numero_suelto = None, None, 99, None
     for k, p in enumerate(zona):
         t, n = p.texto, norm(p.texto).upper()
         sigue_copete = k + 1 < len(zona) and bool(RE_COPETE.match(zona[k + 1].texto))
         desde_copete += 1
+        en_despacho = seccion == "DESPACHO" and not actual
+        # En el Despacho, "EXPTE. D-71019/26." en su propio párrafo es la cola del dictamen anterior,
+        # no el copete de un proyecto (24-09-2026: si no, se dejaban de leer 43 dictámenes)
+        if en_despacho and dictamenes and (m := RE_COPETE.match(t)) and RE_COLA_EXPTE.match(m["resto"]):
+            dictamenes[-1].texto = f"{dictamenes[-1].texto} {t.strip()}"
+            continue
+        # El número del dictamen en un párrafo aparte ("XI" y abajo "Dictamen de la Comisión…")
+        if en_despacho and (mr := RE_ROMANO_SOLO.match(t)) and romano(mr["n"].upper()):
+            numero_suelto = (mr["n"].upper(), p.i)
+            continue
+        if en_despacho and RE_DICTAMEN_SIN_NUMERO.match(t):
+            rot, i_num = numero_suelto or ("", p.i)
+            dictamenes.append(Dictamen(i_num, romano(rot) if rot else 0, rot, t.strip(), False))
+            numero_suelto = None
+            continue
         if m := RE_COPETE.match(t):
             if actual:
                 actual.fin = p.i - 1
@@ -279,6 +299,10 @@ def controlar_dictamenes(D: list[Dictamen], prefijo: str, lista: str, nueva_list
     ant = 0
     for k, x in enumerate(D):
         sig = D[k + 1].numero if k + 1 < len(D) else None
+        if not x.numero:                    # "Dictamen de la Comisión…" sin número adelante
+            add(f"{prefijo}_DICTAMEN_SIN_NUMERO", "ERROR", x.i,
+                f"{lista}: dictamen sin número después del {romano_a_texto(ant) or '(inicio)'}")
+            continue
         if x.numero == ant + 1:
             ant = x.numero
         elif nueva_lista_en_i and x.numero == 1:
@@ -322,6 +346,7 @@ def controlar(b: Boletin) -> list[Hallazgo]:
             f"sigue al de la sesión ordinaria")
 
     H += controlar_dictamenes(b.dictamenes, "BAE", "Despacho de Comisión")
+    H += dictamen.controlar_lista(b.dictamenes, "BAE", "Despacho de Comisión")
 
     # Formato del copete: si es la forma de todo el Boletín, un solo aviso (no uno por proyecto)
     sin_tipo = [p for p in b.proyectos if not p.tipo_copete]
@@ -397,6 +422,7 @@ CATALOGO = {
     "BAE_TIPO_CUERPO": "El encabezado del proyecto ('PROYECTO DE LEY') y su fórmula ('DECLARA') son de tipos distintos.",
     "BAE_SECCION": "Un proyecto está en la sección de otro tipo (una ley entre las declaraciones).",
     "BAE_ARTICULO_SALTO": "El articulado del proyecto salta un número o repite uno (los artículos citados de otra ley no cuentan).",
+    **dictamen.catalogo_lista("BAE", "Despacho de Comisión"),
 }
 
 
