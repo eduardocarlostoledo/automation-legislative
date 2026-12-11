@@ -18,6 +18,11 @@ pip install -r requirements-revisor.txt
 streamlit run revisor_diario.py
 ```
 
+El motor es un paquete (`revisor/`) preparado para revisar también los demás documentos
+legislativos: proyectos, dictámenes, leyes, versiones taquigráficas, planes de labor y Boletines de
+Asuntos Entrados. Se suman de a uno, cada uno calibrado con documentos reales. Ver
+[§4.1](#41-módulos).
+
 ---
 
 ## Índice
@@ -109,6 +114,17 @@ python informe_sesion.py 402
 python informe_sesion.py informe.pdf "DIARIO.docx"
 ```
 
+**Para cualquier tipo de documento: `python -m revisor`.** Detecta el tipo de cada documento por su
+texto, o se indica con `--tipo`. Lee .docx, .txt y .pdf. Hoy reconoce el diario; los demás tipos se
+irán sumando.
+
+```powershell
+python -m revisor --tipos                                    # los tipos de documento que reconoce
+python -m revisor "DIARIO.docx"                              # detecta el tipo y revisa
+python -m revisor C:\ruta\carpeta --csv hallazgos.csv         # todos los .docx/.txt/.pdf (columna "tipo")
+python -m revisor "DIARIO.docx" --tipo diario --anotar --informe 402
+```
+
 ### 2.3 Como librería
 
 ```python
@@ -126,6 +142,17 @@ for h in hallazgos:
     print(h)                                         # [ERROR  ] FECHA  p.28  …
 
 open("DIARIO_REVISADO.docx", "wb").write(ed.anotar_docx("DIARIO.docx", hallazgos))
+```
+
+Con el paquete, para cualquier tipo de documento:
+
+```python
+import revisor
+from revisor.nucleo.lectura import leer_documento
+
+parrafos = leer_documento("DOCUMENTO.docx")          # .docx, .txt o .pdf
+tipo, puntajes = revisor.detectar(parrafos)          # o revisor.obtener("diario")
+revision = tipo.revisar(parrafos)                    # .documento, .hallazgos, .resumen
 ```
 
 ### 2.4 Herramientas de mantenimiento (`herramientas/`)
@@ -253,42 +280,62 @@ Los **AVISO** (formato) nunca cambian el veredicto.
 
 ### 4.1 Módulos
 
+El revisor es un paquete, `revisor/`, pensado para revisar **distintos tipos de documento
+legislativo** con un núcleo común. Hoy revisa el Diario de Sesión. Los siguientes tipos (Boletín de
+Asuntos Entrados, proyectos, versiones taquigráficas, dictámenes, leyes y planes de labor) se suman
+de a uno, cada uno calibrado con documentos reales.
+
 ```mermaid
 flowchart TB
     subgraph UI["Presentación"]
-        R["revisor_diario.py<br/>web Streamlit, 319 líneas"]
+        R["revisor_diario.py<br/>web Streamlit"]
+        C["python -m revisor<br/>línea de comandos para cualquier tipo"]
     end
-    subgraph MOTOR["Motor (sin dependencia de Streamlit)"]
-        E["estructura_diario.py<br/>lectura, parser, padrón, controles,<br/>anotar_docx y CLI, 1.370 líneas"]
-        I["informe_sesion.py<br/>lectura del PDF y cruce, 484 líneas"]
+    subgraph PAQ["Paquete revisor/ (sin dependencia de Streamlit)"]
+        REG["registro.py<br/>tipos de documento y detección del tipo"]
+        subgraph NUC["nucleo/ (común a todos los tipos)"]
+            N1["lectura: .docx, .txt, .pdf"]
+            N2["texto y numerales"]
+            N3["claves de expediente y sanción"]
+            N4["padrón"]
+            N5["hallazgos"]
+            N6["comentarios de Word"]
+        end
+        subgraph DOC["documentos/ (uno por tipo)"]
+            D1["diario.py<br/>zonas, 48 controles"]
+            D2["informe_sesion.py<br/>cruce con el diario"]
+        end
     end
-    subgraph DATOS["Datos"]
-        P[("padron_diputados.json<br/>83 mandatos")]
-        D[/"Diario .docx"/]
-        F[/"Informe de Sesión .pdf"/]
-        N(("Intranet<br/>parlamentario.crm"))
-    end
-    subgraph TOOLS["herramientas/"]
-        T1["probar.py"]
-        T2["calibrar_informes.py"]
-        T3["comparar_corridas.py"]
-        T4["proponer_padron.py"]
+    subgraph COMPAT["Compatibilidad (alias del paquete)"]
+        E["estructura_diario.py"]
+        I["informe_sesion.py"]
     end
     R --> E
     R --> I
-    I --> E
-    E --> P
-    E --> D
-    I --> F
-    I -.-> N
-    T1 --> R
-    T2 --> I
-    T3 -.->|"compara los CSV de"| E
-    T4 -.-> P
+    C --> REG
+    E -.->|"es el mismo módulo"| D1
+    I -.->|"es el mismo módulo"| D2
+    REG --> D1
+    D1 --> NUC
+    D2 --> D1
 ```
 
-La separación clave: **el motor no sabe que existe Streamlit**. `revisor_diario.py` es una capa
-delgada de presentación; la misma revisión corre por CLI, desde otro script o desde las pruebas.
+Dos separaciones clave:
+
+- **El motor no sabe que existe Streamlit.** `revisor_diario.py` es una capa delgada de
+  presentación; la misma revisión corre por CLI, desde otro script o desde las pruebas.
+- **El núcleo no sabe de ningún tipo de documento.** Lo que es propio del diario (zonas, controles,
+  catálogo) vive en `documentos/diario.py`; lo que sirve para cualquier documento (leer, normalizar
+  texto, reconocer un expediente o una sanción, identificar a un diputado, anotar el .docx), en
+  `nucleo/`.
+
+`estructura_diario.py` e `informe_sesion.py` siguen en la raíz como **alias**: `import
+estructura_diario` devuelve el mismo módulo que `revisor.documentos.diario`. Así siguen funcionando
+la web, las herramientas, las pruebas y los comandos de siempre. El código se edita en `revisor/`.
+
+**Contrato de un tipo de documento** (`revisor/registro.py`): `reconocer(párrafos) → 0..1` (qué
+tanto parece de ese tipo, por señales del texto), `revisar(párrafos) → Revision` (parsea y corre los
+controles) y su `catalogo`. Cómo agregar uno: [DESARROLLO.md §5b](DESARROLLO.md).
 
 ### 4.2 Flujo de datos
 
@@ -512,11 +559,14 @@ En la web, este diario da **"🟡 Sin errores bloqueantes — 2 puntos para revi
 
 | Componente | Líneas | Contenido |
 |---|---:|---|
-| `estructura_diario.py` | 1.408 | Lectura robusta del .docx, 15 dataclasses, parser de zonas, padrón, 48 controles, comentarios de Word, CLI |
-| `informe_sesion.py` | 485 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
+| `revisor/nucleo/` | 480 | Lectura robusta de .docx, .txt y .pdf; texto y numerales; claves de expediente y sanción; padrón; hallazgos; comentarios de Word |
+| `revisor/documentos/diario.py` | 1.093 | Parser de zonas, 12 dataclasses del diario, asistencia, 48 controles, CLI |
+| `revisor/documentos/informe_sesion.py` | 484 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
+| `revisor/registro.py`, `__main__.py`, `__init__.py` | 206 | Tipos de documento, detección del tipo, línea de comandos común |
 | `revisor_diario.py` | 319 | Web: veredicto, 5 pestañas, descargas |
-| `herramientas/*.py` | 855 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reportes de diarios y de informes |
-| **Total del revisor** | **≈ 3.070** | 52 expresiones regulares compiladas, 61 códigos de control |
+| `estructura_diario.py`, `informe_sesion.py` | 46 | Alias del paquete (compatibilidad) |
+| `herramientas/*.py` | 886 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reportes de diarios y de informes |
+| **Total del revisor** | **≈ 3.510** | 52 expresiones regulares compiladas, 61 códigos de control |
 | Documentación | ≈ 950 | `ESTRUCTURA_DIARIO.md`, `DESARROLLO.md`, `CAMBIOS.md` |
 
 ### 8.2 Dónde estuvo lo difícil
@@ -663,8 +713,9 @@ Ordenadas por relación beneficio / esfuerzo.
 | Archivo / carpeta | Qué es |
 |---|---|
 | `revisor_diario.py` | **La web** (Streamlit). Punto de entrada principal |
-| `estructura_diario.py` | Motor: lectura, parser, padrón, controles, comentarios de Word, CLI |
-| `informe_sesion.py` | Lectura del Informe de Sesión (PDF) y cruce con el diario |
+| `revisor/` | **El motor**, como paquete: `nucleo/` (lo común a todos los tipos de documento), `documentos/` (uno por tipo: hoy `diario.py`, y `informe_sesion.py` para el cruce), `registro.py` (tipos y detección) y `__main__.py` (`python -m revisor`) |
+| `estructura_diario.py` | Alias de `revisor/documentos/diario.py`: `import estructura_diario` y `python estructura_diario.py …` siguen funcionando |
+| `informe_sesion.py` | Alias de `revisor/documentos/informe_sesion.py` |
 | `padron_diputados.json` | Mandatos de diputados con `desde`/`hasta`. **Se edita a mano** |
 | `requirements-revisor.txt` | Dependencias del revisor, con versiones fijas |
 | `respaldo/revisor_2026-12-10/` | Copia autosuficiente del revisor de la versión `revisor-2026-12-10` (ver su `LEEME.md`). Se corre con `streamlit run respaldo\revisor_2026-12-10\revisor_diario.py`. La versión anterior está en la etiqueta `revisor-2026-12-09` |

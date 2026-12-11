@@ -15,6 +15,9 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
 4. Formatos poco comunes que daban falsos positivos: asistencia de un nombre por párrafo con un
    apellido en minúsculas (07-12-2016), un punto del debate que empieza como el Boletín y la
    numeración C.R./C.L.P.R. de la Comisión Legislativa Permanente (14-11-2024, 29-01-2025).
+5. Núcleo y registro: estructura_diario/informe_sesion son el mismo módulo que el paquete
+   revisor; el diario se registra y se detecta; un Boletín o una versión taquigráfica no se
+   confunden con un diario; se leen .txt (UTF-8 y Windows-1252) y .pdf.
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
 Las pruebas 2 y 3 necesitan la intranet (parlamentario.crm) o el PDF en herramientas/informes/.
@@ -109,6 +112,33 @@ def formatos_poco_comunes():
              "29-01-2025: la resolución C.R./C.L.P.R. 01-2024/25 se lee en el Apéndice y en su remisión")
 
 
+def nucleo_y_registro():
+    """El revisor de documentación legislativa: paquete revisor/, registro de tipos y lectura."""
+    print("5. Núcleo y registro de tipos de documento")
+    import revisor
+    from revisor.documentos import diario, informe_sesion
+    from revisor.nucleo.lectura import leer_documento
+
+    chequear(ed is diario and isn is informe_sesion,
+             "estructura_diario e informe_sesion son el mismo módulo que el paquete, no copias")
+    chequear([t.clave for t in revisor.tipos()][:1] == ["diario"], "el diario está registrado")
+    ps = leer_documento(RAIZ / "DIARIO 25-06-2026 VT COMPLETA.docx")
+    tipo, puntajes = revisor.detectar(ps)
+    chequear(tipo is not None and tipo.clave == "diario" and puntajes["diario"] == 1.0,
+             f"un diario se reconoce como diario {puntajes}")
+    rev = tipo.revisar(ps) if tipo else None
+    chequear(rev is not None and len(rev.hallazgos) == 4, "revisar() da los 4 hallazgos del diario de muestra")
+    for nombre, que in (("BAE 27 08 26.txt", "un Boletín (.txt)"), ("vt 18-06.txt", "una versión taquigráfica (.txt)")):
+        ps = leer_documento(RAIZ / nombre)
+        tipo, puntajes = revisor.detectar(ps)
+        chequear(len(ps) > 500 and tipo is None, f"{que} se lee y no se confunde con un diario {puntajes}")
+    ps = leer_documento(AQUI / "informes" / "402.pdf")
+    chequear(any("PERÍODO LEGISLATIVO" in p.texto for p in ps) and ps[-1].pagina > 1,
+             "un PDF se lee línea por línea, con su página")
+    ps = leer_documento(RAIZ / "fase1-oradores.txt")
+    chequear(any("ñ" in p.texto or "á" in p.texto for p in ps), "un .txt en Windows-1252 se lee con sus acentos")
+
+
 def web():
     print("3. Web completa (AppTest)")
     try:
@@ -145,5 +175,6 @@ if __name__ == "__main__":
     lectura_informe()
     web()
     formatos_poco_comunes()
+    nucleo_y_registro()
     print(f"\n{'TODO OK' if not fallas else f'{len(fallas)} FALLA(S)'}")
     sys.exit(1 if fallas else 0)

@@ -29,9 +29,18 @@ El corpus con que se calibró:
 
 | Archivo | Qué es | Depende de |
 |---|---|---|
-| `estructura_diario.py` | Lectura del .docx, parser de zonas, padrón, todos los controles del diario, comentarios de Word, CLI | python-docx |
-| `informe_sesion.py` | Lectura del Informe de Sesión (PDF) y cruce con el diario | estructura_diario, pdfplumber (sólo al leer un PDF) |
-| `revisor_diario.py` | La web (Streamlit) | los dos anteriores, pandas |
+| `revisor/nucleo/lectura.py` | `Parrafo`; lectura de .docx (con reparación de imágenes dañadas y nivel de esquema efectivo), .txt (UTF-8 o Windows-1252) y .pdf (línea a línea, con página); `leer_documento` elige por extensión | python-docx, pdfplumber (sólo PDF) |
+| `revisor/nucleo/texto.py` | `norm`, `sin_acentos`, romanos, cardinales y ordinales en palabras, meses | — |
+| `revisor/nucleo/claves.py` | Expediente canónico (`expte`, `RE_EXPEDIENTE`) y clave de sanción (`_clave`/`clave_sancion`, `_fmt`/`texto_clave`) | — |
+| `revisor/nucleo/padron.py` | `Mandato`, `cargar_padron`, `en_funciones`, `_identificar` (homónimos, nombres incompletos, erratas) | `padron_diputados.json` |
+| `revisor/nucleo/hallazgos.py` | `Hallazgo`, gravedades, orden e íconos | — |
+| `revisor/nucleo/word.py` | `anotar_docx`: copia del .docx con un comentario por párrafo con hallazgo | python-docx |
+| `revisor/registro.py` | `TipoDocumento` (contrato de un tipo), `Revision`, `registrar`, `tipos`, `obtener`, `detectar` | — |
+| `revisor/documentos/diario.py` | Parser de zonas del diario, asistencia, sus 48 controles, catálogo, CLI; se registra como tipo `diario` | núcleo |
+| `revisor/documentos/informe_sesion.py` | Lectura del Informe de Sesión (PDF) y cruce con el diario | diario, pdfplumber (sólo al leer un PDF) |
+| `revisor/__main__.py` | `python -m revisor`: detecta el tipo de cada documento y lo revisa | registro |
+| `estructura_diario.py`, `informe_sesion.py` | **Alias** de los dos módulos de arriba (vía `sys.modules`), para que la web, las herramientas, las pruebas y los comandos de siempre sigan funcionando | revisor |
+| `revisor_diario.py` | La web (Streamlit) | los dos alias, pandas |
 | `padron_diputados.json` | Mandatos de los diputados (desde/hasta). **Fuente curada a mano** | — |
 | `requirements-revisor.txt` | streamlit, python-docx, pandas, pdfplumber | — |
 | `ESTRUCTURA_DIARIO.md` | Reglas: zonas, patrones, controles, cifras medidas, errores reales | — |
@@ -77,6 +86,10 @@ anotar_docx(origen, hallazgos) ──▶ .docx con un comentario de Word por pá
 
 ### Invariantes que conviene no romper
 
+- **El código se edita en `revisor/`**, no en `estructura_diario.py` ni en `informe_sesion.py` de la
+  raíz: esos dos son alias (`sys.modules`) de `revisor/documentos/diario.py` y
+  `revisor/documentos/informe_sesion.py`. Lo que sirve para más de un tipo de documento va en
+  `revisor/nucleo/`; lo propio de un tipo, en su módulo de `revisor/documentos/`.
 - **`Parrafo.i` es el índice entre los párrafos no vacíos**, y es el que se reporta y el que
   usa `anotar_docx` para ubicar el comentario (recorre igual: `p.text.strip()` no vacío).
 - **`Parrafo.i` no es la posición en la lista cuando se filtra.** `parsear` trabaja sin el índice
@@ -135,14 +148,47 @@ Cada una salió de medir el corpus. Antes de cambiarlas, volver a medir.
    El mensaje nombra **qué** y **dónde**: "FONSECA, Francisco: en funciones el … y no figura…",
    no "faltan 2". Si hay una corrección posible, el mensaje la trae (ver `remision()`).
 3. **Párrafo.** Pasar el `Parrafo.i` donde se corrige: con él se ubica el comentario de Word.
-4. **Catálogo.** Agregar el código a `CATALOGO` (en `estructura_diario.py` o `informe_sesion.py`):
-   la web lo muestra en la barra lateral y en el detalle.
+4. **Catálogo.** Agregar el código a `CATALOGO` (en `revisor/documentos/diario.py` o
+   `informe_sesion.py`): la web lo muestra en la barra lateral y en el detalle.
 5. **Documentar.** Fila en la tabla de ESTRUCTURA_DIARIO.md §5 (o §6), con la cifra medida.
 6. **Calibrar y probar** (sección 6). Revisar a mano **todos** los ERROR nuevos en el documento.
 7. **Anotar** en CAMBIOS.md.
 
 Si el control depende de un dato nuevo del documento, agregarlo al modelo (`Diario`, `Sancion`…)
 con un campo con valor por defecto, para no romper a quien construye esos objetos.
+
+---
+
+## 5b. Cómo agregar un tipo de documento
+
+El revisor de documentación legislativa suma los tipos de a uno, calibrados como el diario: Boletín
+de Asuntos Entrados (con los proyectos que trae), versión taquigráfica (con los dictámenes), leyes y
+plan de labor. Para cada uno:
+
+1. **Juntar el corpus y medir.** Documentos reales del tipo (ver dónde están en
+   ESTRUCTURA_DIARIO.md y en la memoria del proyecto). Leerlos con
+   `revisor.nucleo.lectura.leer_documento` y medir con scripts sueltos: partes, patrones, qué
+   varía entre épocas. Las reglas se escriben con esas cifras, como en ESTRUCTURA_DIARIO.md.
+2. **Escribir `revisor/documentos/<tipo>.py`** con:
+   - un modelo (dataclasses) y `parsear(parrafos)`;
+   - `controlar(documento) -> list[Hallazgo]` y su `CATALOGO`;
+   - `reconocer(parrafos) -> float` (0 a 1) con señales del **texto**, nunca del nombre del archivo.
+     Tiene que dar puntaje bajo con los otros tipos: probarlo contra el corpus de todos;
+   - `revisar(parrafos) -> registro.Revision`, y al final
+     `TIPO = registro.registrar(registro.TipoDocumento("<tipo>", "<Nombre>", reconocer, revisar, CATALOGO))`.
+3. **Usar el núcleo**, no copiarlo: expedientes y sanciones por sus claves (`nucleo/claves.py`),
+   personas contra el padrón (`nucleo/padron.py`), texto normalizado (`nucleo/texto.py`). Si algo
+   nuevo sirve para más de un tipo, va al núcleo.
+4. **Importarlo** en `revisor/documentos/__init__.py`.
+5. **Cruces.** Lo más valioso es comparar documentos entre sí (Boletín ↔ zona del Boletín del
+   diario, plan de labor ↔ debate, versión taquigráfica ↔ diario, dictamen ↔ proyecto, ley ↔
+   Apéndice ↔ informe). Van en el módulo del tipo nuevo, con el mismo esquema que `informe_sesion.cruzar`.
+6. **Calibrar**: corrida de referencia del tipo en CSV, revisión a mano de todos los ERROR, pruebas en
+   `herramientas/probar.py` (incluido que `detectar` no lo confunda con otro tipo) y su documento de
+   reglas (`ESTRUCTURA_<TIPO>.md`). Anotar en CAMBIOS.md.
+
+Una revisión de un tipo **no puede cambiar las de los otros**: después de cada cambio, las corridas de
+referencia de todos los tipos tienen que salir iguales (sección 6).
 
 ---
 
@@ -162,6 +208,9 @@ python herramientas\comparar_corridas.py hallazgos_informes_sesion.csv %TEMP%\in
 Cada hallazgo que **desaparece** es un falso positivo corregido o un control roto: hay que saber
 cuál. Si el cambio es bueno, reemplazar las corridas de referencia por las nuevas y actualizar las
 cifras de ESTRUCTURA_DIARIO.md.
+
+`python -m revisor CARPETA --csv …` sobre el corpus tiene que dar las mismas filas, en el mismo orden,
+con la columna `tipo` agregada (y reconocer los 56 como `diario`).
 
 Referencia al 10-12-2026: 56 diarios, 829 hallazgos, 40 diarios con al menos un ERROR · 31 sesiones
 cruzadas, 2.672 sanciones informadas, 2.591 (97%) sin observaciones. Después de reemplazar las

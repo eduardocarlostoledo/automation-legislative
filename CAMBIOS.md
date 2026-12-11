@@ -1,5 +1,29 @@
 # Cambios
 
+## 2026-12-10 — Revisor de documentación legislativa, fase 1: núcleo común
+
+Primer paso para revisar, además del diario, proyectos, dictámenes, leyes, versiones taquigráficas,
+planes de labor y Boletines de Asuntos Entrados, cada uno calibrado como el diario
+(DESARROLLO.md §5b).
+
+- **Paquete `revisor/`**:
+  - `nucleo/`: lo común a todos los tipos. Lectura de .docx, .txt (UTF-8 o Windows-1252) y .pdf
+    (línea a línea, con página), texto y numerales, claves de expediente y sanción, padrón,
+    hallazgos y comentarios de Word.
+  - `documentos/diario.py` e `informe_sesion.py`: el revisor del diario y el cruce con el informe,
+    movidos sin cambiar una línea de su lógica, cortando por líneas exactas.
+  - `registro.py`: el contrato de un tipo de documento (`reconocer`, `revisar`, `catalogo`) y la
+    detección automática del tipo. El diario es el primer tipo registrado.
+  - `python -m revisor`: una línea de comandos para cualquier tipo, que detecta el tipo de cada
+    documento.
+- `estructura_diario.py` e `informe_sesion.py` quedan como **alias** del paquete: la web, las
+  herramientas, las pruebas y los comandos de siempre funcionan igual.
+- `Parrafo` suma `pagina` (para los PDF), con valor por defecto.
+- **Verificado sin cambios de resultado**: la corrida de los 56 diarios y la de informes (con su
+  resumen) salen idénticas byte a byte; `python -m revisor` da las mismas 829 filas y reconoce los 56
+  diarios. Un Boletín, una versión taquigráfica y un informe en PDF no se confunden con un diario.
+- `herramientas/probar.py`, sección 5: 8 pruebas del núcleo y del registro. 28/28 OK.
+
 ## 2026-12-10 — 56 diarios, cuatro falsos positivos corregidos, reporte por diario
 
 ### Corrida de referencia
