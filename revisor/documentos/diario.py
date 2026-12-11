@@ -1064,6 +1064,12 @@ def main(argv):
 # Registro en el revisor de documentacion legislativa (revisor/registro.py)
 # ─────────────────────────────────────────────────────────────────────────────────────────
 
+def es_apertura(texto: str) -> bool:
+    """La acotación de apertura con su fecha en palabras. Un fundamento que empieza "En Posadas
+    específicamente, …" (Boletín del 21-08-2025) no es la apertura."""
+    return bool(RE_ACOT_APERTURA.match(texto) and RE_FECHA_PALABRAS.search(texto))
+
+
 def reconocer(ps: list[Parrafo]) -> float:
     """
     Que tanto parece un Diario de Sesion, por cinco señales del texto: la acotacion de apertura
@@ -1072,7 +1078,7 @@ def reconocer(ps: list[Parrafo]) -> float:
     taquigrafica comparte el debate, pero no la portada ni el Apendice.
     """
     senales = (
-        any(RE_ACOT_APERTURA.match(p.texto) for p in ps),
+        any(es_apertura(p.texto) for p in ps),
         any(RE_PRESENTES.match(p.texto) for p in ps),
         sum(1 for p in ps if RE_ORADOR.match(p.texto) or RE_ORADOR_SIN_GUION.match(p.texto)) >= 5,
         any(RE_ERA_LA_HORA.match(p.texto) for p in ps),

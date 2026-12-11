@@ -115,8 +115,8 @@ python informe_sesion.py informe.pdf "DIARIO.docx"
 ```
 
 **Para cualquier tipo de documento: `python -m revisor`.** Detecta el tipo de cada documento por su
-texto, o se indica con `--tipo`. Lee .docx, .txt y .pdf. Hoy reconoce el diario; los demás tipos se
-irán sumando.
+texto, o se indica con `--tipo`. Lee .docx, .txt y .pdf. Hoy reconoce el **diario** y el **Boletín de
+Asuntos Entrados** (con los proyectos que trae); los demás tipos se irán sumando.
 
 ```powershell
 python -m revisor --tipos                                    # los tipos de documento que reconoce
@@ -281,9 +281,10 @@ Los **AVISO** (formato) nunca cambian el veredicto.
 ### 4.1 Módulos
 
 El revisor es un paquete, `revisor/`, pensado para revisar **distintos tipos de documento
-legislativo** con un núcleo común. Hoy revisa el Diario de Sesión. Los siguientes tipos (Boletín de
-Asuntos Entrados, proyectos, versiones taquigráficas, dictámenes, leyes y planes de labor) se suman
-de a uno, cada uno calibrado con documentos reales.
+legislativo** con un núcleo común. Hoy revisa el Diario de Sesión y el Boletín de Asuntos Entrados
+(con los proyectos que trae; reglas y cifras en [ESTRUCTURA_BOLETIN.md](ESTRUCTURA_BOLETIN.md)). Los
+siguientes tipos (versiones taquigráficas con sus dictámenes, leyes y planes de labor) se suman de a
+uno, cada uno calibrado con documentos reales.
 
 ```mermaid
 flowchart TB
@@ -304,6 +305,7 @@ flowchart TB
         subgraph DOC["documentos/ (uno por tipo)"]
             D1["diario.py<br/>zonas, 48 controles"]
             D2["informe_sesion.py<br/>cruce con el diario"]
+            D3["boletin.py<br/>Boletín de Asuntos Entrados, 13 controles"]
         end
     end
     subgraph COMPAT["Compatibilidad (alias del paquete)"]
@@ -316,6 +318,8 @@ flowchart TB
     E -.->|"es el mismo módulo"| D1
     I -.->|"es el mismo módulo"| D2
     REG --> D1
+    REG --> D3
+    D3 --> NUC
     D1 --> NUC
     D2 --> D1
 ```
@@ -501,9 +505,11 @@ lista para pegar: `falta '*Ver Comunicación C.R./C. 7-2026/27, en Apéndice'`.
 
 ## 6. Catálogo de controles (resumen)
 
-61 controles en total. La tabla completa, con la regla exacta y cuántas veces disparó en el
-corpus, está en [ESTRUCTURA_DIARIO.md §5 y §6](ESTRUCTURA_DIARIO.md). También se ven en la barra
-lateral de la web.
+El diario tiene 61 controles (48 propios y 13 del cruce con el informe). La tabla completa, con la
+regla exacta y cuántas veces disparó en el corpus, está en [ESTRUCTURA_DIARIO.md §5 y §6](ESTRUCTURA_DIARIO.md).
+También se ven en la barra lateral de la web. El **Boletín de Asuntos Entrados** suma 13 controles
+más (`BAE_*`: tipo del copete contra el cuerpo, expediente repetido, numeración de dictámenes y de
+artículos, sección, número de Boletín), detallados en [ESTRUCTURA_BOLETIN.md](ESTRUCTURA_BOLETIN.md).
 
 | Familia | Códigos | Qué responde |
 |---|---|---|
@@ -560,14 +566,15 @@ En la web, este diario da **"🟡 Sin errores bloqueantes — 2 puntos para revi
 | Componente | Líneas | Contenido |
 |---|---:|---|
 | `revisor/nucleo/` | 480 | Lectura robusta de .docx, .txt y .pdf; texto y numerales; claves de expediente y sanción; padrón; hallazgos; comentarios de Word |
-| `revisor/documentos/diario.py` | 1.093 | Parser de zonas, 12 dataclasses del diario, asistencia, 48 controles, CLI |
+| `revisor/documentos/diario.py` | 1.099 | Parser de zonas, 12 dataclasses del diario, asistencia, 48 controles, CLI |
+| `revisor/documentos/boletin.py` | 431 | Parser del Boletín (secciones, copetes, proyectos, dictámenes), 13 controles |
 | `revisor/documentos/informe_sesion.py` | 484 | Lectura de tablas PDF con filas partidas, 13 controles de cruce |
 | `revisor/registro.py`, `__main__.py`, `__init__.py` | 206 | Tipos de documento, detección del tipo, línea de comandos común |
 | `revisor_diario.py` | 319 | Web: veredicto, 5 pestañas, descargas |
 | `estructura_diario.py`, `informe_sesion.py` | 46 | Alias del paquete (compatibilidad) |
-| `herramientas/*.py` | 886 | Pruebas de humo, calibración, comparación de corridas, propuesta de padrón, reportes de diarios y de informes |
-| **Total del revisor** | **≈ 3.510** | 52 expresiones regulares compiladas, 61 códigos de control |
-| Documentación | ≈ 950 | `ESTRUCTURA_DIARIO.md`, `DESARROLLO.md`, `CAMBIOS.md` |
+| `herramientas/*.py` | 1.122 | Pruebas de humo, calibración del diario, del informe y del Boletín, comparación de corridas, corpus de Boletines, padrón, reportes |
+| **Total del revisor** | **≈ 4.190** | 76 expresiones regulares compiladas, 74 códigos de control |
+| Documentación | ≈ 1.100 | `ESTRUCTURA_DIARIO.md`, `ESTRUCTURA_BOLETIN.md`, `DESARROLLO.md`, `CAMBIOS.md` |
 
 ### 8.2 Dónde estuvo lo difícil
 
@@ -713,7 +720,7 @@ Ordenadas por relación beneficio / esfuerzo.
 | Archivo / carpeta | Qué es |
 |---|---|
 | `revisor_diario.py` | **La web** (Streamlit). Punto de entrada principal |
-| `revisor/` | **El motor**, como paquete: `nucleo/` (lo común a todos los tipos de documento), `documentos/` (uno por tipo: hoy `diario.py`, y `informe_sesion.py` para el cruce), `registro.py` (tipos y detección) y `__main__.py` (`python -m revisor`) |
+| `revisor/` | **El motor**, como paquete: `nucleo/` (lo común a todos los tipos de documento), `documentos/` (uno por tipo: hoy `diario.py` y `boletin.py`, e `informe_sesion.py` para el cruce), `registro.py` (tipos y detección) y `__main__.py` (`python -m revisor`) |
 | `estructura_diario.py` | Alias de `revisor/documentos/diario.py`: `import estructura_diario` y `python estructura_diario.py …` siguen funcionando |
 | `informe_sesion.py` | Alias de `revisor/documentos/informe_sesion.py` |
 | `padron_diputados.json` | Mandatos de diputados con `desde`/`hasta`. **Se edita a mano** |
@@ -723,13 +730,16 @@ Ordenadas por relación beneficio / esfuerzo.
 | `fase1-*.txt` | Análisis exploratorio (jul-2026) del diario del 15-06-2023 y su PDF: estilos, macroestructura, segmentos, oradores, mapa de páginas .docx → PDF y fuentes del PDF. Varios están en Windows-1252, no en UTF-8 |
 | `respaldo/diarios/` | **Sólo local, no está en git** (el repo es público). Copia de los 56 diarios del corpus (656 MB) con `MANIFIESTO.sha256` para verificarla y un `LEEME.md` que explica cómo usarla en lugar del corpus original (`$env:DIARIOS`) |
 | `.gitignore` | Lo que no se versiona: cachés de Python, comprimidos, `respaldo/diarios/`, salidas generadas, temporales de Word |
-| `herramientas/` | `probar.py`, `calibrar_informes.py`, `comparar_corridas.py`, `proponer_padron.py`, `reporte_errores.py`, `reporte_informes.py`; `informes/` = caché de PDFs |
+| `herramientas/` | `probar.py`, `calibrar_informes.py`, `calibrar_boletines.py`, `armar_corpus_bae.py`, `comparar_corridas.py`, `proponer_padron.py`, `reporte_errores.py`, `reporte_informes.py`; `informes/` = caché de PDFs |
+| `corpus/` | **Sólo local, no está en git.** `corpus/bae/`: los Boletines .docx de Z: para calibrar (sin duplicados, con nombres neutros; `ORIGEN.csv` dice de qué archivo salió cada uno). Se arma con `armar_corpus_bae.py` |
 | `reportes/errores_diarios.md` | **Los errores de cada diario**, por fecha, para corregirlos o informarlos. Se regenera con `reporte_errores.py` |
 | `reportes/errores_informes.md` | **El cruce de cada informe de sesión** con su diario, y los errores de los propios informes para informar a Asuntos Parlamentarios. Se regenera con `reporte_informes.py` |
 | `hallazgos_50_diarios.csv` | Corrida de referencia sobre los 56 diarios del corpus (regenerada el 10-12-2026) |
 | `hallazgos_informes_sesion.csv` | Corrida de referencia del cruce con 31 informes |
 | `hallazgos_informes_sesion.resumen.csv` | Resumen por informe de esa corrida: sanciones, coincidencias y los informes que no se cruzaron, con el motivo |
-| `ESTRUCTURA_DIARIO.md` | **Qué** se controla: zonas, patrones, catálogo, cifras y errores reales |
+| `hallazgos_boletines.csv` | Corrida de referencia del revisor del Boletín: 34 Boletines sueltos y la zona del Boletín de 54 diarios |
+| `ESTRUCTURA_DIARIO.md` | **Qué** se controla en el diario: zonas, patrones, catálogo, cifras y errores reales |
+| `ESTRUCTURA_BOLETIN.md` | Lo mismo para el Boletín de Asuntos Entrados |
 | `DESARROLLO.md` | **Cómo** está hecho: invariantes, decisiones, cómo agregar y verificar un control |
 | `CAMBIOS.md` | Historial de cambios fechado |
 | `DIARIO 25-06-2026 VT COMPLETA.docx` | Diario de muestra |
@@ -758,6 +768,8 @@ Ordenadas por relación beneficio / esfuerzo.
 
 ## 14. Documentación relacionada
 
+- [ESTRUCTURA_BOLETIN.md](ESTRUCTURA_BOLETIN.md): estructura del Boletín de Asuntos Entrados, sus
+  controles, las cifras medidas en 88 Boletines y los errores reales encontrados.
 - [ESTRUCTURA_DIARIO.md](ESTRUCTURA_DIARIO.md): estructura del diario, reglas de cada control,
   cifras medidas y errores reales encontrados.
 - [DESARROLLO.md](DESARROLLO.md): guía para mantener y ampliar el revisor (invariantes, decisiones,

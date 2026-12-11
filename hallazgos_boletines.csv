@@ -1,0 +1,299 @@
+﻿archivo;origen;gravedad;codigo;parrafo;mensaje
+2025-05-08 BAE (2).docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;108;10 de 10 dictámenes sin guion entre el número y el texto (el primero: I)
+2025-05-08 BAE (2).docx;suelto;AVISO;BAE_COPETE_FORMATO;119;28 de 28 copetes: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…' (el primero: D-66826/25)
+2025-05-08 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;108;38 de 38 dictámenes sin guion entre el número y el texto (el primero: I)
+2025-05-15 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;67;'XXXVII Dictamen…' sin guion: 'XXXVII- Dictamen…'
+2025-05-15 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;149;'CXIX Dictamen…' sin guion: 'CXIX- Dictamen…'
+2025-05-15 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;151;'CXXI Dictamen…' sin guion: 'CXXI- Dictamen…'
+2025-05-15 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;152;'CXXII Dictamen…' sin guion: 'CXXII- Dictamen…'
+2025-06-26 BAE.docx;suelto;ERROR;BAE_DICTAMEN_NUMERO;275;Dictamen CCXIV repetido: entre el CCXIV y el CCXVI va el CCXV
+2025-06-26 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;234;'CLXXIV Dictamen…' sin guion: 'CLXXIV- Dictamen…'
+2025-06-26 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;894;D-67756/25: el artículo 4 está dos veces
+2025-07-03 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;50;'X Dictamen…' sin guion: 'X- Dictamen…'
+2025-07-03 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;102;'LXII Dictamen…' sin guion: 'LXII- Dictamen…'
+2025-08-21 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;216;D-68217/25: el artículo 15 viene después del 13: falta el 14
+2025-08-21 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;564;D-68516/25: el artículo 14 viene después del 12: falta el 13
+2025-08-28 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;71;'XVI Dictamen…' sin guion: 'XVI- Dictamen…'
+2025-08-28 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;118;'LXIII Dictamen…' sin guion: 'LXIII- Dictamen…'
+2025-08-28 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;170;D-68626/25: el artículo 12 viene después del 10: falta el 11
+2025-08-28 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;198;D-68629/25: el artículo 2 está dos veces
+2025-08-28 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;205;D-68629/25: el artículo 5 está dos veces
+2025-08-28 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;221;D-68582/25: el copete dice 'PROYECTO DE LEY' y el proyecto es de comunicación (encabezado y fórmula)
+2025-08-28 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;237;D-68583/25: el copete dice 'PROYECTO DE LEY' y el proyecto es de comunicación (encabezado y fórmula)
+2025-09-04 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;90;'LVIII Dictamen…' sin guion: 'LVIII- Dictamen…'
+2025-09-04 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;111;'LXXIX Dictamen…' sin guion: 'LXXIX- Dictamen…'
+2025-09-04 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;169;'CXXXVII Dictamen…' sin guion: 'CXXXVII- Dictamen…'
+2025-09-11 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;1086;D-68783/25: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de comunicación (encabezado y fórmula)
+2025-09-11 BAE.docx;suelto;REVISAR;BAE_SECCION;1086;D-68783/25: proyecto de comunicación en la sección de proyectos de declaración
+2025-09-25 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;42;'IV Dictamen…' sin guion: 'IV- Dictamen…'
+2025-09-25 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;103;'LXV Dictamen…' sin guion: 'LXV- Dictamen…'
+2025-09-25 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;105;'LXVII Dictamen…' sin guion: 'LXVII- Dictamen…'
+2025-09-25 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;114;'LXXVI Dictamen…' sin guion: 'LXXVI- Dictamen…'
+2025-10-02 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;81;'XLIII Dictamen…' sin guion: 'XLIII- Dictamen…'
+2025-10-02 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;312;D-69134/25: el artículo 7 está dos veces
+2026-05-07 BAE (2).docx;suelto;ERROR;BAE_DICTAMEN_REPETIDO;136;Dictamen VII repetido en el Despacho de Comisión
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;1229;D-69446/25: el artículo 3 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;1294;D-69493/25: el artículo 13 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;1295;D-69493/25: el artículo 13 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;1296;D-69493/25: el artículo 13 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;2923;D-69771/26: el artículo 19 viene después del 17: falta el 18
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;2934;D-69771/26: el artículo 25 viene después del 23: falta el 24
+2026-05-07 BAE (2).docx;suelto;AVISO;BAE_ARTICULO_FORMATO;2964;D-69772/26: 'ARTÍCULLO 7º' mal escrito (ARTÍCULO y el número en cifras)
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;3677;D-69964/26: el artículo 3 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;5975;D-69995/26: el artículo 42 está dos veces
+2026-05-07 BAE (2).docx;suelto;REVISAR;BAE_ARTICULO_SALTO;6202;D-69449/25: el artículo 5 viene después del 3: falta el 4
+2026-05-07 BAE.docx;suelto;REVISAR;BAE_TITULO;;No se encontró el título 'BOLETÍN DE ASUNTOS ENTRADOS N° …'
+2026-05-21 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;90;'LV Dictamen…' sin guion: 'LV- Dictamen…'
+2026-05-21 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;108;'LXXIII Dictamen…' sin guion: 'LXXIII- Dictamen…'
+2026-06-04 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;791;D-70287/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-06-04 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;909;D-70289/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-06-04 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1799;D-70269/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-06-04 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1850;D-70306/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-06-11 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;35;'VI Dictamen…' sin guion: 'VI- Dictamen…'
+2026-06-11 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;91;D-70272/26: el artículo 4 está dos veces
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;40;'II Dictamen…' sin guion: 'II- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;41;'III Dictamen…' sin guion: 'III- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;42;'IV Dictamen…' sin guion: 'IV- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;43;'V Dictamen…' sin guion: 'V- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;44;'VI Dictamen…' sin guion: 'VI- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;45;'VII Dictamen…' sin guion: 'VII- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;46;'VIII Dictamen…' sin guion: 'VIII- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;47;'IX Dictamen…' sin guion: 'IX- Dictamen…'
+2026-06-18 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;48;'X Dictamen…' sin guion: 'X- Dictamen…'
+2026-06-25 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;228;D-70425/26: el artículo 6 viene después del 4: falta el 5
+2026-06-25 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;1425;D-70480/26: el copete dice 'PROYECTO DE LEY' y el proyecto es de resolución (encabezado y fórmula)
+2026-07-02 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;673;D-70527/26: el copete dice 'PROYECTO DE COMUNICACIÓN' y el proyecto es de declaración (encabezado y fórmula)
+2026-08-13 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;61;'XVIII Dictamen…' sin guion: 'XVIII- Dictamen…'
+2026-08-13 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;134;D-70611/26: el artículo 14 viene después del 12: falta el 13
+2026-08-20 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;169;D-70649/26: el artículo 10 está dos veces
+2026-08-20 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;171;D-70649/26: el artículo 13 viene después del 11: falta el 12
+2026-08-27 BAE.docx;suelto;AVISO;BAE_DICTAMEN_FORMATO;75;'XIV Dictamen…' sin guion: 'XIV- Dictamen…'
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2359;D-70893/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2389;D-70894/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2444;D-70892/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2491;D-70931/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;2523;D-70931/26: el artículo 12 viene después del 10: falta el 11
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2540;D-70902/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2567;D-70913/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2583;D-70885/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-08-27 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2606;D-70898/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-09-03 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2313;D-70956/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-09-03 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2385;D-71017/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-09-03 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;2410;D-70976/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1516;D-71043/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1532;D-71046/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1552;D-71074/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1570;D-71081/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1597;D-71102/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1613;D-71117/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1630;D-71120/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1649;D-71121/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1666;D-71056/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1700;D-71042/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1719;D-71051/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1735;D-71055/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1755;D-71059/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1780;D-71078/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1795;D-71080/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1813;D-71083/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1839;D-71086/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1854;D-71096/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1868;D-71119/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1885;D-71044/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1898;D-71049/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1913;D-71053/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1933;D-71057/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;1978;D-71084/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;2128;D-71071/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+2026-09-10 BAE.docx;suelto;REVISAR;BAE_ARTICULO_SALTO;635;D-71003/26: el artículo 2 viene después del (inicio): falta el 1
+2026-09-24 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;44;D-71019/26: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+2026-09-24 BAE.docx;suelto;AVISO;BAE_COPETE_FORMATO;47;D-70876/26: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+2026-09-24 BAE.docx;suelto;REVISAR;BAE_TIPO_CUERPO;325;D-71207/26: el encabezado dice 'PROYECTO DE RESOLUCIÓN' y la fórmula es de ley
+2026-10-08 BAE.docx;suelto;ERROR;BAE_TIPO_COPETE;469;D-71421/26: el copete dice 'PROYECTO DE LEY' y el proyecto es de declaración (encabezado y fórmula)
+2026-10-08 BAE.docx;suelto;REVISAR;BAE_SECCION;469;D-71421/26: proyecto de declaración en la sección de proyectos de ley
+07 MAY 2026 ORDINARIA.docx;diario;ERROR;BAE_DICTAMEN_REPETIDO;877;Dictamen VII repetido en el Despacho de Comisión
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;1972;D-69446/25: el artículo 3 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2037;D-69493/25: el artículo 13 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2038;D-69493/25: el artículo 13 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2039;D-69493/25: el artículo 13 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3667;D-69771/26: el artículo 19 viene después del 17: falta el 18
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3678;D-69771/26: el artículo 25 viene después del 23: falta el 24
+07 MAY 2026 ORDINARIA.docx;diario;AVISO;BAE_ARTICULO_FORMATO;3708;D-69772/26: 'ARTÍCULLO 7º' mal escrito (ARTÍCULO y el número en cifras)
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4421;D-69964/26: el artículo 3 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6719;D-69995/26: el artículo 42 está dos veces
+07 MAY 2026 ORDINARIA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6946;D-69449/25: el artículo 5 viene después del 3: falta el 4
+CLP II REUNION II SESION 29-01-2025.docx;diario;REVISAR;BAE_ARTICULO_SALTO;612;D-66869/25: el artículo 9 viene después del 7: falta el 8
+D 250925 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3088;'IV Dictamen…' sin guion: 'IV- Dictamen…'
+D 250925 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3149;'LXV Dictamen…' sin guion: 'LXV- Dictamen…'
+D 250925 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3151;'LXVII Dictamen…' sin guion: 'LXVII- Dictamen…'
+D 250925 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3160;'LXXVI Dictamen…' sin guion: 'LXXVI- Dictamen…'
+D 250925 COMPLETO TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;4716;D-69052/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario  21-05-26 TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5423;'LV Dictamen…' sin guion: 'LV- Dictamen…'
+Diario  21-05-26 TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5441;'LXXIII Dictamen…' sin guion: 'LXXIII- Dictamen…'
+Diario  21-05-26 TERMINADO.docx;diario;ERROR;BAE_TIPO_COPETE;7155;D-70172/26: el copete dice 'PROYECTO DE LEY' y el proyecto es de resolución (encabezado y fórmula)
+Diario  251002 COMPLETO TERMINADO.docx;diario;ERROR;BAE_DICTAMEN_NUMERO;3263;Dictamen XXIV fuera de la serie: entre el LXXIII y el LXXV va el LXXIV
+Diario  251002 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3232;'XLIII Dictamen…' sin guion: 'XLIII- Dictamen…'
+Diario  251002 COMPLETO TERMINADO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3463;D-69134/25: el artículo 7 está dos veces
+Diario 04-06-2026 TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;2833;D-70287/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+Diario 04-06-2026 TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;2951;D-70289/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+Diario 04-06-2026 TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;3841;D-70269/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+Diario 04-06-2026 TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;3892;D-70306/26: el copete dice 'PROYECTO DECLARACIÓN', sin 'DE'
+DIARIO 05-10-2023.docx;diario;REVISAR;BAE_TITULO;6229;El título del Boletín no trae su número ('N° …')
+DIARIO 05-10-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;6246;113 de 113 dictámenes sin guion entre el número y el texto (el primero: I)
+DIARIO 05-10-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6836;D-63533/23: el artículo 1 está dos veces
+DIARIO 05-10-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;7207;D-63533/23: el artículo 97 viene después del 95: falta el 96
+Diario 110626 TERMINADO EDUARDO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2017;'VI Dictamen…' sin guion: 'VI- Dictamen…'
+Diario 110626 TERMINADO EDUARDO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2074;D-70272/26: el artículo 4 está dos veces
+Diario 110626 TERMINADO EDUARDO.docx;diario;ERROR;BAE_TIPO_COPETE;2962;D-70347/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+DIARIO 13 08 26 VT.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1967;'XVIII Dictamen…' sin guion: 'XVIII- Dictamen…'
+DIARIO 13 08 26 VT.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2041;D-70611/26: el artículo 14 viene después del 12: falta el 13
+DIARIO 14-09-2023 - COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;4110;124 de 124 dictámenes sin guion entre el número y el texto (el primero: I)
+DIARIO 15-06-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;5344;D-62411/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 15-06-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;6127;D-62490/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 15-06-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;6145;D-62504/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 15-06-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4821;D-62403/23: el artículo 4 está dos veces
+DIARIO 20 08 26 VT.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2009;D-70649/26: el artículo 10 está dos veces
+DIARIO 20 08 26 VT.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2011;D-70649/26: el artículo 13 viene después del 11: falta el 12
+DIARIO 230622 COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2581;55 de 55 dictámenes sin guion entre el número y el texto (el primero: I)
+diario 24-05-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1178;'I Dictamen…' sin guion: 'I- Dictamen…'
+diario 24-05-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1179;'II Dictamen…' sin guion: 'II- Dictamen…'
+diario 24-05-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1180;'III Dictamen…' sin guion: 'III- Dictamen…'
+diario 24-05-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1181;'IV Dictamen…' sin guion: 'IV- Dictamen…'
+diario 24-05-2023.docx;diario;AVISO;BAE_COPETE_FORMATO;16309;D-61294/22: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+diario 24-05-2023.docx;diario;AVISO;BAE_COPETE_FORMATO;16774;D-62192/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+diario 24-05-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;1702;D-61354/22: el artículo 2 está dos veces
+diario 24-05-2023.docx;diario;REVISAR;BAE_TIPO_CUERPO;2477;D-61645/23: el encabezado dice 'PROYECTO DE LEY' y la fórmula es de declaración
+diario 24-05-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3093;D-62068/23: el artículo 13 está dos veces
+diario 24-05-2023.docx;diario;ERROR;BAE_TIPO_COPETE;14969;D-61555/23: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+diario 24-05-2023.docx;diario;REVISAR;BAE_SECCION;14969;D-61555/23: proyecto de ley en la sección de proyectos de declaración
+diario 24-05-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;14975;D-61555/23: el artículo 3 viene después del 1: falta el 2
+diario 24-05-2023.docx;diario;ERROR;BAE_EXPTE_REPETIDO;16309;D-61294/22: el mismo proyecto ya está en el párrafo 16308
+diario 24-05-2023.docx;diario;ERROR;BAE_TIPO_COPETE;17165;D-62180/23: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+diario 24-05-2023.docx;diario;ERROR;BAE_TIPO_COPETE;17190;D-62182/23: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;diario;REVISAR;BAE_ARTICULO_SALTO;1784;D-70425/26: el artículo 6 viene después del 4: falta el 5
+DIARIO 25-06-2026 PARA SUBIR SISTEMA.docx;diario;ERROR;BAE_TIPO_COPETE;2981;D-70480/26: el copete dice 'PROYECTO DE LEY' y el proyecto es de resolución (encabezado y fórmula)
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5079;'XXXVII Dictamen…' sin guion: 'XXXVII- Dictamen…'
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5086;'XLIV Dictamen…' sin guion: 'XLIV- Dictamen…'
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5094;'LII Dictamen…' sin guion: 'LII- Dictamen…'
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;AVISO;BAE_COPETE_FORMATO;5173;D-69143/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;AVISO;BAE_ARTICULO_FORMATO;5240;D-69200/25: 'ARTÍCULO O1' mal escrito (ARTÍCULO y el número en cifras)
+DIARIO 251009 COMPLETO TERMINADO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;7358;D-69308/25: el artículo 5 está dos veces
+DIARIO 27 08 26 VT BAE LISTO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3061;'XIV Dictamen…' sin guion: 'XIV- Dictamen…'
+DIARIO 27 08 26 VT BAE LISTO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;5508;D-70931/26: el artículo 12 viene después del 10: falta el 11
+Diario 28-05-2026 TERMINADO.docx;diario;ERROR;BAE_EXPTE_REPETIDO;3039;"D-70216/26: dos proyectos distintos con el mismo número (el otro en el párrafo 3027: «EXPTE. D-70216/26. PROYECTO DE DECLARACIÓN del diputado Lemes y otros …»); uno de los dos números está mal"
+Diario 29-01-2025 completo con resolución.docx;diario;REVISAR;BAE_ARTICULO_SALTO;611;D-66869/25: el artículo 9 viene después del 7: falta el 8
+DIARIO 31-08-2023 COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2100;44 de 44 dictámenes sin guion entre el número y el texto (el primero: I)
+DIARIO 31-08-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;9624;D-63152/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 31-08-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;9647;D-63172/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 31-08-2023 COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;9660;D-63167/23: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+DIARIO 31-08-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2667;D-62758/23: el artículo 2 está dos veces
+DIARIO 31-08-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2980;D-63072/23: el artículo 2 está dos veces
+Diario completo  06-07-2023.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;4080;110 de 110 dictámenes sin guion entre el número y el texto (el primero: I)
+Diario completo  06-07-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4291;D-62623/23: el artículo 8 está dos veces
+Diario completo  06-07-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4682;D-62645/23: el artículo 1 está dos veces
+Diario completo  06-07-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;5987;D-62749/23: el artículo 4 está dos veces
+Diario completo  06-07-2023.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6473;D-62751/23: el artículo 3 está dos veces
+Diario completo 01-06-2023.docx;diario;ERROR;BAE_EXPTE_REPETIDO;5888;D-62185/23: el mismo proyecto ya está en el párrafo 5862
+Diario D 250626 final.docx;diario;ERROR;BAE_DICTAMEN_NUMERO;8268;Dictamen CCXIV repetido: entre el CCXIV y el CCXVI va el CCXV
+Diario D 250626 final.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;8227;'CLXXIV Dictamen…' sin guion: 'CLXXIV- Dictamen…'
+Diario D 250626 final.docx;diario;REVISAR;BAE_ARTICULO_SALTO;8902;D-67756/25: el artículo 4 está dos veces
+Diario D 250911 COMPLETO TERMINADO.docx;diario;ERROR;BAE_EXPTE_REPETIDO;4567;D-68784/25: el mismo proyecto ya está en el párrafo 4553
+DIARIO VT 07-09-2023 COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3480;81 de 81 dictámenes sin guion entre el número y el texto (el primero: I)
+DIARIO VT 07-09-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3718;D-63143/23: el artículo 8 viene después del 6: falta el 7
+DIARIO VT 07-09-2023 COMPLETO.docx;diario;AVISO;BAE_ARTICULO_FORMATO;4169;D-63148/23: 'ARTUCULO 7' mal escrito (ARTÍCULO y el número en cifras)
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1746;'II Dictamen…' sin guion: 'II- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1747;'III Dictamen…' sin guion: 'III- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1748;'IV Dictamen…' sin guion: 'IV- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1749;'V Dictamen…' sin guion: 'V- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1750;'VI Dictamen…' sin guion: 'VI- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1751;'VII Dictamen…' sin guion: 'VII- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1752;'VIII Dictamen…' sin guion: 'VIII- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1753;'IX Dictamen…' sin guion: 'IX- Dictamen…'
+DIARIO VT 18-06-2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1754;'X Dictamen…' sin guion: 'X- Dictamen…'
+Diario VT 21-09-2023  COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3613;86 de 86 dictámenes sin guion entre el número y el texto (el primero: I)
+DIARIO VT 29-06-2023 COMPLETO.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3429;66 de 66 dictámenes sin guion entre el número y el texto (el primero: I)
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7927;D-68535/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7928;D-68603/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7944;D-68585/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7958;D-68619/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7975;D-68622/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;7994;D-68625/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;8010;D-68600/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;8027;D-68607/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;8046;D-68615/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;AVISO;BAE_COPETE_FORMATO;8064;D-68577/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+Diario VT- 21-08-2025  COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;1825;D-68217/25: el artículo 15 viene después del 13: falta el 14
+Diario VT- 21-08-2025  COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2173;D-68516/25: el artículo 14 viene después del 12: falta el 13
+I ORDINARIA 08-05-2025 FINAL.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1676;38 de 38 dictámenes sin guion entre el número y el texto (el primero: I)
+I ORDINARIA 08-05-2025 FINAL.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2525;D-67569/25: el artículo 12 viene después del 10: falta el 11
+I ORDINARIA 08-05-2025 FINAL.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2526;D-67569/25: el artículo 12 está dos veces
+I ORDINARIA 08-05-2025 FINAL.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2933;D-67467/25: el artículo 3 está dos veces
+I ORDINARIA 08-05-2025 FINAL.docx;diario;ERROR;BAE_EXPTE_REPETIDO;3990;D-66963/25: el mismo proyecto ya está en el párrafo 3953
+I ORDINARIA 08-05-2025 FINAL.docx;diario;REVISAR;BAE_ARTICULO_SALTO;7743;D-67150/25: el artículo 2 viene después del (inicio): falta el 1
+II ORDINARIA 15 MAYO 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;6720;'XXXVII Dictamen…' sin guion: 'XXXVII- Dictamen…'
+II ORDINARIA 15 MAYO 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;6802;'CXIX Dictamen…' sin guion: 'CXIX- Dictamen…'
+II ORDINARIA 15 MAYO 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;6804;'CXXI Dictamen…' sin guion: 'CXXI- Dictamen…'
+II ORDINARIA 15 MAYO 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;6805;'CXXII Dictamen…' sin guion: 'CXXII- Dictamen…'
+II ORDINARIA 15 MAYO 2025.docx;diario;ERROR;BAE_TIPO_COPETE;7793;D-67701/25: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de comunicación (encabezado y fórmula)
+IV ORDINARIA 14 MAY 2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3036;'XXVIII Dictamen…' sin guion: 'XXVIII- Dictamen…'
+IV ORDINARIA 14 MAY 2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3045;'XXXVII Dictamen…' sin guion: 'XXXVII- Dictamen…'
+IV ORDINARIA 14 MAY 2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3055;'XLVII Dictamen…' sin guion: 'XLVII- Dictamen…'
+IV ORDINARIA 14 MAY 2026.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3082;'LXXIV Dictamen…' sin guion: 'LXXIV- Dictamen…'
+IX ORDINARIA 4 DE JULIO DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2591;D-65151/24: el artículo 5 viene después del 3: falta el 4
+IX ORDINARIA 4 DE JULIO DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2630;D-65206/24: el artículo 7 viene después del 5: falta el 6
+IX ORDINARIA 4 DE JULIO DE 2024.docx;diario;REVISAR;BAE_SECCION;3832;D-65211/24: proyecto de ley en la sección de proyectos de declaración
+IX ORDINARIA 4 DE JULIO DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4429;D-65242/24: el artículo 4 está dos veces
+Sesion 07-01-26(1).docx;diario;REVISAR;BAE_TITULO;48;El título del Boletín no trae su número ('N° …')
+ULTIMA ORDINARIA 31-10-2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5202;'XLI Dictamen…' sin guion: 'XLI- Dictamen…'
+VI ORDINARIA VI REUNION 03 07 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3865;'X Dictamen…' sin guion: 'X- Dictamen…'
+VI ORDINARIA VI REUNION 03 07 2025.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3917;'LXII Dictamen…' sin guion: 'LXII- Dictamen…'
+VI ORDINARIA VI REUNION 03 07 2025.docx;diario;AVISO;BAE_COPETE_FORMATO;6098;D-68098/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+VI ORDINARIA VI REUNION 03 07 2025.docx;diario;ERROR;BAE_EXPTE_REPETIDO;5630;D-68105/25: el mismo proyecto ya está en el párrafo 5599
+VII ORDINARIA 28 08 25.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3375;'XVI Dictamen…' sin guion: 'XVI- Dictamen…'
+VII ORDINARIA 28 08 25.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3422;'LXIII Dictamen…' sin guion: 'LXIII- Dictamen…'
+VII ORDINARIA 28 08 25.docx;diario;AVISO;BAE_COPETE_FORMATO;4951;D-68666/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+VII ORDINARIA 28 08 25.docx;diario;AVISO;BAE_COPETE_FORMATO;5058;D-68709/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+VII ORDINARIA 28 08 25.docx;diario;AVISO;BAE_COPETE_FORMATO;5103;D-68665/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+VII ORDINARIA 28 08 25.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3474;D-68626/25: el artículo 12 viene después del 10: falta el 11
+VII ORDINARIA 28 08 25.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3502;D-68629/25: el artículo 2 está dos veces
+VII ORDINARIA 28 08 25.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3509;D-68629/25: el artículo 5 está dos veces
+VII ORDINARIA 28 08 25.docx;diario;ERROR;BAE_TIPO_COPETE;3525;D-68582/25: el copete dice 'PROYECTO DE LEY' y el proyecto es de comunicación (encabezado y fórmula)
+VII ORDINARIA 28 08 25.docx;diario;ERROR;BAE_TIPO_COPETE;3541;D-68583/25: el copete dice 'PROYECTO DE LEY' y el proyecto es de comunicación (encabezado y fórmula)
+VII ORDINARIA 28 08 25.docx;diario;REVISAR;BAE_ARTICULO_SALTO;5181;D-68677/25: el artículo 2 está dos veces
+VIII ORDINARIA 04 09 25.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5196;'LVIII Dictamen…' sin guion: 'LVIII- Dictamen…'
+VIII ORDINARIA 04 09 25.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5217;'LXXIX Dictamen…' sin guion: 'LXXIX- Dictamen…'
+VIII ORDINARIA 04 09 25.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;5275;'CXXXVII Dictamen…' sin guion: 'CXXXVII- Dictamen…'
+VIII ORDINARIA 04 09 25.docx;diario;AVISO;BAE_COPETE_FORMATO;6763;D-68802/25: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+VIII ORDINARIA 04 09 25.docx;diario;ERROR;BAE_EXPTE_REPETIDO;6541;D-68812/25: el mismo proyecto ya está en el párrafo 5431
+VT 08-06-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6479;D-62254/23: el artículo 8 viene después del 6: falta el 7
+VT 08-06-2023 COMPLETO.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6670;D-62345/23: el artículo 7 viene después del 5: falta el 6
+X ORDINARIA 11 DE JULIO DE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;1686;37 de 37 dictámenes sin guion entre el número y el texto (el primero: I)
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;ERROR;BAE_DICTAMEN_REPETIDO;2461;Dictamen LVIII repetido en el Despacho de Comisión
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2442;'XL Dictamen…' sin guion: 'XL- Dictamen…'
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2457;'LV Dictamen…' sin guion: 'LV- Dictamen…'
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;AVISO;BAE_COPETE_FORMATO;8982;D-65673/24: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…'
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2603;D-65635/24: el artículo 1 está dos veces
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2605;D-65635/24: el artículo 4 viene después del 2: falta el 3
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2636;D-65635/24: el artículo 4 está dos veces
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2659;D-65621/24: el artículo 1 está dos veces
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2936;D-65446/24: el artículo 5 viene después del 3: falta el 4
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3120;D-65483/24: el artículo 5 viene después del 3: falta el 4
+XI ORDINARIA 22 DE AGOSTO 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3955;D-65581/24: el artículo 4 está dos veces
+XIII ORDINARIA 03 09 2026.docx;diario;ERROR;BAE_TIPO_COPETE;4418;D-70956/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+XIII ORDINARIA 03 09 2026.docx;diario;ERROR;BAE_TIPO_COPETE;4490;D-71017/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+XIII ORDINARIA 03 09 2026.docx;diario;ERROR;BAE_TIPO_COPETE;4515;D-70976/26: el copete dice 'PROYECTO DE DECLARACIÓN' y el proyecto es de ley (encabezado y fórmula)
+XIII ORDINARIA 5 DE SEPTIEMBRE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3609;112 de 112 dictámenes sin guion entre el número y el texto (el primero: I)
+XIV ORDINARIA 12 DE SEPTIEMBRE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;2654;'XL Dictamen…' sin guion: 'XL- Dictamen…'
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3533;D-66390/24: el artículo 7 viene después del 5: falta el 6
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;diario;REVISAR;BAE_ARTICULO_SALTO;3667;D-66446/24: el artículo 7 viene después del 5: falta el 6
+XIX ORDINARIA 24 DE OCTUBRE DE 2024 latest.docx;diario;AVISO;BAE_ARTICULO_FORMATO;3898;D-66454/24: 'ARTCULO 2' mal escrito (ARTÍCULO y el número en cifras)
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;diario;AVISO;BAE_COPETE_FORMATO;4208;146 de 177 copetes: el copete no dice 'PROYECTO DE LEY/DECLARACIÓN/…' (el primero: D-65903/24)
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;4065;D-66063/24: el artículo 7 está dos veces
+XV ORDINARIA 26 DE SEPTIEMBRE DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;6814;D-66115/24: el artículo 8 está dos veces
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3211;'XLII Dictamen…' sin guion: 'XLII- Dictamen…'
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3218;'XLIX Dictamen…' sin guion: 'XLIX- Dictamen…'
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3229;'LX Dictamen…' sin guion: 'LX- Dictamen…'
+XVI ORDINARIA 3 DE OCTUBRE DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;5120;D-66238/24: el artículo 16 está dos veces
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;diario;AVISO;BAE_DICTAMEN_FORMATO;3107;'XLIV Dictamen…' sin guion: 'XLIV- Dictamen…'
+XVII ORDINARIA 10 DE OCTUBRE DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;5434;D-66310/24: el artículo 7 viene después del 5: falta el 6
+XVIII ORDINARIA 17 DE OCTUBRE DE 2024.docx;diario;REVISAR;BAE_ARTICULO_SALTO;2357;D-66325/24: el artículo 9 está dos veces

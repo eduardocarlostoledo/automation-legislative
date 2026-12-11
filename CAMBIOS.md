@@ -1,5 +1,32 @@
 # Cambios
 
+## 2026-12-11 — Revisor de documentación legislativa, fase 2: Boletín de Asuntos Entrados
+
+- **`revisor/documentos/boletin.py`**: el Boletín suelto o dentro de un diario.
+  - Lee título, encabezado de la sesión, secciones (en plural, en singular o "DECLARACIONES"),
+    copetes, proyectos (tipo por copete, encabezado y fórmula; articulado; firma; fundamentos) y
+    dictámenes del Despacho de Comisión.
+  - **13 controles** `BAE_*` (ESTRUCTURA_BOLETIN.md §3) y detección del tipo `boletin`.
+- **Calibrado sobre 88 Boletines**: 34 .docx sueltos de Z: y la zona del Boletín de 54 diarios; en
+  total, 9.123 proyectos y 5.715 dictámenes.
+  - **298 hallazgos**. **Los 42 ERROR, revisados a mano: los 42 son reales.** Entre ellos, copetes con
+    el tipo equivocado (29), el D-70216/26 con dos proyectos distintos (28-05-2026), proyectos pegados
+    dos veces y dictámenes repetidos o con erratas (XXIV por LXXIV).
+  - Seis rondas de calibración, que corrigieron falsos positivos medidos: dictámenes sin guion o
+    pegados, artículos citados de otra ley, BIS/TER, la ley transcripta después del "Comuníquese",
+    secciones en singular, el título falso de la Comisión Permanente.
+  - Se descartó el control del Orden del Día: en octubre de 2024 va corrido en uno, sistemáticamente.
+- **Detección**: los 34 Boletines sueltos se reconocen como Boletín y los 56 diarios como diario. La
+  detección del diario ahora exige la apertura **con** su fecha en palabras (`es_apertura`): un
+  fundamento que empieza "En Posadas específicamente…" no es la apertura. Las corridas del diario y de
+  informes siguen idénticas byte a byte.
+- **`corpus/bae/`** (local, ignorado por git) y `herramientas/armar_corpus_bae.py` para armarlo y
+  actualizarlo. Los archivos van con nombres neutros (fecha + "BAE"): los de Z: llevan el nombre de
+  quien los armó y la corrida de referencia es pública. `ORIGEN.csv` (local) guarda el origen.
+- `herramientas/calibrar_boletines.py` y la corrida de referencia `hallazgos_boletines.csv`.
+- `herramientas/probar.py`, sección 6: 12 pruebas con casos reales del corpus. 40/40 OK.
+- `ESTRUCTURA_BOLETIN.md`: estructura, reglas, cifras, errores reales y lo que falta.
+
 ## 2026-12-10 — Revisor de documentación legislativa, fase 1: núcleo común
 
 Primer paso para revisar, además del diario, proyectos, dictámenes, leyes, versiones taquigráficas,

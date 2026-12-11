@@ -27,3 +27,6 @@ padron_propuesto.json
 *.tmp
 Thumbs.db
 desktop.ini
+
+# Corpus locales para calibrar los revisores (documentos de la Cámara: no van al repositorio público)
+corpus/
