@@ -1,5 +1,31 @@
 # Cambios
 
+## 2026-12-11 — Revisor de documentación legislativa, fase 3: versión taquigráfica y cruce con el diario
+
+- **`revisor/documentos/vt.py`**: la versión taquigráfica.
+  - Reutiliza el parser del diario y los controles que aplican al debate: asistencia, quórum, oradores,
+    cierre.
+  - Suma los suyos: puntos con marca ("- 5 -"), subpuntos y la lista de dictámenes del plan de labor.
+  - Se registra como tipo `vt`.
+- **Cruce con el diario de la misma sesión** (`cruzar_con_diario`, `python -m revisor DIARIO --vt VT`).
+  Compara asistencia, horas, quórum, puntos e intervenciones, y no marca las convenciones de edición
+  medidas: "Pasamos a tratar el Punto…", el rótulo que el diario agrega, párrafos unidos y el tipo
+  antepuesto al título.
+- **Calibrado sobre 25 versiones taquigráficas y 21 cruces**: 76 hallazgos, y **los 7 ERROR son
+  reales**. El más importante: el 21-08-2025, el diario pone presentes a Puerta y Rovira, ausentes según
+  la versión taquigráfica, y omite a Umfurer. Además, la errata "castro" de la plantilla de Taquigrafía
+  se repite en 22 versiones.
+- **Detección**: 25/25 versiones taquigráficas, 34/34 Boletines y 56/56 diarios.
+- Diario: "Diputado ausente:" en singular. Si todos los "BOLETÍN DE ASUNTOS ENTRADOS…" van seguidos del
+  cierre, no hay Boletín: la versión taquigráfica de la Comisión Permanente trae ese punto y no el
+  Boletín. Las corridas del diario, del Boletín y de informes siguen idénticas byte a byte.
+- `boletin.controlar_dictamenes`: la numeración de dictámenes queda compartida entre el Boletín y la
+  versión taquigráfica.
+- `herramientas/armar_corpus.py --tipo bae|vt` reemplaza a `armar_corpus_bae.py` y confirma el tipo por
+  el contenido: en Z: había 6 diarios en armado con "VT" en el nombre.
+- `herramientas/calibrar_vt.py`, `hallazgos_vt.csv` y `ESTRUCTURA_VT.md`.
+- `probar.py`, sección 7: 9 pruebas con casos reales. 49/49 OK.
+
 ## 2026-12-11 — Revisor de documentación legislativa, fase 2: Boletín de Asuntos Entrados
 
 - **`revisor/documentos/boletin.py`**: el Boletín suelto o dentro de un diario.

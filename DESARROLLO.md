@@ -40,8 +40,11 @@ El corpus con que se calibró:
 | `revisor/documentos/informe_sesion.py` | Lectura del Informe de Sesión (PDF) y cruce con el diario | diario, pdfplumber (sólo al leer un PDF) |
 | `revisor/documentos/boletin.py` | Boletín de Asuntos Entrados, suelto o dentro de un diario: secciones, copetes, proyectos, dictámenes, 13 controles; se registra como tipo `boletin`. Reglas en ESTRUCTURA_BOLETIN.md | núcleo, diario (patrones de apertura y Apéndice) |
 | `herramientas/calibrar_boletines.py` | Corrida del revisor del Boletín sobre `corpus/bae/` y la zona del Boletín de los diarios, y verificación de la detección del tipo → `hallazgos_boletines.csv` | corpus |
-| `herramientas/armar_corpus_bae.py` | Arma o actualiza `corpus/bae/` desde Z:, sin duplicados y con nombres neutros (`ORIGEN.csv` local) | Z: |
+| `herramientas/armar_corpus.py` | Arma o actualiza `corpus/<tipo>/` (`--tipo bae` o `vt`) desde Z:, sin duplicados, confirmando el tipo por el contenido y con nombres neutros (`ORIGEN.csv` local) | Z: |
 | `hallazgos_boletines.csv` | Corrida de referencia del Boletín | — |
+| `revisor/documentos/vt.py` | Versión taquigráfica: reusa el parser y los controles del diario que aplican al debate, suma puntos con marca y dictámenes, y `cruzar_con_diario`. Se registra como tipo `vt`. Reglas en ESTRUCTURA_VT.md | diario, boletin (dictámenes) |
+| `herramientas/calibrar_vt.py` | Corrida de la versión taquigráfica y de su cruce con los diarios de la misma fecha, y verificación de la detección en los tres corpus → `hallazgos_vt.csv` | corpus |
+| `hallazgos_vt.csv` | Corrida de referencia de la versión taquigráfica (columna `cruce_con`: el diario cruzado) | — |
 | `revisor/__main__.py` | `python -m revisor`: detecta el tipo de cada documento y lo revisa | registro |
 | `estructura_diario.py`, `informe_sesion.py` | **Alias** de los dos módulos de arriba (vía `sys.modules`), para que la web, las herramientas, las pruebas y los comandos de siempre sigan funcionando | revisor |
 | `revisor_diario.py` | La web (Streamlit) | los dos alias, pandas |
@@ -165,9 +168,12 @@ con un campo con valor por defecto, para no romper a quien construye esos objeto
 
 ## 5b. Cómo agregar un tipo de documento
 
-El ejemplo hecho es el Boletín (`boletin.py`, ESTRUCTURA_BOLETIN.md, `calibrar_boletines.py`, sección
-6 de `probar.py`). El revisor de documentación legislativa suma los tipos de a uno, calibrados como el
-diario: Boletín de Asuntos Entrados (hecho), versión taquigráfica (con los dictámenes), leyes y
+Los ejemplos hechos son el Boletín (`boletin.py`, ESTRUCTURA_BOLETIN.md, `calibrar_boletines.py`,
+sección 6 de `probar.py`) y la versión taquigráfica (`vt.py`, ESTRUCTURA_VT.md, `calibrar_vt.py`,
+sección 7), que muestra cómo **reutilizar el parser y los controles de otro tipo** (los del diario que
+aplican al debate) y cómo hacer un **cruce entre documentos** (`cruzar_con_diario`). El revisor de
+documentación legislativa suma los tipos de a uno, calibrados como el diario: Boletín de Asuntos
+Entrados (hecho), versión taquigráfica (hecha), dictámenes, leyes y
 plan de labor. Para cada uno:
 
 1. **Juntar el corpus y medir.** Documentos reales del tipo (ver dónde están en
@@ -211,6 +217,9 @@ python herramientas\comparar_corridas.py hallazgos_informes_sesion.csv %TEMP%\in
 
 python herramientas\calibrar_boletines.py --csv %TEMP%\bae.csv
 python herramientas\comparar_corridas.py hallazgos_boletines.csv %TEMP%\bae.csv
+
+python herramientas\calibrar_vt.py --csv %TEMP%\vt.csv
+python herramientas\comparar_corridas.py hallazgos_vt.csv %TEMP%\vt.csv
 ```
 
 Cada hallazgo que **desaparece** es un falso positivo corregido o un control roto: hay que saber
@@ -246,7 +255,8 @@ corridas de referencia, regenerar los dos reportes: `python herramientas\reporte
 | Se confirma la fecha real de un reemplazo | Corregirla en el padrón (hoy están inferidas entre dos sesiones: ESTRUCTURA_DIARIO.md §10) |
 | Cambia el formato del diario (nuevo estilo, nuevo encabezado) | Correr la corrida completa sobre el diario nuevo y mirar `ZONA_*`, `ESTILO`, `EXPTE_NIVEL`, `PUNTO_SALTO`: son los primeros en delatar un cambio de formato |
 | Cambia el formato del informe de sesión | `python informe_sesion.py <N>` lista las filas leídas: comparar con el PDF |
-| Cada tanto (Boletín) | `python herramientas\armar_corpus_bae.py` suma los Boletines nuevos de Z: a `corpus/bae/`; después `calibrar_boletines.py` y revisar a mano los ERROR nuevos |
+| Cada tanto (Boletín) | `python herramientas\armar_corpus.py --tipo bae` suma los Boletines nuevos de Z: a `corpus/bae/`; después `calibrar_boletines.py` y revisar a mano los ERROR nuevos |
+| Cada tanto (versión taquigráfica) | `python herramientas\armar_corpus.py --tipo vt` suma las versiones taquigráficas nuevas a `corpus/vt/`; después `calibrar_vt.py` (también cruza cada una con su diario) y revisar a mano los ERROR nuevos |
 | Cada tanto | Sumar los diarios nuevos al corpus, regenerar las corridas de referencia y los dos reportes (`reporte_errores.py`, `reporte_informes.py`). Revisar a mano los ERROR de los diarios nuevos: un formato poco común puede dar falsos positivos (así aparecieron los de §4 del 10-12-2026) |
 
 ---

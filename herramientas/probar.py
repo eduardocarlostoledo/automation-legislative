@@ -22,6 +22,9 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
    corpus (tipo de copete, expediente con dos proyectos, dictamen fuera de serie) y las trampas
    medidas (dictamen pegado, artículo BIS, ley transcripta, Incorporados, Comisión Permanente).
    Necesita corpus/bae/ (local, ver ESTRUCTURA_BOLETIN.md); sin él, se saltea.
+7. Versión taquigráfica: detección, lectura (asistencia en singular, puntos, dictámenes), la
+   Comisión Permanente sin Boletín, y el cruce con el diario (asistencia contradictoria, palabra
+   agregada, puntos agregados, convenciones de edición que no son errores). Necesita corpus/vt/.
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
 Las pruebas 2 y 3 necesitan la intranet (parlamentario.crm) o el PDF en herramientas/informes/.
@@ -204,6 +207,58 @@ def boletin():
              f"14-11-2024 (Comisión Permanente): es un diario, y su Boletín es el N° 1 {puntajes}")
 
 
+def version_taquigrafica():
+    """Revisor de la versión taquigráfica y su cruce con el diario: casos reales (ESTRUCTURA_VT.md)."""
+    print("7. Versión taquigráfica y cruce con el diario")
+    import revisor
+    from revisor.documentos import vt as rvt
+    from revisor.nucleo.lectura import leer_documento
+
+    carpeta = RAIZ / "corpus" / "vt"
+    if not carpeta.exists():
+        print("  (sin corpus/vt: se saltea; ver ESTRUCTURA_VT.md para armarlo)")
+        return
+
+    def leer(nombre):
+        ps = leer_documento(carpeta / nombre)
+        return ps, rvt.parsear(ps)
+
+    def cruce(nombre_vt, nombre_diario):
+        _, v = leer(nombre_vt)
+        return rvt.cruzar_con_diario(v, ed.parsear(ed.leer_parrafos(DIARIOS / nombre_diario)))
+
+    ps, v = leer("2026-09-17 VT.docx")
+    tipo, puntajes = revisor.detectar(ps)
+    chequear(tipo is not None and tipo.clave == "vt", f"una versión taquigráfica se reconoce como tal {puntajes}")
+    P = v.diario.portada
+    chequear(sum(x.presente for x in P.diputados) == 39 and sum(not x.presente for x in P.diputados) == 1
+             and len(v.puntos) == 22 and len(v.dictamenes) == 59,
+             "17-09-2026: 39 presentes y 'Diputado ausente:' (singular), 22 puntos, 59 dictámenes")
+    ps, v = leer("2024-11-14 VT.docx")
+    chequear(v.diario.cierre_con_hora and v.diario.inicio_boletin is None,
+             "14-11-2024 (Comisión Permanente): el punto 'BOLETÍN … y cumplimiento del objetivo' no es el Boletín")
+    hs = cruce("2025-08-21 VT.docx", "Diario VT- 21-08-2025  COMPLETO.docx")
+    chequear({h.mensaje.split(",")[0] for h in hs if h.codigo == "VTD_ASISTENCIA" and h.gravedad == "ERROR"}
+             == {"PUERTA", "ROVIRA", "UMFURER"},
+             "21-08-2025: Puerta y Rovira ausentes y Umfurer presente según la VT; el diario dice otra cosa")
+    hs = cruce("2026-08-27 VT.docx", "DIARIO 27 08 26 VT BAE LISTO.docx")
+    chequear(all(h.gravedad == "REVISAR" for h in hs if h.codigo == "VTD_ASISTENCIA") and
+             any("MANGONE" in h.mensaje for h in hs), "27-08-2026: la VT no nombra a Mangone; el diario la pone ausente -> REVISAR")
+    hs = cruce("2026-08-20 VT.docx", "DIARIO 20 08 26 VT.docx")
+    chequear(any(h.codigo == "VTD_INTERVENCION_EDITADA" and "con el videito" in h.mensaje for h in hs)
+             and not any(h.codigo == "VTD_PUNTO_FALTA" for h in hs),
+             "20-08-2026: la palabra agregada en el diario ('con'); el punto 25 con el título reescrito no falta")
+    hs = cruce("2026-06-11 VT.docx", "Diario 110626 TERMINADO EDUARDO.docx")
+    chequear(sum(h.codigo == "VTD_PUNTO_AGREGADO" for h in hs) == 2,
+             "11-06-2026: los dos puntos de comunicación que el diario agregó")
+    hs = cruce("2026-06-04 VT.docx", "Diario 04-06-2026 TERMINADO.docx")
+    chequear(not any(h.codigo.startswith("VTD_INTERVENCION") for h in hs),
+             "04-06-2026: 'Pasamos a tratar el Punto…' y el rótulo que el diario agrega son convenciones")
+    hs = cruce("2024-11-14 VT.docx", "CLP 1 SESION 1 REUNION 14 NOV 2024.docx")
+    chequear(not any(h.codigo == "VTD_PUNTO_FALTA" for h in hs),
+             "14-11-2024: el diario numera los puntos como la VT ('- 2 -'): no se comparan")
+
+
 def web():
     print("3. Web completa (AppTest)")
     try:
@@ -242,5 +297,6 @@ if __name__ == "__main__":
     formatos_poco_comunes()
     nucleo_y_registro()
     boletin()
+    version_taquigrafica()
     print(f"\n{'TODO OK' if not fallas else f'{len(fallas)} FALLA(S)'}")
     sys.exit(1 if fallas else 0)

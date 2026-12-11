@@ -63,8 +63,9 @@ RE_COMISION_PERMANENTE = re.compile(r"Comisi[oó]n\s+Legislativa\s+Permanente", 
 # Entrada de un sumario de portada: "8.- Integración Comisión Legislativa Permanente. ……Pág. 38"
 # (07-12-2016). Nombra a la Comision sin que la sesion sea de la Comision.
 RE_ENTRADA_SUMARIO = re.compile(r"P[áa]g\s*\.|\.{4,}|…{2,}", re.I)
-RE_PRESENTES = re.compile(r"^\s*Diputad[oa]s\s+Presentes\s*:?\s*$", re.I)
-RE_AUSENTES = re.compile(r"^\s*Diputad[oa]s\s+Ausentes\s*:?\s*$", re.I)
+# También en singular: "Diputado ausente:" cuando hay uno solo (versión taquigráfica del 17-09-2026)
+RE_PRESENTES = re.compile(r"^\s*Diputad[oa]s?\s+Presentes?\s*:?\s*$", re.I)
+RE_AUSENTES = re.compile(r"^\s*Diputad[oa]s?\s+Ausentes?\s*:?\s*$", re.I)
 # "ALVEZ, Blanca Ester" — apellido en mayuscula sostenida, nombres capitalizados
 # Clases Latin-1 completas: GÖRING lleva Ö, que no esta entre las vocales acentuadas del español.
 RE_PERSONA = re.compile(
@@ -380,13 +381,14 @@ def parsear(ps: list[Parrafo]) -> Diario:
     # X SESIÓN ORDINARIA - LIV PERÍODO LEGISLATIVO - XII REUNIÓN"), unos 95 caracteres.
     # El Boletin va despues del cierre: un encabezado "BOLETÍN DE ASUNTOS ENTRADOS…" seguido de un
     # "- Era la hora" es un punto del debate ("BOLETÍN DE ASUNTOS ENTRADOS Y CUMPLIMIENTO DEL
-    # OBJETIVO DE LA SESIÓN", Comision Legislativa Permanente, 14-11-2024). Si todos lo son, el primero.
+    # OBJETIVO DE LA SESIÓN", Comision Legislativa Permanente, 14-11-2024). Si todos lo son, no hay
+    # Boletin: la version taquigrafica de esa reunion trae ese punto y no el Boletin.
     candidatos = [p.i for p in desde(ini) if RE_BOLETIN.match(p.texto) and len(p.texto) < 160]
     inicio_boletin = next(
         (c for k, c in enumerate(candidatos)
          if not any(RE_ERA_LA_HORA.match(p.texto)
                     for p in desde(c, candidatos[k + 1] if k + 1 < len(candidatos) else None))),
-        candidatos[0] if candidatos else None)
+        None)
     inicio_sanciones = next((p.i for p in desde(inicio_boletin or ini)
                              if RE_SANCIONES.match(p.texto) and len(p.texto) < 90), None)
     tope = inicio_boletin or inicio_sanciones or len(todos)

@@ -267,6 +267,44 @@ def parsear(ps: list[Parrafo]) -> Boletin:
 # Controles
 # ─────────────────────────────────────────────────────────────────────────────────────────
 
+def controlar_dictamenes(D: list[Dictamen], prefijo: str, lista: str, nueva_lista_en_i=False) -> list[Hallazgo]:
+    """
+    Numeración romana de una lista de dictámenes (el Despacho de Comisión del Boletín, el plan de
+    labor de la versión taquigráfica): I, II, III… sin huecos ni repetidos. Si un número rompe la
+    serie pero el siguiente la continúa ("LXXIII, XXIV, LXXV"; "CCXIV, CCXIV, CCXVI"), es UNA errata
+    y se dice cuál va. nueva_lista_en_i: un "I" después de otros empieza otra lista (no es un salto).
+    """
+    H = []
+    add = lambda *a: H.append(Hallazgo(*a))
+    ant = 0
+    for k, x in enumerate(D):
+        sig = D[k + 1].numero if k + 1 < len(D) else None
+        if x.numero == ant + 1:
+            ant = x.numero
+        elif nueva_lista_en_i and x.numero == 1:
+            ant = 1
+        elif sig == ant + 2:
+            que = "repetido" if x.numero == ant else "fuera de la serie"
+            add(f"{prefijo}_DICTAMEN_NUMERO", "ERROR", x.i,
+                f"Dictamen {x.rotulo} {que}: entre el {romano_a_texto(ant) or '(inicio)'} y el {romano_a_texto(sig)} "
+                f"va el {romano_a_texto(ant + 1)}")
+            ant += 1
+        elif x.numero == ant:
+            add(f"{prefijo}_DICTAMEN_REPETIDO", "ERROR", x.i, f"Dictamen {x.rotulo} repetido en el {lista}")
+        else:
+            add(f"{prefijo}_DICTAMEN_SALTO", "ERROR", x.i,
+                f"{lista}: después del {romano_a_texto(ant) or '(inicio)'} viene el {x.rotulo}")
+            ant = x.numero
+    sin_guion = [x for x in D if not x.con_guion]
+    if len(sin_guion) >= 5 and len(sin_guion) > len(D) / 2:
+        add(f"{prefijo}_DICTAMEN_FORMATO", "AVISO", sin_guion[0].i,
+            f"{len(sin_guion)} de {len(D)} dictámenes sin guion entre el número y el texto (el primero: {sin_guion[0].rotulo})")
+    else:
+        for x in sin_guion:
+            add(f"{prefijo}_DICTAMEN_FORMATO", "AVISO", x.i, f"'{x.rotulo} Dictamen…' sin guion: '{x.rotulo}- Dictamen…'")
+    return H
+
+
 def controlar(b: Boletin) -> list[Hallazgo]:
     H = []
     add = lambda *a: H.append(Hallazgo(*a))
@@ -283,32 +321,7 @@ def controlar(b: Boletin) -> list[Hallazgo]:
             f"Boletín N° {b.numero} en la {romano_a_texto(b.sesion.num)} Sesión Ordinaria: el número del Boletín "
             f"sigue al de la sesión ordinaria")
 
-    # Despacho de comisión: I, II, III… sin huecos ni repetidos. Si un número rompe la serie pero el
-    # siguiente la continúa ("LXXIII, XXIV, LXXV"; "CCXIV, CCXIV, CCXVI"), es UNA errata: se dice cuál va.
-    ant, D = 0, b.dictamenes
-    for k, x in enumerate(D):
-        sig = D[k + 1].numero if k + 1 < len(D) else None
-        if x.numero == ant + 1:
-            ant = x.numero
-        elif sig == ant + 2:
-            que = "repetido" if x.numero == ant else "fuera de la serie"
-            add("BAE_DICTAMEN_NUMERO", "ERROR", x.i,
-                f"Dictamen {x.rotulo} {que}: entre el {romano_a_texto(ant) or '(inicio)'} y el {romano_a_texto(sig)} "
-                f"va el {romano_a_texto(ant + 1)}")
-            ant += 1
-        elif x.numero == ant:
-            add("BAE_DICTAMEN_REPETIDO", "ERROR", x.i, f"Dictamen {x.rotulo} repetido en el Despacho de Comisión")
-        else:
-            add("BAE_DICTAMEN_SALTO", "ERROR", x.i,
-                f"Despacho de Comisión: después del {romano_a_texto(ant) or '(inicio)'} viene el {x.rotulo}")
-            ant = x.numero
-    sin_guion = [x for x in D if not x.con_guion]
-    if len(sin_guion) >= 5 and len(sin_guion) > len(D) / 2:
-        add("BAE_DICTAMEN_FORMATO", "AVISO", sin_guion[0].i,
-            f"{len(sin_guion)} de {len(D)} dictámenes sin guion entre el número y el texto (el primero: {sin_guion[0].rotulo})")
-    else:
-        for x in sin_guion:
-            add("BAE_DICTAMEN_FORMATO", "AVISO", x.i, f"'{x.rotulo} Dictamen…' sin guion: '{x.rotulo}- Dictamen…'")
+    H += controlar_dictamenes(b.dictamenes, "BAE", "Despacho de Comisión")
 
     # Formato del copete: si es la forma de todo el Boletín, un solo aviso (no uno por proyecto)
     sin_tipo = [p for p in b.proyectos if not p.tipo_copete]

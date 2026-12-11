@@ -45,6 +45,7 @@ def main(argv=None) -> int:
     ap.add_argument("--csv", type=Path, help="escribe todos los hallazgos en CSV (; y BOM, para Excel)")
     ap.add_argument("--anotar", action="store_true", help="copia del .docx con los hallazgos como comentarios")
     ap.add_argument("--informe", help="informe de sesión para cruzar con los diarios: número, URL o PDF")
+    ap.add_argument("--vt", type=Path, help="versión taquigráfica de la sesión, para cruzar con los diarios")
     ap.add_argument("--tipos", action="store_true", help="lista los tipos de documento que reconoce")
     a = ap.parse_args(argv)
 
@@ -60,6 +61,10 @@ def main(argv=None) -> int:
     if a.informe:
         from .documentos import informe_sesion
         informe = informe_sesion.leer_informe(a.informe)
+    version = None
+    if a.vt:
+        from .documentos import vt as revisor_vt
+        version = revisor_vt.parsear(leer_documento(a.vt))
 
     lista = archivos(a.rutas)
     filas = []
@@ -82,6 +87,9 @@ def main(argv=None) -> int:
         if informe is not None and tipo.clave == "diario":
             from .documentos import informe_sesion
             hallazgos += informe_sesion.cruzar(rev.documento, informe)[0]
+        if version is not None and tipo.clave == "diario":
+            from .documentos import vt as revisor_vt
+            hallazgos += revisor_vt.cruzar_con_diario(version, rev.documento)
 
         c = Counter(h.gravedad for h in hallazgos)
         print(f"\n{'═' * 100}\n{ruta.name}   [{tipo.nombre}]   ERROR {c['ERROR']} · REVISAR {c['REVISAR']} · AVISO {c['AVISO']}")

@@ -14,7 +14,7 @@ En total son 9.123 proyectos y 5.715 dictámenes.
 |---|---|
 | `revisor/documentos/boletin.py` | Lee el Boletín (suelto o dentro de un diario), lo parsea y corre los controles |
 | `herramientas/calibrar_boletines.py` | Corrida de calibración sobre todo el corpus → `hallazgos_boletines.csv` |
-| `herramientas/armar_corpus_bae.py` | Arma o actualiza `corpus/bae/` desde Z: (sin duplicados, con nombres neutros) |
+| `herramientas/armar_corpus.py --tipo bae` | Arma o actualiza `corpus/bae/` desde Z: (sin duplicados, con nombres neutros) |
 
 ```
 python -m revisor "BAE 17-09-26.docx"                   # detecta que es un Boletín y lo revisa
@@ -170,7 +170,7 @@ Ordenado por lo que más rinde:
 ## 5. Cómo calibrar
 
 ```
-python herramientas\armar_corpus_bae.py              # suma a corpus/bae/ los Boletines nuevos de Z:
+python herramientas\armar_corpus.py --tipo bae        # suma a corpus/bae/ los Boletines nuevos de Z:
 python herramientas\calibrar_boletines.py --csv %TEMP%\bae.csv
 python herramientas\comparar_corridas.py hallazgos_boletines.csv %TEMP%\bae.csv
 ```
