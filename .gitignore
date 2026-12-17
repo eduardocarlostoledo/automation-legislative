@@ -14,6 +14,7 @@ venv/
 
 # Documentos internos: no van a un repositorio público
 seguridad-observaciones.md
+reportes/*.pdf
 
 # Respaldo local de diarios (~656 MB): NO va al repositorio, que es público
 respaldo/diarios/
