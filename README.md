@@ -88,6 +88,20 @@ Se abre el navegador en **http://localhost:8501**. Desde ahí:
 Atajos dentro de la web: **R** vuelve a ejecutar, **C** limpia la caché (útil si se modificó el
 código de los controles con la web abierta).
 
+#### Modo demostración (publicado en Railway)
+
+Con `REVISOR_DEMO=1` la web sólo muestra el diario de ejemplo del 25-06-2026 y su informe 395. Queda
+abierta a quien tenga el enlace, y por eso no acepta archivos ni URL. Ver `modo_demo.py`. Sin esa variable, nada cambia.
+
+```powershell
+# Probarla en esta PC
+$env:REVISOR_DEMO="1"; streamlit run revisor_diario.py
+python herramientas\probar.py demo
+
+# Publicar (usa el Dockerfile; REVISOR_DEMO ya viene en la imagen)
+railway up
+```
+
 ### 2.2 Línea de comandos (sin web)
 
 > En la consola de Windows, antes de nada: `$env:PYTHONIOENCODING="utf-8"` (PowerShell) o
@@ -731,6 +745,7 @@ Ordenadas por relación beneficio / esfuerzo.
 | Archivo / carpeta | Qué es |
 |---|---|
 | `revisor_diario.py` | **La web** (Streamlit). Punto de entrada principal |
+| `modo_demo.py`, `Dockerfile`, `.dockerignore` | Modo demostración de la web y su publicación (§2.1) |
 | `revisor/` | **El motor**, como paquete: `nucleo/` (lo común a todos los tipos de documento), `documentos/` (uno por tipo: hoy `diario.py` y `boletin.py`, e `informe_sesion.py` para el cruce), `registro.py` (tipos y detección) y `__main__.py` (`python -m revisor`) |
 | `estructura_diario.py` | Alias de `revisor/documentos/diario.py`: `import estructura_diario` y `python estructura_diario.py …` siguen funcionando |
 | `informe_sesion.py` | Alias de `revisor/documentos/informe_sesion.py` |

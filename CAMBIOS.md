@@ -1,5 +1,12 @@
 # Cambios
 
+## 2026-12-17 — Modo demostración de la web
+
+- **`modo_demo.py`**: con `REVISOR_DEMO=1` la web trabaja sólo con el diario de muestra (25-06-2026) y su
+  informe 395. Abierta a quien tenga el enlace; no acepta archivos ni URL. El uso normal no cambia.
+- `Dockerfile` y `.dockerignore` para publicarla. La imagen lleva sólo lo que usa la demo.
+- `probar.py`, sección 9 (`python herramientas/probar.py demo`): no necesita el corpus.
+
 ## 2026-12-11 — Revisor de documentación legislativa, fase 3: versión taquigráfica y cruce con el diario
 
 - **`revisor/documentos/vt.py`**: la versión taquigráfica.

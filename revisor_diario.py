@@ -22,6 +22,7 @@ import streamlit as st
 
 import estructura_diario as ed
 import informe_sesion as isn
+import modo_demo
 
 ORDEN = {"ERROR": 0, "REVISAR": 1, "AVISO": 2}
 ICONO = {"ERROR": "🔴", "REVISAR": "🟡", "AVISO": "⚪"}
@@ -77,27 +78,30 @@ with st.sidebar:
 st.title("📜 Revisor del Diario de Sesión")
 st.caption("Control de fidelidad previo a la firma de la Presidencia · Cámara de Representantes de Misiones")
 
-c_diario, c_informe = st.columns([3, 2])
-archivo = c_diario.file_uploader("Diario de Sesión (.docx)", type=["docx"])
-with c_informe:
-    pdf_subido = st.file_uploader("Informe de Sesión (PDF, opcional)", type=["pdf"])
-    ref_informe = st.text_input("…o su número / URL en la intranet", placeholder="402",
-                                help=f"Un número se busca en {isn.URL_INFORMES.format(n='N')}")
+if modo_demo.activo():
+    archivo, pdf_informe, origen_informe = modo_demo.elegir()
+else:
+    c_diario, c_informe = st.columns([3, 2])
+    archivo = c_diario.file_uploader("Diario de Sesión (.docx)", type=["docx"])
+    with c_informe:
+        pdf_subido = st.file_uploader("Informe de Sesión (PDF, opcional)", type=["pdf"])
+        ref_informe = st.text_input("…o su número / URL en la intranet", placeholder="402",
+                                    help=f"Un número se busca en {isn.URL_INFORMES.format(n='N')}")
 
-if archivo is None:
-    st.info("Subí el .docx del diario. Con el informe de sesión, además se cruza cada sanción con su "
-            "expediente. El análisis corre en esta computadora; con un número de informe, sólo se descarga "
-            "ese PDF de la intranet.")
-    st.stop()
+    if archivo is None:
+        st.info("Subí el .docx del diario. Con el informe de sesión, además se cruza cada sanción con su "
+                "expediente. El análisis corre en esta computadora; con un número de informe, sólo se descarga "
+                "ese PDF de la intranet.")
+        st.stop()
 
-pdf_informe, origen_informe = None, ""
-if pdf_subido is not None:
-    pdf_informe, origen_informe = pdf_subido.getvalue(), pdf_subido.name
-elif ref_informe.strip():
-    try:
-        pdf_informe, origen_informe = informe_pdf(ref_informe.strip()), ref_informe.strip()
-    except Exception as e:
-        st.error(f"No se pudo obtener el informe '{ref_informe}': {type(e).__name__}: {e}")
+    pdf_informe, origen_informe = None, ""
+    if pdf_subido is not None:
+        pdf_informe, origen_informe = pdf_subido.getvalue(), pdf_subido.name
+    elif ref_informe.strip():
+        try:
+            pdf_informe, origen_informe = informe_pdf(ref_informe.strip()), ref_informe.strip()
+        except Exception as e:
+            st.error(f"No se pudo obtener el informe '{ref_informe}': {type(e).__name__}: {e}")
 
 contenido = archivo.getvalue()
 with st.spinner("Leyendo el diario y corriendo los controles…"):

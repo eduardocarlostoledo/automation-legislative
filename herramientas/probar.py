@@ -29,6 +29,9 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
    los errores medidos (fecha, tipo, período, apellido), el cruce Despacho ↔ plan de labor, el
    Despacho con el expediente o el número en su propio párrafo (corpus/bae/) y las piezas
    duplicadas del diario del 15-06-2023.
+9. Modo demostración (modo_demo.py): no hay carga de archivos ni de URL, y el diario
+   de muestra da 0 errores solo y 1 con el informe 395. No necesita el corpus ni la intranet:
+   python herramientas/probar.py demo
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
 Las pruebas 2 y 3 necesitan la intranet (parlamentario.crm) o el PDF en herramientas/informes/.
@@ -294,6 +297,28 @@ exec(compile(open({str(RAIZ / "revisor_diario.py")!r}, encoding="utf-8").read(),
     chequear(any("5 error" in e.value for e in at.error), "veredicto con informe 394: 5 errores")
 
 
+def demo():
+    """La web publicada como demostración: entradas cerradas y veredicto de la muestra."""
+    print("9. Modo demostración")
+    from streamlit.testing.v1 import AppTest
+    previo = os.environ.get("REVISOR_DEMO")
+    try:
+        os.environ["REVISOR_DEMO"] = "1"
+        at = AppTest.from_file(str(RAIZ / "revisor_diario.py"), default_timeout=600).run()
+        chequear(not at.exception, f"abre directo con la muestra, sin excepciones {[e.value for e in at.exception]}")
+        chequear(any("1 error" in e.value for e in at.error), "muestra con el informe 395: 1 error")
+        chequear(not at.get("file_uploader") and [t.label for t in at.text_input] == ["Buscar en el detalle o el párrafo"],
+                 "no hay carga de archivos ni campo de URL")
+        at.toggle[0].set_value(False).run()
+        chequear(not at.exception and not at.error and any("2 punto" in w.value for w in at.warning),
+                 "muestra sin informe: 0 errores y 2 puntos para revisar")
+    finally:
+        if previo is None:
+            del os.environ["REVISOR_DEMO"]
+        else:
+            os.environ["REVISOR_DEMO"] = previo
+
+
 def dictamenes():
     """Dictámenes de comisión: piezas, listas y el cruce Despacho ↔ plan de labor (ESTRUCTURA_DICTAMEN.md)."""
     print("8. Dictámenes de comisión")
@@ -376,13 +401,15 @@ def dictamenes():
 
 
 if __name__ == "__main__":
-    asistencia()
-    lectura_informe()
-    web()
-    formatos_poco_comunes()
-    nucleo_y_registro()
-    boletin()
-    version_taquigrafica()
-    dictamenes()
+    if sys.argv[1:] != ["demo"]:
+        asistencia()
+        lectura_informe()
+        web()
+        formatos_poco_comunes()
+        nucleo_y_registro()
+        boletin()
+        version_taquigrafica()
+        dictamenes()
+    demo()
     print(f"\n{'TODO OK' if not fallas else f'{len(fallas)} FALLA(S)'}")
     sys.exit(1 if fallas else 0)

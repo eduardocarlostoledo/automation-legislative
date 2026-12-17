@@ -1,0 +1,12 @@
+# Sólo entra a la imagen lo que usa la demostración
+*
+!requirements-revisor.txt
+!revisor/**
+!revisor_diario.py
+!modo_demo.py
+!estructura_diario.py
+!informe_sesion.py
+!padron_diputados.json
+!DIARIO 25-06-2026 VT COMPLETA.docx
+!herramientas/informes/395.pdf
+**/__pycache__
