@@ -29,8 +29,8 @@ Pruebas de humo del revisor. Correr despues de cualquier cambio:
    los errores medidos (fecha, tipo, período, apellido), el cruce Despacho ↔ plan de labor, el
    Despacho con el expediente o el número en su propio párrafo (corpus/bae/) y las piezas
    duplicadas del diario del 15-06-2023.
-9. Modo demostración (modo_demo.py): no hay carga de archivos ni de URL, y el diario
-   de muestra da 0 errores solo y 1 con el informe 395. No necesita el corpus ni la intranet:
+9. Modo demostración (modo_demo.py): descargas de muestra, carga de archivos sin campo de URL,
+   rechazo de archivos que no corresponden, y el diario de muestra da 0 errores solo y 1 con el informe. No necesita el corpus ni la intranet:
    python herramientas/probar.py demo
 
 AppTest no simula file_uploader: se reemplaza por uno que entrega el diario de prueba.
@@ -298,20 +298,35 @@ exec(compile(open({str(RAIZ / "revisor_diario.py")!r}, encoding="utf-8").read(),
 
 
 def demo():
-    """La web publicada como demostración: entradas cerradas y veredicto de la muestra."""
+    """La web publicada como demostración: entradas y veredicto de la muestra."""
     print("9. Modo demostración")
     from streamlit.testing.v1 import AppTest
     previo = os.environ.get("REVISOR_DEMO")
     try:
         os.environ["REVISOR_DEMO"] = "1"
         at = AppTest.from_file(str(RAIZ / "revisor_diario.py"), default_timeout=600).run()
-        chequear(not at.exception, f"abre directo con la muestra, sin excepciones {[e.value for e in at.exception]}")
+        chequear(not at.exception, f"abre sin excepciones {[e.value for e in at.exception]}")
+        chequear(len(at.get("file_uploader")) == 2 and len(at.get("download_button")) == 2 and not at.metric,
+                 "ofrece la muestra para descargar, dos cargas de archivos y todavía no revisa nada")
+        chequear(not at.text_input, "no hay campo de URL")
+        at.button[0].click().run()
+        chequear(not at.exception, f"muestra con un clic, sin excepciones {[e.value for e in at.exception]}")
         chequear(any("1 error" in e.value for e in at.error), "muestra con el informe 395: 1 error")
-        chequear(not at.get("file_uploader") and [t.label for t in at.text_input] == ["Buscar en el detalle o el párrafo"],
-                 "no hay carga de archivos ni campo de URL")
         at.toggle[0].set_value(False).run()
         chequear(not at.exception and not at.error and any("2 punto" in w.value for w in at.warning),
                  "muestra sin informe: 0 errores y 2 puntos para revisar")
+
+        import io
+        import zipfile
+        import modo_demo as md
+        chequear(md.problema_docx(md.DIARIO.read_bytes()) is None and md.problema_informe(md.INFORME.read_bytes()) is None,
+                 "los archivos de muestra pasan los límites")
+        bomba = io.BytesIO()
+        with zipfile.ZipFile(bomba, "w", zipfile.ZIP_DEFLATED) as z, z.open("word/document.xml", "w") as f:
+            for _ in range(md.MAX_MB_DESCOMPRIMIDO + 1):
+                f.write(bytes(1024 * 1024))
+        chequear("grande" in (md.problema_docx(bomba.getvalue()) or ""), "un .docx chico que se expande a cientos de MB se rechaza")
+        chequear(all((md.problema_docx(b"nada"), md.problema_informe(b"nada"))), "archivos dañados: mensaje, no excepción")
     finally:
         if previo is None:
             del os.environ["REVISOR_DEMO"]

@@ -32,13 +32,29 @@ CATALOGO = {**ed.CATALOGO, **isn.CATALOGO}
 
 st.set_page_config(page_title="Revisor del Diario de Sesión", page_icon="📜", layout="wide")
 
+# Pestañas, botones e interruptores más grandes que los de Streamlit. Los colores salen del texto
+# (currentColor), así sirven igual con el tema claro y el oscuro.
+st.html("""<style>
+[data-testid="stTabs"] [role="tablist"] { gap: .5rem; flex-wrap: wrap; height: auto; }
+button[data-testid="stTab"] {
+    height: auto; padding: .75rem 1.4rem; border-radius: .6rem .6rem 0 0;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-bottom: 0;
+}
+button[data-testid="stTab"][aria-selected="true"] { background: color-mix(in srgb, currentColor 14%, transparent); }
+button[data-testid="stTab"] p { font-size: 1.2rem; font-weight: 600; }
+[data-testid="stButton"] button, [data-testid="stDownloadButton"] button { min-height: 3.5rem; padding: .75rem 1.5rem; }
+[data-testid="stButton"] button p, [data-testid="stDownloadButton"] button p { font-size: 1.15rem; font-weight: 600; }
+[data-testid="stFileUploader"] button { min-height: 3rem; padding: .5rem 1.25rem; font-size: 1.05rem; }
+[data-testid="stCheckbox"] p, [data-testid="stFileUploader"] label p { font-size: 1.1rem; }
+</style>""")
+
 
 @st.cache_data(show_spinner=False)
 def informe_pdf(origen: str) -> bytes:
     return isn.obtener_pdf(origen)[0]
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, ttl="1h", max_entries=10)
 def analizar(contenido: bytes, pdf_informe: bytes | None, origen_informe: str):
     d = ed.parsear(ed.leer_parrafos(contenido))
     padron = ed.cargar_padron()
@@ -53,7 +69,7 @@ def analizar(contenido: bytes, pdf_informe: bytes | None, origen_informe: str):
     return d, hallazgos, ed.asistencia(d, padron) if padron else None, inf, cruces
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, ttl="1h", max_entries=10)
 def docx_anotado(contenido: bytes, _hallazgos, clave: str) -> bytes:
     return ed.anotar_docx(contenido, _hallazgos)
 

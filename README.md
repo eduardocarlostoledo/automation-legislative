@@ -90,8 +90,9 @@ código de los controles con la web abierta).
 
 #### Modo demostración (publicado en Railway)
 
-Con `REVISOR_DEMO=1` la web sólo muestra el diario de ejemplo del 25-06-2026 y su informe 395. Queda
-abierta a quien tenga el enlace, y por eso no acepta archivos ni URL. Ver `modo_demo.py`. Sin esa variable, nada cambia.
+Con `REVISOR_DEMO=1` la web ofrece para descargar un diario y un informe de muestra (25-06-2026), y se
+los revisa subiéndolos o con un clic. Queda abierta a quien tenga el enlace: no tiene el campo de URL y
+limita los archivos que se suben. Ver `modo_demo.py`. Sin esa variable, nada cambia.
 
 ```powershell
 # Probarla en esta PC

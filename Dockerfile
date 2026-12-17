@@ -15,4 +15,4 @@ RUN useradd --create-home --uid 10001 revisor
 USER revisor
 
 EXPOSE 8501
-CMD ["sh", "-c", "exec streamlit run revisor_diario.py --server.port ${PORT:-8501} --server.address 0.0.0.0 --server.headless true --server.fileWatcherType none --browser.gatherUsageStats false --client.toolbarMode viewer --client.showErrorDetails none"]
+CMD ["sh", "-c", "exec streamlit run revisor_diario.py --server.port ${PORT:-8501} --server.address 0.0.0.0 --server.headless true --server.maxUploadSize 50 --server.fileWatcherType none --browser.gatherUsageStats false --client.toolbarMode viewer --client.showErrorDetails none"]

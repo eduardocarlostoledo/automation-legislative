@@ -2,8 +2,10 @@
 
 ## 2026-12-17 — Modo demostración de la web
 
-- **`modo_demo.py`**: con `REVISOR_DEMO=1` la web trabaja sólo con el diario de muestra (25-06-2026) y su
-  informe 395. Abierta a quien tenga el enlace; no acepta archivos ni URL. El uso normal no cambia.
+- **`modo_demo.py`**: con `REVISOR_DEMO=1` la web ofrece para descargar un diario y un informe de muestra
+  (25-06-2026), y se los revisa subiéndolos o con un clic. Abierta a quien tenga el enlace: sin campo de
+  URL y con límites para los archivos que se suben.
+- Pestañas, botones e interruptores más grandes en toda la web. Los análisis quedan en caché hasta 1 hora.
 - `Dockerfile` y `.dockerignore` para publicarla. La imagen lleva sólo lo que usa la demo.
 - `probar.py`, sección 9 (`python herramientas/probar.py demo`): no necesita el corpus.
 
