@@ -72,17 +72,23 @@ button[data-testid="stTab"] p { font-size: 1rem; font-weight: 600; white-space: 
 
 /* ── Pantallas anchas ── */
 @media (min-width: 768px) {
-    [data-testid="stMainBlockContainer"] { padding: 5rem 5rem 6rem; }
-    [data-testid="stMain"] h1 { font-size: 2.75rem; padding: 1.25rem 0 1rem; }
-    [data-testid="stMain"] h3 { font-size: 1.75rem; }
+    [data-testid="stMainBlockContainer"] { padding: 4rem 2.5rem 5rem; }
+    [data-testid="stMain"] h1 { font-size: 2.2rem; padding: 1rem 0 .75rem; }
+    [data-testid="stMain"] h3 { font-size: 1.5rem; }
     [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] { min-width: 0; flex: 1 1 0; }
-    [data-testid="stMetricValue"] { font-size: 2.25rem; }
+    [data-testid="stMetricValue"] { font-size: 1.6rem; }
     [data-testid="stTabs"] [role="tablist"] { display: flex; flex-wrap: wrap; }
     button[data-testid="stTab"] { padding: .75rem 1.4rem; }
     button[data-testid="stTab"] p { font-size: 1.2rem; }
     [data-testid="stDownloadButton"] button { padding: .75rem 1.5rem; }
     [data-testid="stButton"] button p, [data-testid="stDownloadButton"] button p { font-size: 1.15rem; }
     [data-testid="stCheckbox"] p, [data-testid="stFileUploader"] label p { font-size: 1.1rem; }
+}
+@media (min-width: 1280px) {
+    [data-testid="stMainBlockContainer"] { padding: 5rem 5rem 6rem; }
+    [data-testid="stMain"] h1 { font-size: 2.75rem; padding: 1.25rem 0 1rem; }
+    [data-testid="stMain"] h3 { font-size: 1.75rem; }
+    [data-testid="stMetricValue"] { font-size: 2.25rem; }
 }
 @media (min-width: 768px) and (hover: hover) {
     [data-testid="stElementContainer"]:has(> [data-testid="stFullScreenFrame"] [data-testid="stDataFrame"]) { margin-top: 0; }
@@ -211,7 +217,7 @@ tab_errores, tab_asistencia, tab_informe, tab_estructura, tab_descargas = st.tab
 
 # ── Hallazgos numerados ──────────────────────────────────────────────────────────────────
 with tab_errores:
-    f1, f2, f3 = st.columns([2, 3, 3])
+    f1, f2, f3 = st.columns(3)
     gravedades = f1.multiselect("Gravedad", list(ORDEN), default=["ERROR", "REVISAR"])
     codigos_presentes = sorted({h.codigo for h in hallazgos})
     codigos = f2.multiselect("Control", codigos_presentes, default=[])
