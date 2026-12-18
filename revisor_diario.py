@@ -32,20 +32,61 @@ CATALOGO = {**ed.CATALOGO, **isn.CATALOGO}
 
 st.set_page_config(page_title="Revisor del Diario de Sesión", page_icon="📜", layout="wide")
 
-# Pestañas, botones e interruptores más grandes que los de Streamlit. Los colores salen del texto
-# (currentColor), así sirven igual con el tema claro y el oscuro.
+# Estilos: primero el celular (desde 330 px) y después, con @media, lo que cambia en pantallas anchas.
+# Los colores salen del texto (currentColor), así sirven igual con el tema claro y el oscuro.
 st.html("""<style>
-[data-testid="stTabs"] [role="tablist"] { gap: .5rem; flex-wrap: wrap; height: auto; }
-button[data-testid="stTab"] {
-    height: auto; padding: .75rem 1.4rem; border-radius: .6rem .6rem 0 0;
-    border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-bottom: 0;
+/* ── Celular ── */
+[data-testid="stMainBlockContainer"] { padding: 3.5rem .9rem 3rem; }
+[data-testid="stMain"] h1 { font-size: 1.6rem; padding: .5rem 0; }
+[data-testid="stMain"] h3 { font-size: 1.25rem; }
+
+/* Métricas: de a dos por fila (de a tres si son tres), no una debajo de la otra */
+[data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) { gap: .75rem; }
+[data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] {
+    min-width: calc(50% - .375rem); flex: 1 1 calc(50% - .375rem);
 }
+[data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]):has(> :nth-child(3):last-child) > [data-testid="stColumn"] {
+    min-width: calc(33.3% - .5rem); flex: 1 1 calc(33.3% - .5rem);
+}
+[data-testid="stMetricValue"] { font-size: 1.4rem; }
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * { white-space: normal !important; max-width: 100%; min-width: 0; }
+
+/* Pestañas: una grilla de botones parejos; sin la línea que marca la activa, que no sigue a las filas */
+[data-testid="stTabs"] [role="tablist"] { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; height: auto; }
+[data-testid="stTabs"] [role="tablist"] > :not([role="tab"]), [data-testid="stTabs"] .react-aria-SelectionIndicator { display: none; }
+button[data-testid="stTab"] {
+    height: auto; min-height: 3rem; padding: .5rem; margin: 0; justify-content: center; border-radius: .6rem;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+}
+button[data-testid="stTab"]:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; }
 button[data-testid="stTab"][aria-selected="true"] { background: color-mix(in srgb, currentColor 14%, transparent); }
-button[data-testid="stTab"] p { font-size: 1.2rem; font-weight: 600; }
-[data-testid="stButton"] button, [data-testid="stDownloadButton"] button { min-height: 3.5rem; padding: .75rem 1.5rem; }
-[data-testid="stButton"] button p, [data-testid="stDownloadButton"] button p { font-size: 1.15rem; font-weight: 600; }
+button[data-testid="stTab"] p { font-size: 1rem; font-weight: 600; white-space: normal; text-align: center; }
+
+[data-testid="stButton"] button, [data-testid="stDownloadButton"] button { min-height: 3.5rem; padding: .6rem .75rem; }
+[data-testid="stDownloadButton"], [data-testid="stDownloadButton"] button { width: 100%; }
+[data-testid="stButton"] button p, [data-testid="stDownloadButton"] button p { font-size: 1.05rem; font-weight: 600; }
 [data-testid="stFileUploader"] button { min-height: 3rem; padding: .5rem 1.25rem; font-size: 1.05rem; }
-[data-testid="stCheckbox"] p, [data-testid="stFileUploader"] label p { font-size: 1.1rem; }
+[data-testid="stCheckbox"] p, [data-testid="stFileUploader"] label p { font-size: 1.05rem; }
+/* En pantallas táctiles la barra de cada tabla está siempre visible: lugar para que no tape el texto */
+[data-testid="stElementContainer"]:has(> [data-testid="stFullScreenFrame"] [data-testid="stDataFrame"]) { margin-top: 1.75rem; }
+
+/* ── Pantallas anchas ── */
+@media (min-width: 768px) {
+    [data-testid="stMainBlockContainer"] { padding: 5rem 5rem 6rem; }
+    [data-testid="stMain"] h1 { font-size: 2.75rem; padding: 1.25rem 0 1rem; }
+    [data-testid="stMain"] h3 { font-size: 1.75rem; }
+    [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] { min-width: 0; flex: 1 1 0; }
+    [data-testid="stMetricValue"] { font-size: 2.25rem; }
+    [data-testid="stTabs"] [role="tablist"] { display: flex; flex-wrap: wrap; }
+    button[data-testid="stTab"] { padding: .75rem 1.4rem; }
+    button[data-testid="stTab"] p { font-size: 1.2rem; }
+    [data-testid="stDownloadButton"] button { padding: .75rem 1.5rem; }
+    [data-testid="stButton"] button p, [data-testid="stDownloadButton"] button p { font-size: 1.15rem; }
+    [data-testid="stCheckbox"] p, [data-testid="stFileUploader"] label p { font-size: 1.1rem; }
+}
+@media (min-width: 768px) and (hover: hover) {
+    [data-testid="stElementContainer"]:has(> [data-testid="stFullScreenFrame"] [data-testid="stDataFrame"]) { margin-top: 0; }
+}
 </style>""")
 
 
@@ -142,7 +183,7 @@ if not pdf_informe:
 c = st.columns(3)
 c[0].metric("🔴 Errores", n["ERROR"])
 c[1].metric("🟡 Para revisar", n["REVISAR"])
-c[2].metric("⚪ Avisos de formato", n["AVISO"])
+c[2].metric("⚪ Avisos", n["AVISO"], help="De formato: no cambian el veredicto")
 
 # ── Ficha de la sesión ───────────────────────────────────────────────────────────────────
 P, A = d.portada, d.apertura

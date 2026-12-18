@@ -73,14 +73,21 @@ def problema_informe(datos: bytes) -> str | None:
     return None
 
 
+def _usar_muestra() -> None:
+    st.session_state["demo_muestra"] = True
+
+
 def elegir() -> tuple:
     """(diario, bytes del informe o None, origen del informe). Corta el script si todavía no hay diario."""
     st.info("**Demostración operativa.** Descargá los archivos de muestra y subilos, o probá con tus propios "
             "archivos. Se procesan en un servidor externo a la Cámara y no se archivan: no subas documentos "
             "reservados.")
 
-    with st.container(border=True):
-        st.subheader("1 · Descargá los archivos de muestra")
+    # Lo que ya no hace falta se pliega: en el celular, si no, el resultado queda varias pantallas más abajo
+    subido = st.session_state.get("demo_diario") is not None
+    muestra = not subido and st.session_state.get("demo_muestra", False)
+
+    with st.expander("**1 · Descargá los archivos de muestra**", expanded=not (subido or muestra)):
         st.caption("VIII Sesión Ordinaria, 25 de junio de 2026")
         a, b = st.columns(2)
         a.download_button("⬇️ Diario de Sesión (Word)", DIARIO.read_bytes(), mime=MIME_DOCX, on_click="ignore",
@@ -89,14 +96,13 @@ def elegir() -> tuple:
                           file_name="Informe de Sesion 25-06-2026.pdf", width="stretch")
         st.caption(f"El diario se revisa en Word, antes de la firma. [Ver el PDF publicado]({URL_PUBLICADO})")
 
-    with st.container(border=True):
-        st.subheader("2 · Subilos para revisarlos")
+    with st.expander("**2 · Subilos para revisarlos**", expanded=not muestra):
         a, b = st.columns(2)
-        diario = a.file_uploader("Diario de Sesión (.docx)", type=["docx"], max_upload_size=MAX_MB)
+        diario = a.file_uploader("Diario de Sesión (.docx)", type=["docx"], max_upload_size=MAX_MB,
+                                 key="demo_diario")
         informe = b.file_uploader("Informe de Sesión (PDF, opcional)", type=["pdf"], max_upload_size=MAX_MB)
-        if st.button("▶️ Probar con la muestra, sin descargar nada", type="primary", width="stretch",
-                     disabled=diario is not None):
-            st.session_state["demo_muestra"] = True
+        st.button("▶️ Probar con la muestra, sin descargar nada", type="primary", width="stretch",
+                  disabled=subido, on_click=_usar_muestra)
 
     if diario is not None:
         st.session_state["demo_muestra"] = False
@@ -110,7 +116,7 @@ def elegir() -> tuple:
             return diario, None, ""
         return diario, informe.getvalue(), informe.name
 
-    if st.session_state.get("demo_muestra"):
+    if muestra:
         cruzar = st.toggle("Cruzar con el Informe de Sesión", value=True,
                            help="Apagado: sólo los controles internos del diario. Encendido: además verifica cada "
                                 "sanción informada contra el debate y el Apéndice.")
